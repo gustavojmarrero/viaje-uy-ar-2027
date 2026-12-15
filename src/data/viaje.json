@@ -1,0 +1,1667 @@
+{
+  "meta": {
+    "updatedAt": "15 de diciembre de 2026",
+    "travelers": 5,
+    "travelersSummary": "5 adultos: Gustavo y Sandy (Mérida), Raymundo (Orizaba), Nubia y Héctor (CDMX)",
+    "accessibilityRule": "Nubia no puede usar elevador: solo 1 planta o máximo 1er–3er piso por escalera cómoda.",
+    "baggageRule": "Todos los precios incluyen 1 maleta documentada de 20–23 kg y 1 maleta de mano por persona.",
+    "windowLabel": "11 de enero al 28 de febrero de 2027 (15 a 17 noches)",
+    "carnavalDates": "6 al 9 de febrero de 2027",
+    "fxReference": "Tipo de cambio de referencia: US$1 = MX$20.00",
+    "insuranceTotal5": 9000
+  },
+  "internalTransport": {
+    "aepMdz": [
+      {
+        "id": "ar_manana",
+        "name": "Aerolíneas Argentinas Plus · Mañana (06:45)",
+        "shortName": "AR Plus mañana (AEP↔MDZ)",
+        "duration": "2 h directo por tramo",
+        "detail": "Sale y regresa por Aeroparque (AEP), a 15 min del centro. Boeing 737 / Embraer 190 con asientos reclinables.",
+        "baggage": "Incluye maleta documentada (tarifa Plus USD 131 p/p por tramo; revisar franquicia 15/23 kg en cabotaje).",
+        "total5": 26200
+      },
+      {
+        "id": "ar_tarde",
+        "name": "Aerolíneas Argentinas Plus · Tarde (17:20–18:20)",
+        "shortName": "AR Plus tarde (AEP↔MDZ)",
+        "duration": "2 h directo por tramo",
+        "detail": "Horario cómodo sin madrugar, siempre por Aeroparque (AEP). Evita Ezeiza por completo.",
+        "baggage": "Tarifa Plus USD 152 p/p por tramo para los 5 adultos.",
+        "total5": 30400
+      },
+      {
+        "id": "jetsmart",
+        "name": "JetSMART · Pack SMART (AEP↔MDZ)",
+        "shortName": "JetSMART Pack SMART",
+        "duration": "1 h 55 min directo por tramo",
+        "detail": "A320 desde Aeroparque (AEP). Asientos no reclinan, pero el vuelo dura menos de dos horas.",
+        "baggage": "Incluye maleta documentada de 23 kg y equipaje de mano.",
+        "total5": 21835
+      }
+    ],
+    "mvdAep": [
+      {
+        "id": "ar_aep",
+        "name": "Avión Aerolíneas Argentinas · MVD ↔ AEP",
+        "shortName": "Avión AR (55 min)",
+        "duration": "55 min directo",
+        "detail": "Vuelo directo entre Montevideo y Aeroparque (AEP), sin traslado a Ezeiza ni tiempos de puerto.",
+        "baggage": "Tarifa Plus USD 148 p/p con maleta de 23 kg incluida.",
+        "total5": 14800
+      },
+      {
+        "id": "buquebus_directo",
+        "name": "Buquebus Directo · Barco MVD ↔ Buenos Aires",
+        "shortName": "Buquebus Directo (2 h 45 min)",
+        "duration": "2 h 45 min en barco",
+        "detail": "Cruce directo entre puertos de Montevideo y Puerto Madero en Buenos Aires.",
+        "baggage": "Incluye maleta de 20 kg por pasajero.",
+        "total5": 10800
+      },
+      {
+        "id": "buquebus_colonia",
+        "name": "Buquebus vía Colonia · Bus + Ferry reembolsable",
+        "shortName": "Buquebus Colonia (4 h 45 min)",
+        "duration": "4 h 45 min (bus + barco)",
+        "detail": "Opción económica y reembolsable: bus desde Montevideo a Colonia y barco a Buenos Aires.",
+        "baggage": "Incluye maleta de 20 kg por pasajero.",
+        "total5": 5173
+      }
+    ]
+  },
+  "accommodations": {
+    "mza": [
+      {
+        "id": "1411220976720387440",
+        "cityId": "mza",
+        "cityName": "Mendoza",
+        "name": "Casa 5ta Sección · Parrilla y Patio",
+        "zone": "5ta Sección, junto al Parque San Martín",
+        "photo": "/images/1411220976720387440.jpg",
+        "rating": "4.93 (90 reseñas)",
+        "beds": "1 King, 2 Matrimoniales y 1 Queen",
+        "bathrooms": "2 baños completos",
+        "accessibilityStatus": "verified",
+        "accessibilityLabel": "1 planta, 0 escaleras confirmado",
+        "accessibilityDetail": "Lucas (anfitrión) confirmó que tanto la casa como el anexo están en una sola planta sin escaleras.",
+        "sandraApproved": true,
+        "highlights": [
+          "Aprobada por Sandra en estilo y ubicación",
+          "Parrilla, patio amplio y check-in 24 h",
+          "En la 5ta Sección, cerca del centro y el parque"
+        ],
+        "priceByNights": {
+          "jan": 8639,
+          "feb": 10541,
+          "default": 10541
+        },
+        "availabilityNote": "Disponible en 28 ene–1 feb (MX$8,639) y febrero (MX$10,541). Sin disponibilidad del 14 al 18 de enero.",
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1411220976720387440"
+      },
+      {
+        "id": "1403195791653221693",
+        "cityId": "mza",
+        "cityName": "Mendoza",
+        "name": "Casa Mid Century + Parrilla",
+        "zone": "Centro / 5ta Sección",
+        "photo": "/images/1403195791653221693.jpg",
+        "rating": "4.84 (31 reseñas)",
+        "beds": "3 camas King (una en cada recámara)",
+        "bathrooms": "2.5 baños",
+        "accessibilityStatus": "caution",
+        "accessibilityLabel": "2 pisos: recámaras arriba",
+        "accessibilityDetail": "Casa de dos niveles con las recámaras en planta alta. Revisar con Nubia si le resultan cómodas las escaleras internas.",
+        "highlights": [
+          "Tres recámaras con cama King",
+          "Cochera doble y parrilla privada",
+          "Disponible en enero y febrero"
+        ],
+        "priceByNights": {
+          "jan": 9828,
+          "feb": 8540,
+          "default": 8719
+        },
+        "availabilityNote": "MX$9,828 en enero; MX$8,719 (10–25 feb) y MX$8,362 (12–28 feb).",
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1403195791653221693"
+      },
+      {
+        "id": "1832670152306108675",
+        "cityId": "mza",
+        "cityName": "Mendoza",
+        "name": "Casa en la 5ta con pileta y cochera",
+        "zone": "5ta Sección, Ciudad de Mendoza",
+        "photo": "/images/1832670152306108675.jpg",
+        "rating": "Anuncio nuevo",
+        "beds": "3 habitaciones (confirmar tamaños de cama)",
+        "bathrooms": "2 baños",
+        "accessibilityStatus": "pending",
+        "accessibilityLabel": "Por confirmar planta baja y camas",
+        "accessibilityDetail": "Ubicada en la 5ta Sección con alberca privada y cochera. Falta confirmar por mensaje si tiene recámara doble y baño en planta baja.",
+        "highlights": [
+          "Alberca privada y cochera en la 5ta Sección",
+          "A minutos de Plaza Independencia",
+          "Disponible en enero y febrero"
+        ],
+        "priceByNights": {
+          "jan": 10685,
+          "feb": 11519,
+          "default": 11453
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1832670152306108675"
+      },
+      {
+        "id": "1358239732259303161",
+        "cityId": "mza",
+        "cityName": "Mendoza",
+        "name": "Departamento Centro · Seguridad 24 h",
+        "zone": "Centro / Plaza Independencia",
+        "photo": "/images/1358239732259303161.jpg",
+        "rating": "4.87 (46 reseñas)",
+        "beds": "3 dormitorios (verificar 3 dobles)",
+        "bathrooms": "2 baños",
+        "accessibilityStatus": "pending",
+        "accessibilityLabel": "Por confirmar piso (máx. 3º)",
+        "accessibilityDetail": "Departamento luminoso con vigilancia 24 horas en el centro. Confirmar número de piso y acceso por escalera sin elevador.",
+        "highlights": [
+          "Seguridad las 24 horas en zona céntrica",
+          "Muy bien evaluado (4.87)",
+          "Disponible en todas las ventanas"
+        ],
+        "priceByNights": {
+          "jan": 15984,
+          "feb": 17268,
+          "default": 16802
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1358239732259303161"
+      }
+    ],
+    "mvd": [
+      {
+        "id": "1815358240998260674",
+        "cityId": "mvd",
+        "cityName": "Montevideo",
+        "name": "Chacra en La Tahona · 1 Planta",
+        "zone": "La Tahona (afueras de Montevideo, zona residencial)",
+        "photo": "/images/1815358240998260674.jpg",
+        "rating": "Confirmado 15 dic",
+        "beds": "1 King y 2 Queen",
+        "bathrooms": "3.5 baños",
+        "accessibilityStatus": "verified",
+        "accessibilityLabel": "1 planta, sin escalones altos (confirmado)",
+        "accessibilityDetail": "El anfitrión confirmó el 15 de diciembre que la entrada no tiene escalones altos y toda la casa se desarrolla en una sola planta.",
+        "highlights": [
+          "Cero escaleras en toda la propiedad",
+          "Alberca privada y parrilla amplia",
+          "Tres baños y medio para cinco adultos"
+        ],
+        "priceByNights": {
+          "jan": 30407,
+          "feb": 30407,
+          "default": 30407
+        },
+        "availabilityNote": "Tarifa estándar MX$30,407 por 3 noches. Requiere traslado en van al centro (25–30 min).",
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1815358240998260674"
+      },
+      {
+        "id": "1799487922182487277",
+        "cityId": "mvd",
+        "cityName": "Montevideo",
+        "name": "Casa con barbacoa y garage (Fernanda)",
+        "zone": "Zona residencial céntrica de Montevideo",
+        "photo": "/images/1799487922182487277.jpg",
+        "rating": "5.0",
+        "beds": "1 King y 2 Matrimoniales (+ litera extra)",
+        "bathrooms": "2.5 baños",
+        "accessibilityStatus": "caution",
+        "accessibilityLabel": "Confirmado: 17 escalones con baranda",
+        "accessibilityDetail": "Fernanda confirmó 17 escalones con baranda y descanso al entrar; adentro todo corre en una sola planta.",
+        "highlights": [
+          "Barbacoa privada y cochera",
+          "Tres recámaras con cama doble o King confirmadas",
+          "Menos de la mitad del costo de La Tahona"
+        ],
+        "priceByNights": {
+          "jan": 14345,
+          "feb": 14345,
+          "default": 14345
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1799487922182487277"
+      },
+      {
+        "id": "20126084",
+        "cityId": "mvd",
+        "cityName": "Montevideo",
+        "name": "Corazón de Montevideo · 3 baños",
+        "zone": "Centro de Montevideo",
+        "photo": "/images/20126084.jpg",
+        "rating": "4.78",
+        "beds": "2 Matrimoniales + 3ª recámara doble pequeña",
+        "bathrooms": "3 baños completos",
+        "accessibilityStatus": "pending",
+        "accessibilityLabel": "Por confirmar piso y escalones",
+        "accessibilityDetail": "Ubicación céntrica con tres baños completos. Falta confirmar el piso exacto para Nubia y el ancho de la tercera cama.",
+        "highlights": [
+          "Tres baños completos para el grupo",
+          "A pasos de la zona céntrica y rambla",
+          "Precio referencial accesible por 3 noches"
+        ],
+        "priceByNights": {
+          "jan": 13500,
+          "feb": 13500,
+          "default": 13500
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/20126084"
+      }
+    ],
+    "ba": [
+      {
+        "id": "1317025621143211838",
+        "cityId": "ba",
+        "cityName": "Buenos Aires",
+        "name": "Apartamento renovado en San Nicolás",
+        "zone": "San Nicolás (cerca del Teatro Colón y Obelisco)",
+        "photo": "/images/1317025621143211838.jpg",
+        "rating": "4.91 (57 reseñas)",
+        "beds": "2 Queen y 1 Matrimonial",
+        "bathrooms": "2 baños completos",
+        "accessibilityStatus": "verified",
+        "accessibilityLabel": "1er piso confirmado (15 escalones)",
+        "accessibilityDetail": "Verificado en reseñas y ficha: primer piso con 15 escalones por escalera amplia, sin necesidad de usar elevador.",
+        "highlights": [
+          "Único en Buenos Aires con camas dobles y 1er piso ya verificados",
+          "Renovado y muy bien evaluado (4.91)",
+          "Disponible en febrero (8n MX$23,500 · 9n MX$26,281)"
+        ],
+        "priceByNights": {
+          "base8": 23500,
+          "base9": 26281,
+          "default": 26281
+        },
+        "availabilityNote": "Verificado disponible en febrero (10–25 feb y 12–28 feb). En enero revisar disponibilidad exacta antes de reservar.",
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1317025621143211838"
+      },
+      {
+        "id": "1148418",
+        "cityId": "ba",
+        "cityName": "Buenos Aires",
+        "name": "Casa Jacaranda · Palermo Soho",
+        "zone": "Palermo Soho",
+        "photo": "/images/1148418.jpg",
+        "rating": "4.82 (346 reseñas)",
+        "beds": "2 Queen y 1 Matrimonial",
+        "bathrooms": "3 baños completos",
+        "accessibilityStatus": "caution",
+        "accessibilityLabel": "Estudio en planta baja con ducha",
+        "accessibilityDetail": "Incluye un estudio con baño privado en planta baja (solicitar cama Queen) y dos espacios en 1er piso. Falta confirmar acceso desde la calle.",
+        "highlights": [
+          "Patio con parrilla en Palermo Soho",
+          "Tres baños completos y Superanfitrión",
+          "Cancelación gratuita hasta 5 días antes"
+        ],
+        "priceByNights": {
+          "base8": 32948,
+          "base9": 37743,
+          "default": 37743
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1148418"
+      },
+      {
+        "id": "41435289",
+        "cityId": "ba",
+        "cityName": "Buenos Aires",
+        "name": "Lugar de arte · Recoleta / Facultades",
+        "zone": "Recoleta, zona Facultades",
+        "photo": "/images/41435289.jpg",
+        "rating": "4.93 (305 reseñas)",
+        "beds": "3 camas Queen (una armable)",
+        "bathrooms": "2 baños (uno con jacuzzi)",
+        "accessibilityStatus": "pending",
+        "accessibilityLabel": "Por confirmar piso (máx. 3º)",
+        "accessibilityDetail": "Excelente ubicación en Recoleta y tres camas Queen. Falta confirmar el número de piso para asegurar acceso sin elevador.",
+        "highlights": [
+          "Tres camas Queen en zona tranquila de Recoleta",
+          "Superanfitrión con 305 reseñas (4.93)",
+          "Baño principal con jacuzzi"
+        ],
+        "priceByNights": {
+          "base8": 27509,
+          "base9": 30948,
+          "default": 30948
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/41435289"
+      },
+      {
+        "id": "1298037466816122396",
+        "cityId": "ba",
+        "cityName": "Buenos Aires",
+        "name": "Casco Histórico · 3 dormitorios",
+        "zone": "Casco Histórico / Monserrat",
+        "photo": "/images/1298037466816122396.jpg",
+        "rating": "4.76 (58 reseñas)",
+        "beds": "3 dormitorios (para 6 huéspedes)",
+        "bathrooms": "2 baños",
+        "accessibilityStatus": "pending",
+        "accessibilityLabel": "Por confirmar piso y escalones",
+        "accessibilityDetail": "Confirmado disponible tanto en enero (MX$21,469) como en febrero (MX$21,825). Falta confirmar piso y distribución exacta de camas.",
+        "highlights": [
+          "Disponible en las ventanas de enero y febrero",
+          "Precio contenido para 8–9 noches",
+          "Cerca de Plaza de Mayo y San Telmo"
+        ],
+        "priceByNights": {
+          "base8": 21469,
+          "base9": 21825,
+          "default": 21469
+        },
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1298037466816122396"
+      }
+    ]
+  },
+  "aircraftComparison": [
+    {
+      "id": "ar_a330",
+      "airline": "Aerolíneas Argentinas",
+      "aircraft": "Airbus A330-200",
+      "route": "Cancún ↔ Buenos Aires (EZE) directo",
+      "layout": "2-4-2 (parejas junto a ventana)",
+      "pitch": "31–32\" (79–81 cm)",
+      "width": "17.5–18\" (45 cm)",
+      "screens": "Sí, pantalla individual en todos",
+      "extraLegroom": "Asientos preferentes / salida de emergencia",
+      "verdict": "Cabina ancha de 2 pasillos; las filas laterales de 2 asientos son las más cómodas para parejas.",
+      "tier": "top"
+    },
+    {
+      "id": "am_787",
+      "airline": "Aeroméxico",
+      "aircraft": "Boeing 787-9 Dreamliner",
+      "route": "CDMX ↔ Buenos Aires (EZE) directo",
+      "layout": "3-3-3 (2 pasillos)",
+      "pitch": "31–32\" (79–81 cm)",
+      "width": "17.2–17.3\" (44 cm)",
+      "screens": "Sí, en todos + Wi-Fi",
+      "extraLegroom": "AM Plus ~34–35\" (filas 14–15)",
+      "verdict": "Mejor avión desde CDMX: cabina presurizada más descansada, 9 h 10 min sin escalas.",
+      "tier": "top"
+    },
+    {
+      "id": "latam_787",
+      "airline": "LATAM + Aeroméxico",
+      "aircraft": "Boeing 787-8 / A320",
+      "route": "CDMX → MVD y AEP → CDMX (1 escala)",
+      "layout": "3-3-3 en 787 / 3-3 en A320",
+      "pitch": "31\" en 787 (30\" en A320)",
+      "width": "17.3\" (44 cm)",
+      "screens": "Sí en 787",
+      "extraLegroom": "LATAM+ ~35–36\"",
+      "verdict": "Equilibrado; la gran ventaja del open-jaw es regresar desde Aeroparque (AEP), a 15 min del hospedaje.",
+      "tier": "good"
+    },
+    {
+      "id": "copa_max9",
+      "airline": "Copa Airlines",
+      "aircraft": "Boeing 737 MAX 9",
+      "route": "CDMX o Cancún ↔ MVD / EZE vía Panamá",
+      "layout": "3-3 (1 pasillo)",
+      "pitch": "30\" atrás (34\" en Economy Extra)",
+      "width": "17\" (43 cm)",
+      "screens": "Solo en Economy Extra (filas 5–8)",
+      "extraLegroom": "Economy Extra 34\" + pantalla (+MX$1,500–3,000 p/p)",
+      "verdict": "Económica estándar aprieta en tramos de 7 h; conviene sumar Economy Extra o fila 18 reclinable (39\").",
+      "tier": "tight"
+    }
+  ],
+  "trips": [
+    {
+      "id": "term-mvd-mex-19ene",
+      "title": "19 ene – 4 feb · Termina en Montevideo",
+      "routeDirection": "Termina en Montevideo",
+      "routeClass": "Sencillos CDMX",
+      "datesLabel": "19 ene – 4 feb",
+      "nights": 16,
+      "month": "ene",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 93,
+      "aircraftSummary": "Ida directa Boeing 787-9 (31–32\", pantalla) y regreso 1 escala desde MVD",
+      "aircraftBadge": "AM 787-9 directo ida",
+      "carnaval": false,
+      "carnavalNote": "Cierra dos días antes del Carnaval (6–9 feb)",
+      "highlight": "Mejor relación precio y cero vueltas",
+      "otherViableDates": ["20 ene – 4 feb (15 noches)"],
+      "intlTotal": 81980,
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) en el regreso",
+        "deltaTotal": 7500,
+        "note": "+MX$1,500 p/p solo en el tramo largo de regreso"
+      },
+      "intlAltNote": "Con regreso LATAM MVD→CUN: MX$81,980 los 5 (MX$16,396 p/p). Con regreso Copa MVD→MEX: MX$83,875 los 5 (MX$16,775 p/p).",
+      "savingsNote": "Ahorra MX$58,863 vs Aeroméxico redondo",
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_manana",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "ba": "1298037466816122396",
+        "mza": "1411220976720387440",
+        "mvd": "1799487922182487277"
+      },
+      "vanCost": 10200,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "19–28 ene",
+          "checkIn": "2027-01-19",
+          "checkOut": "2027-01-28"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "28 ene – 1 feb",
+          "checkIn": "2027-01-28",
+          "checkOut": "2027-02-01"
+        },
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "1–4 feb",
+          "checkIn": "2027-02-01",
+          "checkOut": "2027-02-04"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → EZE",
+        "airline": "Aeroméxico (Clásica 23 kg)",
+        "aircraft": "Boeing 787-9 Dreamliner (3-3-3)",
+        "duration": "9 h 10 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "09:30 → 21:50 (vuelo diurno)",
+        "note": "MX$6,479 base / ~MX$7,979 Clásica con maleta de 23 kg por persona."
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "MVD → MEX o CUN",
+        "airline": "LATAM (a CUN) o Copa (a MEX)",
+        "aircraft": "737 MAX 9 / A320",
+        "duration": "12 h 55 min",
+        "stopsLabel": "1 escala (sin volver a Buenos Aires)",
+        "schedule": "10:20 → 21:15",
+        "note": "MX$8,417 p/p con maleta (LATAM a CUN) o MX$8,796 p/p (Copa a MEX)."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "19 ene", "city": "Buenos Aires", "title": "Vuelo directo diurno desde CDMX", "detail": "Aeroméxico 787-9 (09:30–21:50). Traslado en van privada de EZE al departamento en Buenos Aires." },
+        { "day": "Días 2–9", "date": "20–27 ene", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Recoleta, Palermo, Teatro Colón, San Telmo y paseos a ritmo tranquilo para el grupo." },
+        { "day": "Día 10", "date": "28 ene", "city": "Mendoza", "title": "Vuelo directo AEP → MDZ (2 h)", "detail": "Salida desde Aeroparque (a 15 min). Check-in en Casa 5ta Sección (1 planta, aprobada por Sandra, MX$8,639)." },
+        { "day": "Días 11–13", "date": "29–31 ene", "city": "Mendoza", "title": "Bodegas, cordillera y parrilla en casa", "detail": "Tres días completos en Mendoza con base en el centro y la 5ta Sección." },
+        { "day": "Día 14", "date": "1 feb", "city": "Montevideo", "title": "MDZ → AEP y cruce directo a Montevideo", "detail": "Regreso a Aeroparque y salto de 55 min a MVD (o Buquebus), sin regresar después a Argentina." },
+        { "day": "Días 15–16", "date": "2–3 feb", "city": "Montevideo", "title": "Rambla, Ciudad Vieja y Mercado del Puerto", "detail": "Dos días completos en Uruguay justo antes de la temporada de Carnaval." },
+        { "day": "Día 17", "date": "4 feb", "city": "Regreso", "title": "Vuelo directo de cierre desde Montevideo", "detail": "Salida desde MVD hacia México (1 escala). Cierra el viaje sin vueltas extra." }
+      ],
+      "pros": [
+        "Ida diurna sin escalas en Boeing 787-9 desde CDMX",
+        "Casa 5ta Sección (aprobada por Sandra, 1 planta) disponible a MX$8,639 en 28 ene–1 feb",
+        "Cierra el 4 de febrero, evitando precios y filas de Carnaval",
+        "Ahorra casi MX$59,000 respecto al boleto redondo de Aeroméxico"
+      ],
+      "watchouts": [
+        "Verificar disponibilidad de San Nicolás 1er piso para enero (o confirmar piso en Casco Histórico)",
+        "Son dos boletos sencillos independientes (conviene revisar condiciones de cambio en cada aerolínea)"
+      ]
+    },
+    {
+      "id": "term-mvd-mex-12ene",
+      "title": "12 – 28 ene · Termina en Montevideo",
+      "routeDirection": "Termina en Montevideo",
+      "routeClass": "Sencillos CDMX",
+      "datesLabel": "12 – 28 ene",
+      "nights": 16,
+      "month": "ene",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 91,
+      "aircraftSummary": "Ida directa Boeing 787-9 (31–32\", pantalla) + regreso Copa desde MVD",
+      "aircraftBadge": "AM 787-9 directo ida",
+      "carnaval": false,
+      "carnavalNote": "Fuera de Carnaval",
+      "intlTotal": 83875,
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) en el regreso",
+        "deltaTotal": 7500,
+        "note": "Total internacional con Extra en vuelta: MX$91,375 los 5"
+      },
+      "savingsNote": "Ahorra MX$56,968 vs Aeroméxico redondo",
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_manana",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "ba": "1298037466816122396",
+        "mza": "1403195791653221693",
+        "mvd": "1799487922182487277"
+      },
+      "vanCost": 10200,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "12–21 ene",
+          "checkIn": "2027-01-12",
+          "checkOut": "2027-01-21"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "21–25 ene",
+          "checkIn": "2027-01-21",
+          "checkOut": "2027-01-25"
+        },
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "25–28 ene",
+          "checkIn": "2027-01-25",
+          "checkOut": "2027-01-28"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → EZE",
+        "airline": "Aeroméxico (Clásica 23 kg)",
+        "aircraft": "Boeing 787-9 Dreamliner (3-3-3)",
+        "duration": "9 h 10 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "09:30 → 21:50 (vuelo diurno)",
+        "note": "Incluye maleta documentada de 23 kg + equipaje de mano."
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "MVD → MEX",
+        "airline": "Copa Airlines",
+        "aircraft": "Boeing 737 MAX 9 (3-3)",
+        "duration": "14 h 45 min",
+        "stopsLabel": "1 escala en Panamá",
+        "schedule": "10:20 → 22:05",
+        "note": "MX$8,796 p/p con maleta. Recomendable sumar Economy Extra en el tramo largo MVD→PTY."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "12 ene", "city": "Buenos Aires", "title": "Salida directa CDMX → EZE", "detail": "Aeroméxico 787-9 sin escalas. Llegada por la noche a Buenos Aires." },
+        { "day": "Días 2–9", "date": "13–20 ene", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Barrios históricos, gastronomía, museos y día libre para descansar." },
+        { "day": "Día 10", "date": "21 ene", "city": "Mendoza", "title": "Vuelo directo AEP → MDZ", "detail": "Salida por Aeroparque (2 h). Llegada al centro / 5ta Sección de Mendoza." },
+        { "day": "Días 11–13", "date": "22–24 ene", "city": "Mendoza", "title": "Bodegas y alta montaña", "detail": "Tres días completos en Mendoza." },
+        { "day": "Día 14", "date": "25 ene", "city": "Montevideo", "title": "MDZ → AEP y cruce a Montevideo", "detail": "Conexión vía Aeroparque hacia Montevideo (55 min en avión o ferry)." },
+        { "day": "Días 15–16", "date": "26–27 ene", "city": "Montevideo", "title": "Montevideo y rambla", "detail": "Dos días completos antes de volver directo desde Carrasco." },
+        { "day": "Día 17", "date": "28 ene", "city": "Regreso", "title": "Vuelo MVD → PTY → MEX", "detail": "Regreso a CDMX llegando a las 22:05 del mismo día." }
+      ],
+      "pros": [
+        "Arranca al inicio de la ventana de enero con clima cálido de verano",
+        "Ida directa sin escalas en Boeing 787-9",
+        "Cero vueltas: termina en Montevideo y sale directo a México"
+      ],
+      "watchouts": [
+        "Casa 5ta Sección (1411220976720387440) no tiene disponibilidad del 14 al 18 ene; validar 21–25 ene o usar Casa Mid Century"
+      ]
+    },
+    {
+      "id": "oj-amlatam-12feb",
+      "title": "12 – 28 feb · Open-Jaw AM + LATAM",
+      "routeDirection": "Entra por Montevideo, regresa desde Aeroparque (AEP)",
+      "routeClass": "Open-Jaw CDMX",
+      "datesLabel": "12 – 28 feb",
+      "nights": 16,
+      "month": "feb",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 89,
+      "aircraftSummary": "Escalas cortas (LIM 2h 40m / GRU 2h 50m) y salida final desde Aeroparque (AEP)",
+      "aircraftBadge": "Regresa desde AEP (15 min)",
+      "carnaval": false,
+      "carnavalNote": "Post-Carnaval, tarifas y ciudad más tranquilas",
+      "highlight": "Un solo boleto, sale desde Aeroparque",
+      "otherViableDates": ["10–26 feb (16n · MX$105,952)", "11–27 feb (16n · MX$112,635 buen horario)"],
+      "intlTotal": 105952,
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 10200,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "12–15 feb",
+          "checkIn": "2027-02-12",
+          "checkOut": "2027-02-15"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "15–19 feb",
+          "checkIn": "2027-02-15",
+          "checkOut": "2027-02-19"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "19–28 feb",
+          "checkIn": "2027-02-19",
+          "checkOut": "2027-02-28"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → LIM → MVD",
+        "airline": "Aeroméxico + LATAM",
+        "aircraft": "Boeing 787 / Airbus A320",
+        "duration": "13 h 30 min",
+        "stopsLabel": "1 escala corta en Lima (2 h 40 min)",
+        "schedule": "10:50 → 03:20+1",
+        "note": "Maleta documentada de 23 kg incluida en todo el boleto."
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "AEP → GRU → MEX",
+        "airline": "LATAM + Aeroméxico",
+        "aircraft": "Airbus A320 + Boeing 787",
+        "duration": "14 h 10 min",
+        "stopsLabel": "1 escala en São Paulo (2 h 50 min)",
+        "schedule": "AEP 06:25 → MEX 18:35",
+        "note": "Sale desde Aeroparque (15 min desde el centro de Buenos Aires), evitando el viaje de 1 h a Ezeiza."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "12 feb", "city": "Montevideo", "title": "Salida CDMX → Lima → Montevideo", "detail": "Escala cómoda de 2 h 40 min en Lima. Llegada a Montevideo sin regresar después." },
+        { "day": "Días 2–3", "date": "13–14 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Rambla, Ciudad Vieja y sobremesa uruguaya." },
+        { "day": "Día 4", "date": "15 feb", "city": "Mendoza", "title": "MVD → AEP (55 min) y AEP → MDZ (2 h)", "detail": "Todo por Aeroparque (AEP). Check-in en Mendoza centro / 5ta Sección." },
+        { "day": "Días 5–7", "date": "16–18 feb", "city": "Mendoza", "title": "Tres días completos en Mendoza", "detail": "Bodegas, Parque San Martín y asado en casa." },
+        { "day": "Día 8", "date": "19 feb", "city": "Buenos Aires", "title": "Vuelo directo MDZ → AEP", "detail": "Aterriza en Aeroparque a 15 min de San Nicolás 1er piso (MX$26,281 por 9 noches)." },
+        { "day": "Días 9–16", "date": "20–27 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "San Nicolás 1er piso confirmado (15 escalones) como base céntrica." },
+        { "day": "Día 17", "date": "28 feb", "city": "Regreso", "title": "Regreso directo desde Aeroparque (AEP)", "detail": "Salida 06:25 desde AEP vía São Paulo (2 h 50 min), llegando a CDMX a las 18:35." }
+      ],
+      "pros": [
+        "Todo el viaje internacional en un solo boleto protegido",
+        "Regresa desde Aeroparque (AEP), a 15 minutos del departamento",
+        "Disponibilidad confirmada en febrero para San Nicolás 1er piso y Casa 5ta Sección"
+      ],
+      "watchouts": [
+        "La llegada a Montevideo es de madrugada (03:20); conviene avisar check-in temprano o reservar esa noche",
+        "El vuelo de regreso sale temprano (06:25 de AEP)"
+      ]
+    },
+    {
+      "id": "oj-amlatam-10feb",
+      "title": "10 – 26 feb · Open-Jaw AM + LATAM",
+      "routeDirection": "Entra por Montevideo, regresa desde Aeroparque (AEP)",
+      "routeClass": "Open-Jaw CDMX",
+      "datesLabel": "10 – 26 feb",
+      "nights": 16,
+      "month": "feb",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 86,
+      "aircraftSummary": "Un solo boleto AM + LATAM, regreso cómodo desde Aeroparque (AEP)",
+      "aircraftBadge": "Regresa desde AEP (15 min)",
+      "carnaval": false,
+      "carnavalNote": "Arranca justo al día siguiente de terminar Carnaval",
+      "intlTotal": 105952,
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 10200,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "10–13 feb",
+          "checkIn": "2027-02-10",
+          "checkOut": "2027-02-13"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "13–17 feb",
+          "checkIn": "2027-02-13",
+          "checkOut": "2027-02-17"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "17–26 feb",
+          "checkIn": "2027-02-17",
+          "checkOut": "2027-02-26"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → LIM → MVD",
+        "airline": "Aeroméxico + LATAM",
+        "aircraft": "Boeing 787 / Airbus A320",
+        "duration": "16 h 50 min",
+        "stopsLabel": "1 escala en Lima (6 h)",
+        "schedule": "10:50 → 03:20+1"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "AEP → GRU → MEX",
+        "airline": "LATAM + Aeroméxico",
+        "aircraft": "Airbus A320 + Boeing 787",
+        "duration": "14 h 10 min",
+        "stopsLabel": "1 escala en São Paulo (2 h 50 min)",
+        "schedule": "AEP 06:25 → MEX 18:35"
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "10 feb", "city": "Montevideo", "title": "Salida CDMX → Lima → Montevideo", "detail": "Vuelo post-Carnaval hacia Montevideo en un solo boleto." },
+        { "day": "Días 2–3", "date": "11–12 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Paseos por la costa y centro histórico." },
+        { "day": "Día 4", "date": "13 feb", "city": "Mendoza", "title": "Cruce a Buenos Aires y vuelo AEP → MDZ", "detail": "Conexión únicamente por Aeroparque." },
+        { "day": "Días 5–7", "date": "14–16 feb", "city": "Mendoza", "title": "Mendoza desde la 5ta Sección", "detail": "Casa 5ta Sección disponible (1 planta sin escaleras)." },
+        { "day": "Día 8", "date": "17 feb", "city": "Buenos Aires", "title": "Vuelo directo MDZ → AEP", "detail": "Llegada a San Nicolás 1er piso." },
+        { "day": "Días 9–16", "date": "18–25 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Cierre relajado antes de volver a México." },
+        { "day": "Día 17", "date": "26 feb", "city": "Regreso", "title": "Regreso AEP → GRU → MEX", "detail": "Llegada el viernes 26 de febrero con fin de semana libre en casa." }
+      ],
+      "pros": [
+        "Regresa el viernes 26 de febrero con todo el fin de semana para descansar en casa",
+        "Regreso desde Aeroparque (AEP) y cero vueltas a Montevideo"
+      ],
+      "watchouts": [
+        "La escala de ida en Lima es más larga (6 h) que el 12 de febrero (2 h 40 min)"
+      ]
+    },
+    {
+      "id": "oj-copa-11feb",
+      "title": "11 – 27 feb · Open-Jaw Copa",
+      "routeDirection": "Entra por Montevideo, regresa desde Ezeiza (EZE)",
+      "routeClass": "Open-Jaw CDMX",
+      "datesLabel": "11 – 27 feb",
+      "nights": 16,
+      "month": "feb",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 78,
+      "aircraftSummary": "Copa 737 MAX 9 vía Panamá · opción de Economy Extra (34\" + pantalla)",
+      "aircraftBadge": "Copa 737 MAX 9",
+      "carnaval": false,
+      "carnavalNote": "Post-Carnaval",
+      "otherViableDates": ["12–28 feb (16n · mismo precio)", "15–30 ene (15n)", "19 ene–5 feb (17n)"],
+      "intlTotal": 89176,
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla + enchufe) ida y vuelta",
+        "deltaTotal": 15000,
+        "note": "Sube de MX$89,176 a MX$104,176 los 5 (MX$20,835 p/p). Muy recomendable en el 737 MAX 9."
+      },
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "11–14 feb",
+          "checkIn": "2027-02-11",
+          "checkOut": "2027-02-14"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "14–18 feb",
+          "checkIn": "2027-02-14",
+          "checkOut": "2027-02-18"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "18–27 feb",
+          "checkIn": "2027-02-18",
+          "checkOut": "2027-02-27"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → PTY → MVD",
+        "airline": "Copa Airlines",
+        "aircraft": "737-800 + 737 MAX 9 (3-3)",
+        "duration": "12 h 39 min",
+        "stopsLabel": "1 escala en Panamá (1 h 36 min)",
+        "schedule": "05:55 → 21:34 (llega despierto, no madrugada)",
+        "note": "Incluye maleta documentada de 23 kg."
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "EZE → PTY → MEX",
+        "airline": "Copa Airlines",
+        "aircraft": "737 MAX 9 + 737-800 (3-3)",
+        "duration": "13 h 10 min",
+        "stopsLabel": "1 escala en Panamá (1 h 52 min)",
+        "schedule": "09:10 → 19:20 (vuelo diurno)",
+        "note": "Sin dormir en el avión ni llegar de madrugada."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "11 feb", "city": "Montevideo", "title": "MEX → Panamá → Montevideo (llega 21:34)", "detail": "Escala breve en Tocumen; llegada nocturna razonable para dormir en cama." },
+        { "day": "Días 2–3", "date": "12–13 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Recorrido a ritmo suave por la rambla y barrios clásicos." },
+        { "day": "Día 4", "date": "14 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo directo AEP → MDZ", "detail": "Check-in en Casa 5ta Sección (14–18 feb, MX$10,541 confirmada)." },
+        { "day": "Días 5–7", "date": "15–17 feb", "city": "Mendoza", "title": "Tres días completos en Mendoza", "detail": "Bodegas, centro y parrilla en la 5ta Sección." },
+        { "day": "Día 8", "date": "18 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "Llegada a Aeroparque y traslado corto a San Nicolás 1er piso." },
+        { "day": "Días 9–16", "date": "19–26 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Base en 1er piso verificado para Nubia." },
+        { "day": "Día 17", "date": "27 feb", "city": "Regreso", "title": "Regreso diurno EZE → PTY → MEX", "detail": "Sale 09:10 y aterriza en CDMX a las 19:20 sin noche en avión." }
+      ],
+      "pros": [
+        "Horarios diurnos tanto de ida (llega 21:34) como de regreso (09:10–19:20)",
+        "Escalas muy cortas en Panamá (menos de 2 horas) y cero vueltas a Montevideo",
+        "Casa 5ta Sección y San Nicolás 1er piso verificados disponibles en estas fechas"
+      ],
+      "watchouts": [
+        "La económica básica del 737 MAX 9 tiene 30\" y no trae pantalla: conviene activar Economy Extra (+MX$15,000 los 5)"
+      ]
+    },
+    {
+      "id": "mix-cun-10feb",
+      "title": "10 – 25 feb · Mix & Match Cancún",
+      "routeDirection": "Entra por Montevideo, regresa directo a Cancún",
+      "routeClass": "Sencillos Cancún",
+      "datesLabel": "10 – 25 feb",
+      "nights": 15,
+      "month": "feb",
+      "origin": "CUN",
+      "originLabel": "Cancún",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 92,
+      "aircraftSummary": "Ida Copa a MVD + regreso SIN ESCALAS en Airbus A330-200 (2-4-2 parejas)",
+      "aircraftBadge": "AR A330 2-4-2 directo vuelta",
+      "carnaval": false,
+      "carnavalNote": "Post-Carnaval",
+      "highlight": "Vuelta directa en A330 (2-4-2)",
+      "otherViableDates": ["10–27 feb (17 noches)"],
+      "intlTotal": 110525,
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) en la ida",
+        "deltaTotal": 7500,
+        "note": "Sube a MX$118,025 los 5; la vuelta ya va en A330-200 cabina ancha."
+      },
+      "savingsNote": "Ahorra MX$64,875 vs Aerolíneas redondo CUN↔EZE",
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1403195791653221693",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 15649,
+      "mxPositioningLabel": "MEX↔CUN (3 adultos) + ADO + traslado MID↔CUN (2)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "10–13 feb",
+          "checkIn": "2027-02-10",
+          "checkOut": "2027-02-13"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "13–17 feb",
+          "checkIn": "2027-02-13",
+          "checkOut": "2027-02-17"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 8,
+          "dates": "17–25 feb",
+          "checkIn": "2027-02-17",
+          "checkOut": "2027-02-25"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "CUN → PTY → MVD",
+        "airline": "Copa Airlines",
+        "aircraft": "737-800 + 737 MAX 9",
+        "duration": "12 h 29 min",
+        "stopsLabel": "1 escala en Panamá",
+        "schedule": "07:05 → 21:34",
+        "note": "MX$9,625 p/p con maleta de 23 kg incluida."
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "EZE → CUN",
+        "airline": "Aerolíneas Argentinas (Plus 23 kg)",
+        "aircraft": "Airbus A330-200 (2-4-2)",
+        "duration": "9 h 05 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "23:25 → 06:30+1",
+        "note": "USD 570 Base / USD 624 Plus = MX$12,480 p/p. Asientos en pareja junto a ventana."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "10 feb", "city": "Montevideo", "title": "Salida Cancún → Panamá → Montevideo", "detail": "Llega a Montevideo a las 21:34, directo a descansar." },
+        { "day": "Días 2–3", "date": "11–12 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Rambla, Mercado del Puerto y descanso." },
+        { "day": "Día 4", "date": "13 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo AEP → MDZ", "detail": "Siempre por Aeroparque (AEP), sin tocar Ezeiza." },
+        { "day": "Días 5–7", "date": "14–16 feb", "city": "Mendoza", "title": "Mendoza centro y 5ta Sección", "detail": "Casa Mid Century (MX$8,719) o Casa 5ta Sección (1 planta)." },
+        { "day": "Día 8", "date": "17 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "8 noches en San Nicolás 1er piso confirmado (MX$23,500)." },
+        { "day": "Días 9–15", "date": "18–24 feb", "city": "Buenos Aires", "title": "Siete días completos en Buenos Aires", "detail": "Recorridos por Recoleta, Palermo, San Telmo y cena de despedida." },
+        { "day": "Día 16", "date": "25 feb", "city": "Regreso", "title": "Vuelo directo nocturno EZE → CUN", "detail": "Airbus A330-200 en filas de 2 asientos (23:25 → 06:30+1)." }
+      ],
+      "pros": [
+        "Regreso sin escalas en A330-200 con filas de 2 asientos para parejas",
+        "Ahorra MX$64,875 frente al vuelo redondo directo Cancún ↔ Buenos Aires",
+        "Muy práctico para Gustavo y Sandy al regresar directo a la Península",
+        "San Nicolás 1er piso verificado disponible en MX$23,500 (8 noches)"
+      ],
+      "watchouts": [
+        "Nubia, Héctor y Raymundo requieren vuelo de posicionamiento hacia y desde Cancún"
+      ]
+    },
+    {
+      "id": "mix-cun-11feb",
+      "title": "11 – 26 feb · Mix & Match Cancún",
+      "routeDirection": "Entra por Montevideo, regresa directo a Cancún",
+      "routeClass": "Sencillos Cancún",
+      "datesLabel": "11 – 26 feb",
+      "nights": 15,
+      "month": "feb",
+      "origin": "CUN",
+      "originLabel": "Cancún",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 92,
+      "aircraftSummary": "Ida Copa a MVD + regreso SIN ESCALAS en Airbus A330-200 (2-4-2 parejas)",
+      "aircraftBadge": "AR A330 2-4-2 directo vuelta",
+      "carnaval": false,
+      "carnavalNote": "Post-Carnaval",
+      "intlTotal": 110525,
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) en la ida",
+        "deltaTotal": 7500,
+        "note": "Sube a MX$118,025 los 5."
+      },
+      "savingsNote": "Ahorra MX$64,875 vs redondo CUN↔EZE",
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 15649,
+      "mxPositioningLabel": "MEX↔CUN (3 adultos) + ADO + traslado MID↔CUN (2)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "11–14 feb",
+          "checkIn": "2027-02-11",
+          "checkOut": "2027-02-14"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "14–18 feb",
+          "checkIn": "2027-02-14",
+          "checkOut": "2027-02-18"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 8,
+          "dates": "18–26 feb",
+          "checkIn": "2027-02-18",
+          "checkOut": "2027-02-26"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "CUN → PTY → MVD",
+        "airline": "Copa Airlines",
+        "aircraft": "737-800 + 737 MAX 9",
+        "duration": "12 h 29 min",
+        "stopsLabel": "1 escala en Panamá",
+        "schedule": "07:05 → 21:34"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "EZE → CUN",
+        "airline": "Aerolíneas Argentinas (Plus 23 kg)",
+        "aircraft": "Airbus A330-200 (2-4-2)",
+        "duration": "9 h 05 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "23:25 → 06:30+1",
+        "note": "Confirmar día de operación directo (Lun/Jue/Sáb en AR)."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "11 feb", "city": "Montevideo", "title": "Salida CUN → PTY → MVD", "detail": "Llegada nocturna a Montevideo." },
+        { "day": "Días 2–3", "date": "12–13 feb", "city": "Montevideo", "title": "Montevideo sin prisa", "detail": "Dos días completos en Uruguay." },
+        { "day": "Día 4", "date": "14 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo AEP → MDZ", "detail": "Check-in en Casa 5ta Sección (14–18 feb, 1 planta, MX$10,541)." },
+        { "day": "Días 5–7", "date": "15–17 feb", "city": "Mendoza", "title": "Bodegas y parrilla en la 5ta", "detail": "Tres días completos en Mendoza." },
+        { "day": "Día 8", "date": "18 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "8 noches en San Nicolás 1er piso." },
+        { "day": "Días 9–15", "date": "19–25 feb", "city": "Buenos Aires", "title": "Siete días completos en Buenos Aires", "detail": "Cultura, paseos y compras." },
+        { "day": "Día 16", "date": "26 feb", "city": "Regreso", "title": "Regreso directo EZE → CUN", "detail": "A330-200 con filas 2-4-2 (verificar operación del 26 vs 25/27 feb)." }
+      ],
+      "pros": [
+        "Encaja exacto con Casa 5ta Sección (14–18 feb) aprobada por Sandra",
+        "Cero vueltas y regreso directo en avión ancho 2-4-2"
+      ],
+      "watchouts": [
+        "Aerolíneas opera CUN↔EZE en días específicos (Lun/Jue/Sáb); confirmar que el regreso caiga en día directo (25 o 27 feb)"
+      ]
+    },
+    {
+      "id": "mix-cun-06feb",
+      "title": "6 – 22 feb · Mix & Match Cancún",
+      "routeDirection": "Entra por Montevideo, regresa directo a Cancún",
+      "routeClass": "Sencillos Cancún",
+      "datesLabel": "6 – 22 feb",
+      "nights": 16,
+      "month": "feb",
+      "origin": "CUN",
+      "originLabel": "Cancún",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 90,
+      "aircraftSummary": "Ida Copa a MVD + regreso SIN ESCALAS en Airbus A330-200 (2-4-2 parejas)",
+      "aircraftBadge": "AR A330 2-4-2 directo vuelta",
+      "carnaval": true,
+      "carnavalNote": "Coincide con Carnaval (6–9 feb) en Montevideo",
+      "intlTotal": 110525,
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) en la ida",
+        "deltaTotal": 7500,
+        "note": "Sube a MX$118,025 los 5."
+      },
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1815358240998260674",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 15649,
+      "mxPositioningLabel": "MEX↔CUN (3 adultos) + ADO + traslado MID↔CUN (2)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "6–9 feb",
+          "checkIn": "2027-02-06",
+          "checkOut": "2027-02-09"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "9–13 feb",
+          "checkIn": "2027-02-09",
+          "checkOut": "2027-02-13"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "13–22 feb",
+          "checkIn": "2027-02-13",
+          "checkOut": "2027-02-22"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "CUN → PTY → MVD",
+        "airline": "Copa Airlines",
+        "aircraft": "737-800 + 737 MAX 9",
+        "duration": "12 h 29 min",
+        "stopsLabel": "1 escala en Panamá",
+        "schedule": "07:05 → 21:34"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "EZE → CUN",
+        "airline": "Aerolíneas Argentinas (Plus 23 kg)",
+        "aircraft": "Airbus A330-200 (2-4-2)",
+        "duration": "9 h 05 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "23:25 → 06:30+1"
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "6 feb", "city": "Montevideo", "title": "Salida CUN → PTY → MVD (sábado de Carnaval)", "detail": "Inicio de 16 noches con ambiente festivo de Carnaval en Montevideo." },
+        { "day": "Días 2–3", "date": "7–8 feb", "city": "Montevideo", "title": "Carnaval en Uruguay", "detail": "Dos días completos en Montevideo; reservar hospedaje con anticipación." },
+        { "day": "Día 4", "date": "9 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo AEP → MDZ", "detail": "Cruce por Aeroparque hacia Mendoza." },
+        { "day": "Días 5–7", "date": "10–12 feb", "city": "Mendoza", "title": "Mendoza centro y 5ta Sección", "detail": "Tres días completos en la región vinícola." },
+        { "day": "Día 8", "date": "13 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "Nueve noches completas en Buenos Aires." },
+        { "day": "Días 9–16", "date": "14–21 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Ciudad ya fuera de feriado largo." },
+        { "day": "Día 17", "date": "22 feb", "city": "Regreso", "title": "Regreso directo EZE → CUN (lunes)", "detail": "Airbus A330-200 (2-4-2) sin escalas." }
+      ],
+      "pros": [
+        "16 noches completas con regreso directo lunes en A330-200",
+        "Cero vueltas y ahorro de MX$64,875 frente al vuelo redondo de Aerolíneas"
+      ],
+      "watchouts": [
+        "Coincide con los días de Carnaval (6–9 feb) en Montevideo: mayor demanda en hospedaje y cruces"
+      ]
+    },
+    {
+      "id": "term-mvd-cun-12ene",
+      "title": "12 – 28 ene · Termina en Montevideo (Cancún)",
+      "routeDirection": "Termina en Montevideo",
+      "routeClass": "Sencillos Cancún",
+      "datesLabel": "12 – 28 ene",
+      "nights": 16,
+      "month": "ene",
+      "origin": "CUN",
+      "originLabel": "Cancún",
+      "vueltas": 0,
+      "vueltasLabel": "0 vueltas",
+      "comfortScore": 91,
+      "aircraftSummary": "Ida SIN ESCALAS en Airbus A330-200 (2-4-2 parejas) + regreso Copa MVD → Cancún",
+      "aircraftBadge": "AR A330 2-4-2 directo ida",
+      "carnaval": false,
+      "carnavalNote": "Fuera de Carnaval",
+      "intlTotal": 120065,
+      "savingsNote": "Ahorra MX$55,335 vs redondo CUN↔EZE",
+      "mvdCrossingLegs": 1,
+      "defaultMdzTransport": "ar_manana",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "ba": "1298037466816122396",
+        "mza": "1403195791653221693",
+        "mvd": "1799487922182487277"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 15649,
+      "mxPositioningLabel": "MEX↔CUN (3 adultos) + ADO + traslado MID↔CUN (2)",
+      "stops": [
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "12–21 ene",
+          "checkIn": "2027-01-12",
+          "checkOut": "2027-01-21"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "21–25 ene",
+          "checkIn": "2027-01-21",
+          "checkOut": "2027-01-25"
+        },
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "25–28 ene",
+          "checkIn": "2027-01-25",
+          "checkOut": "2027-01-28"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "CUN → EZE",
+        "airline": "Aerolíneas Argentinas (Plus 23 kg)",
+        "aircraft": "Airbus A330-200 (2-4-2)",
+        "duration": "8 h 40 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "08:50 → 19:30 (vuelo diurno)",
+        "note": "USD 690 Base / ~USD 763 Plus p/p con maleta de 23 kg."
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "MVD → PTY → CUN",
+        "airline": "Copa Airlines",
+        "aircraft": "737 MAX 9 + 737-800",
+        "duration": "12 h 25 min",
+        "stopsLabel": "1 escala en Panamá",
+        "schedule": "10:20 → 20:45",
+        "note": "MX$8,753 p/p con maleta incluida."
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "12 ene", "city": "Buenos Aires", "title": "Vuelo directo diurno CUN → EZE", "detail": "A330-200 en filas de 2 asientos (08:50–19:30), sin dormir en el avión." },
+        { "day": "Días 2–9", "date": "13–20 ene", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Inicio tranquilo en verano porteño." },
+        { "day": "Día 10", "date": "21 ene", "city": "Mendoza", "title": "Vuelo directo AEP → MDZ", "detail": "Salida desde Aeroparque al centro / 5ta Sección." },
+        { "day": "Días 11–13", "date": "22–24 ene", "city": "Mendoza", "title": "Tres días completos en Mendoza", "detail": "Bodegas y cordillera." },
+        { "day": "Día 14", "date": "25 ene", "city": "Montevideo", "title": "MDZ → AEP y salto a Montevideo", "detail": "Cierra el circuito en Uruguay." },
+        { "day": "Días 15–16", "date": "26–27 ene", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Rambla y despedida." },
+        { "day": "Día 17", "date": "28 ene", "city": "Regreso", "title": "Vuelo MVD → PTY → CUN", "detail": "Llega a Cancún a las 20:45 del mismo día." }
+      ],
+      "pros": [
+        "Ida y vuelta diurnas: nadie duerme en el avión",
+        "Arranca directo en Airbus A330-200 (2-4-2) desde Cancún",
+        "Cero vueltas: termina en Montevideo y ahorra MX$55,335 vs redondo"
+      ],
+      "watchouts": [
+        "Más costosa que la misma ruta saliendo desde CDMX (+MX$36,190 en boletos internacionales + posicionamiento a CUN)"
+      ]
+    },
+    {
+      "id": "directo-am-12feb",
+      "title": "12 – 28 feb · Directo Aeroméxico 787-9",
+      "routeDirection": "Ida y vuelta directa MEX ↔ EZE (1 vuelta a MVD)",
+      "routeClass": "Directo sin escalas CDMX",
+      "datesLabel": "12 – 28 feb",
+      "nights": 16,
+      "month": "feb",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 1,
+      "vueltasLabel": "1 vuelta a MVD",
+      "comfortScore": 98,
+      "aircraftSummary": "Boeing 787-9 Dreamliner ida y vuelta SIN ESCALAS (2 pasillos, 31–32\", pantalla)",
+      "aircraftBadge": "787-9 sin escalas ida y vuelta",
+      "carnaval": false,
+      "carnavalNote": "Post-Carnaval",
+      "highlight": "Máxima comodidad en vuelo",
+      "otherViableDates": ["12–28 ene (16n)", "19 ene–4 feb (16n)"],
+      "intlTotal": 140843,
+      "mvdCrossingLegs": 2,
+      "defaultMdzTransport": "ar_tarde",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "13–16 feb",
+          "checkIn": "2027-02-13",
+          "checkOut": "2027-02-16"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "16–20 feb",
+          "checkIn": "2027-02-16",
+          "checkOut": "2027-02-20"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "20–28 feb",
+          "checkIn": "2027-02-20",
+          "checkOut": "2027-02-28"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → EZE",
+        "airline": "Aeroméxico (Clásica 23 kg)",
+        "aircraft": "Boeing 787-9 Dreamliner (3-3-3)",
+        "duration": "9 h 10 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "09:30 → 21:50 (vuelo diurno)"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "EZE → MEX",
+        "airline": "Aeroméxico (Clásica 23 kg)",
+        "aircraft": "Boeing 787-9 Dreamliner (3-3-3)",
+        "duration": "9 h 40 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "23:55 → 06:35+1"
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "12 feb", "city": "Buenos Aires", "title": "Vuelo directo diurno MEX → EZE", "detail": "Boeing 787-9 sin escalas. Noche de llegada en Buenos Aires." },
+        { "day": "Días 2–4", "date": "13–15 feb", "city": "Montevideo", "title": "Cruce AEP → MVD (55 min) y estancia", "detail": "Tres noches en Montevideo (implica ida y vuelta en el cruce del Río de la Plata)." },
+        { "day": "Días 5–8", "date": "16–19 feb", "city": "Mendoza", "title": "MVD → AEP → MDZ", "detail": "Cuatro noches en Mendoza centro / 5ta Sección." },
+        { "day": "Días 9–16", "date": "20–27 feb", "city": "Buenos Aires", "title": "Estancia principal en Buenos Aires", "detail": "San Nicolás 1er piso verificado para Nubia." },
+        { "day": "Día 17", "date": "28 feb", "city": "Regreso", "title": "Vuelo directo nocturno EZE → MEX", "detail": "Sale 23:55 en 787-9 sin escalas." }
+      ],
+      "pros": [
+        "El vuelo más cómodo de todos: Boeing 787-9 directo ida y vuelta sin escalas",
+        "Ideal para 3 adultos mayores si se prioriza cero escalas internacionales",
+        "Un solo boleto internacional con Aeroméxico"
+      ],
+      "watchouts": [
+        "Es la opción internacional más cara desde CDMX (MX$140,843 los 5) y suma 1 cruce extra MVD↔AEP",
+        "El regreso del 28 feb a las 23:55 aterriza en México la mañana del 1 de marzo (si quieren aterrizar antes del 28, elegir 11–27 feb o 19 ene–4 feb)"
+      ]
+    },
+    {
+      "id": "directo-am-19ene",
+      "title": "19 ene – 4 feb · Directo Aeroméxico 787-9",
+      "routeDirection": "Ida y vuelta directa MEX ↔ EZE (1 vuelta a MVD)",
+      "routeClass": "Directo sin escalas CDMX",
+      "datesLabel": "19 ene – 4 feb",
+      "nights": 16,
+      "month": "ene",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 1,
+      "vueltasLabel": "1 vuelta a MVD",
+      "comfortScore": 98,
+      "aircraftSummary": "Boeing 787-9 Dreamliner ida y vuelta SIN ESCALAS · antes de Carnaval",
+      "aircraftBadge": "787-9 sin escalas ida y vuelta",
+      "carnaval": false,
+      "carnavalNote": "Cierra antes del Carnaval",
+      "intlTotal": 140843,
+      "mvdCrossingLegs": 2,
+      "defaultMdzTransport": "ar_manana",
+      "defaultMvdTransport": "ar_aep",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1298037466816122396"
+      },
+      "vanCost": 11400,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "19–28 ene",
+          "checkIn": "2027-01-19",
+          "checkOut": "2027-01-28"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "28 ene – 1 feb",
+          "checkIn": "2027-01-28",
+          "checkOut": "2027-02-01"
+        },
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "1–4 feb",
+          "checkIn": "2027-02-01",
+          "checkOut": "2027-02-04"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → EZE",
+        "airline": "Aeroméxico (Clásica 23 kg)",
+        "aircraft": "Boeing 787-9 Dreamliner (3-3-3)",
+        "duration": "9 h 10 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "09:30 → 21:50"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "EZE → MEX",
+        "airline": "Aeroméxico (Clásica 23 kg)",
+        "aircraft": "Boeing 787-9 Dreamliner (3-3-3)",
+        "duration": "9 h 40 min",
+        "stopsLabel": "Directo sin escalas",
+        "schedule": "23:55 → 06:35+1"
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "19 ene", "city": "Buenos Aires", "title": "Vuelo directo MEX → EZE", "detail": "Aeroméxico 787-9 diurno sin escalas." },
+        { "day": "Días 2–9", "date": "20–27 ene", "city": "Buenos Aires", "title": "Buenos Aires en verano", "detail": "Ocho días completos en la ciudad." },
+        { "day": "Días 10–13", "date": "28 ene – 1 feb", "city": "Mendoza", "title": "Vuelo AEP ↔ MDZ · Casa 5ta Sección", "detail": "Disponible Casa 5ta Sección (1 planta, MX$8,639)." },
+        { "day": "Días 14–16", "date": "1–4 feb", "city": "Montevideo", "title": "Cruce AEP ↔ MVD (ida y vuelta)", "detail": "Tres noches en Montevideo y regreso a Buenos Aires para tomar el 787-9 nocturno." },
+        { "day": "Día 17", "date": "4 feb", "city": "Regreso", "title": "Vuelo directo EZE → MEX", "detail": "Sale 23:55 directo a CDMX sin escalas." }
+      ],
+      "pros": [
+        "Cero escalas internacionales en ambos sentidos en 787-9",
+        "Casa 5ta Sección disponible a MX$8,639 en esas fechas",
+        "Termina antes de Carnaval"
+      ],
+      "watchouts": [
+        "Cuesta MX$58,863 más en vuelos internacionales que terminar en Montevideo (19 ene–4 feb) y suma un cruce extra MVD→AEP"
+      ]
+    },
+    {
+      "id": "redondo-mvd-15ene",
+      "title": "15 – 30 ene · Redondo económico MVD",
+      "routeDirection": "Redondo MEX ↔ MVD (1 vuelta extra a Montevideo)",
+      "routeClass": "Redondo económico CDMX",
+      "datesLabel": "15 – 30 ene",
+      "nights": 15,
+      "month": "ene",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 1,
+      "vueltasLabel": "1 vuelta extra a MVD",
+      "comfortScore": 74,
+      "aircraftSummary": "Copa (MX$78,360) o AM+LATAM (MX$79,360) redondo a Montevideo · implica volver a MVD",
+      "aircraftBadge": "Copa / AM+LATAM redondo",
+      "carnaval": false,
+      "carnavalNote": "Fuera de Carnaval",
+      "intlTotal": 78360,
+      "intlAltNote": "Copa redondo c/maleta: MX$78,360 los 5 (MX$15,672 p/p). AM+LATAM redondo c/maleta: MX$79,360 los 5 (MX$15,872 p/p).",
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) ida y vuelta",
+        "deltaTotal": 15000,
+        "note": "Sube a MX$93,360 los 5."
+      },
+      "mvdCrossingLegs": 2,
+      "defaultMdzTransport": "jetsmart",
+      "defaultMvdTransport": "buquebus_colonia",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1403195791653221693",
+        "ba": "1298037466816122396"
+      },
+      "vanCost": 9300,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "15–18 ene",
+          "checkIn": "2027-01-15",
+          "checkOut": "2027-01-18"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "18–22 ene",
+          "checkIn": "2027-01-18",
+          "checkOut": "2027-01-22"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 8,
+          "dates": "22–30 ene",
+          "checkIn": "2027-01-22",
+          "checkOut": "2027-01-30"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → PTY/LIM → MVD",
+        "airline": "Copa o AM + LATAM",
+        "aircraft": "737 MAX 9 o 787 / A320",
+        "duration": "12 h 39 min",
+        "stopsLabel": "1 escala",
+        "schedule": "05:55 → 21:34"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "MVD → PTY/LIM → MEX",
+        "airline": "Copa o AM + LATAM",
+        "aircraft": "737 MAX 9 o 787 / A320",
+        "duration": "14 h 45 min",
+        "stopsLabel": "1 escala (requiere cruzar de BA a MVD)",
+        "schedule": "10:20 → 22:05"
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "15 ene", "city": "Montevideo", "title": "MEX → MVD (1 escala)", "detail": "Llegada por la noche a Montevideo." },
+        { "day": "Días 2–3", "date": "16–17 ene", "city": "Montevideo", "title": "Montevideo", "detail": "Dos días completos en Uruguay." },
+        { "day": "Día 4", "date": "18 ene", "city": "Mendoza", "title": "Cruce MVD → BA y vuelo AEP → MDZ", "detail": "Vuelo interno únicamente por Aeroparque." },
+        { "day": "Días 5–7", "date": "19–21 ene", "city": "Mendoza", "title": "Mendoza centro / 5ta Sección", "detail": "Tres días completos en Mendoza." },
+        { "day": "Día 8", "date": "22 ene", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "Ocho noches en Buenos Aires." },
+        { "day": "Días 9–15", "date": "23–29 ene", "city": "Buenos Aires", "title": "Siete días completos en Buenos Aires", "detail": "Actividades y recorridos." },
+        { "day": "Día 16", "date": "30 ene", "city": "Regreso", "title": "Vuelta extra BA → MVD y vuelo a CDMX", "detail": "Requiere cruzar de regreso a Montevideo antes del vuelo internacional." }
+      ],
+      "pros": [
+        "Tarifa internacional más baja (MX$78,360 Copa / MX$79,360 AM+LATAM los 5 con maletas)",
+        "Un solo boleto redondo"
+      ],
+      "watchouts": [
+        "Implica una vuelta extra de regreso a Montevideo al final del viaje (más tiempo y costo de segundo cruce)"
+      ]
+    },
+    {
+      "id": "redondo-mvd-12feb",
+      "title": "12 – 28 feb · Redondo económico MVD",
+      "routeDirection": "Redondo MEX ↔ MVD (1 vuelta extra a Montevideo)",
+      "routeClass": "Redondo económico CDMX",
+      "datesLabel": "12 – 28 feb",
+      "nights": 16,
+      "month": "feb",
+      "origin": "MEX",
+      "originLabel": "CDMX",
+      "vueltas": 1,
+      "vueltasLabel": "1 vuelta extra a MVD",
+      "comfortScore": 74,
+      "aircraftSummary": "Copa (MX$78,360) o AM+LATAM (MX$79,360) redondo a Montevideo · implica volver a MVD",
+      "aircraftBadge": "Copa / AM+LATAM redondo",
+      "carnaval": false,
+      "carnavalNote": "Post-Carnaval",
+      "otherViableDates": ["6–21 feb (15n · incluye Carnaval)"],
+      "intlTotal": 79360,
+      "intlAltNote": "AM+LATAM redondo c/maleta: MX$79,360 los 5 (MX$15,872 p/p). Copa redondo c/maleta: MX$78,360 los 5 (MX$15,672 p/p).",
+      "intlExtraOption": {
+        "label": "Sumar Copa Economy Extra (34\" + pantalla) ida y vuelta",
+        "deltaTotal": 15000,
+        "note": "Recomendado si se elige Copa 737 MAX 9."
+      },
+      "mvdCrossingLegs": 2,
+      "defaultMdzTransport": "jetsmart",
+      "defaultMvdTransport": "buquebus_colonia",
+      "defaultStays": {
+        "mvd": "1799487922182487277",
+        "mza": "1411220976720387440",
+        "ba": "1317025621143211838"
+      },
+      "vanCost": 9300,
+      "mxPositioningCost": 8500,
+      "mxPositioningLabel": "MID↔MEX (2 adultos) + ADO Orizaba (1 adulto)",
+      "stops": [
+        {
+          "cityId": "mvd",
+          "cityName": "Montevideo",
+          "nights": 3,
+          "dates": "12–15 feb",
+          "checkIn": "2027-02-12",
+          "checkOut": "2027-02-15"
+        },
+        {
+          "cityId": "mza",
+          "cityName": "Mendoza",
+          "nights": 4,
+          "dates": "15–19 feb",
+          "checkIn": "2027-02-15",
+          "checkOut": "2027-02-19"
+        },
+        {
+          "cityId": "ba",
+          "cityName": "Buenos Aires",
+          "nights": 9,
+          "dates": "19–28 feb",
+          "checkIn": "2027-02-19",
+          "checkOut": "2027-02-28"
+        }
+      ],
+      "outbound": {
+        "direction": "Ida internacional",
+        "route": "MEX → LIM/PTY → MVD",
+        "airline": "AM + LATAM o Copa",
+        "aircraft": "787 / A320 o 737 MAX 9",
+        "duration": "12 h 39 min",
+        "stopsLabel": "1 escala",
+        "schedule": "05:55 → 21:34"
+      },
+      "inbound": {
+        "direction": "Regreso internacional",
+        "route": "MVD → LIM/PTY → MEX",
+        "airline": "AM + LATAM o Copa",
+        "aircraft": "787 / A320 o 737 MAX 9",
+        "duration": "14 h 45 min",
+        "stopsLabel": "1 escala (implica volver a MVD)",
+        "schedule": "10:20 → 22:05"
+      },
+      "itinerary": [
+        { "day": "Día 1", "date": "12 feb", "city": "Montevideo", "title": "MEX → MVD (1 escala)", "detail": "Inicio post-Carnaval en Montevideo." },
+        { "day": "Días 2–3", "date": "13–14 feb", "city": "Montevideo", "title": "Montevideo", "detail": "Dos días completos en Uruguay." },
+        { "day": "Día 4", "date": "15 feb", "city": "Mendoza", "title": "Cruce MVD → BA y vuelo AEP → MDZ", "detail": "Solo Aeroparque (AEP). Casa 5ta Sección disponible." },
+        { "day": "Días 5–7", "date": "16–18 feb", "city": "Mendoza", "title": "Mendoza centro y 5ta Sección", "detail": "Tres días completos en Mendoza." },
+        { "day": "Día 8", "date": "19 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "San Nicolás 1er piso verificado disponible (MX$26,281)." },
+        { "day": "Días 9–16", "date": "20–27 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Base en San Nicolás 1er piso." },
+        { "day": "Día 17", "date": "28 feb", "city": "Regreso", "title": "Vuelta extra a Montevideo y vuelo a CDMX", "detail": "Requiere regresar de Buenos Aires a Montevideo (avión o Buquebus) antes del vuelo de salida." }
+      ],
+      "pros": [
+        "Boleto internacional económico en fechas post-Carnaval con alojamientos verificados disponibles",
+        "Ahorra cerca de MX$26,500 frente al Open-Jaw AM+LATAM en boleto internacional"
+      ],
+      "watchouts": [
+        "Implica una vuelta extra a Montevideo al cierre del viaje (suma un segundo cruce MVD↔BA)"
+      ]
+    }
+  ]
+}
