@@ -761,6 +761,32 @@ international.push({
   out:['05:55','21:34','12h 39m','1 h 36 en Panamá',false,'737'],back:['09:10','19:20','13h 10m','1 h 52 en Panamá',false,'por confirmar'],
   url:flightSearch('One way flights from MEX to MVD on February 12 2027')
 });
+international.push(
+  {
+    key:'OJ-0120-MVD',org:'MEX',start:'2027-01-20',end:'2027-02-04',kind:'scale',total:81980,base:69480,
+    out:['09:30','21:50','9h 10m','Directo AM 787-9 (termina en MVD)',false,'787'],
+    back:['10:20','21:15','12h 55m','1 escala · Regreso desde MVD',false,'737'],
+    url:flightSearch('One way flights from MEX to EZE on January 19 2027')
+  },
+  {
+    key:'OJ-0113-MVD',org:'MEX',start:'2027-01-13',end:'2027-01-28',kind:'scale',total:83875,base:72375,
+    out:['09:30','21:50','9h 10m','Directo AM 787-9 (termina en MVD)',false,'787'],
+    back:['10:20','22:05','14h 45m','1 escala PTY · Regreso desde MVD',false,'737'],
+    url:flightSearch('One way flights from MEX to EZE on January 12 2027')
+  },
+  {
+    key:'OJ-0211-CUN',org:'CUN',start:'2027-02-11',end:'2027-02-26',kind:'scale',total:110525,base:101125,
+    out:['07:05','21:34','12h 29m','Copa 1 escala PTY a MVD',false,'737'],
+    back:['23:25','06:30','9h 5m','Directo AR A330 (2-4-2) EZE→CUN',true,'A330'],
+    url:flightSearch('One way flights from CUN to MVD on February 10 2027')
+  },
+  {
+    key:'OJ-0113-CUN',org:'CUN',start:'2027-01-13',end:'2027-01-28',kind:'scale',total:120065,base:108765,
+    out:['08:50','19:30','8h 40m','Directo AR A330 (2-4-2) a EZE (termina en MVD)',false,'A330'],
+    back:['10:20','20:45','12h 25m','Copa 1 escala PTY · Regreso desde MVD',false,'737'],
+    url:'https://www.aerolineas.com.ar/es-mx/flights-offers?adt=5&inf=0&chd=0&flexDates=false&cabinClass=Economy&flightType=ONE_WAY&leg=CUN-EZE-20270112'
+  }
+);
 const recommended = 'CUN-0209-0225';
 const flightById = key => international.find(f=>f.key===key);
 const firstAirport = f => f.org==='CUN'?'Cancún':'CDMX';
