@@ -459,18 +459,82 @@ footer{margin-top:2.4rem;padding-block:1.25rem 2.3rem;border-top:1px solid var(-
 </nav></div></header>
 <main class="wrap" id="principal" tabindex="-1">
 <!-- LIVE_UPDATE_START -->
-<section id="live-price-update" aria-label="Última verificación de precios" style="margin:14px 0 22px;padding:14px 18px;border:1px solid #d4cbb9;border-radius:12px;background:#fffdf8;font-size:0.9rem;line-height:1.5;">
-  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:8px;">
-    <strong style="font-size:0.96rem;color:#1c1917;">Precios verificados en vivo · 15 dic 2026, 07:05 h (Mérida)</strong>
-    <span style="font-size:0.8rem;color:#0f6e64;font-weight:600;">Actualización automática cada 4 h</span>
+<section id="live-price-update" aria-label="Combinaciones de vuelo por menos vueltas y precios en vivo" style="margin:14px 0 24px;padding:18px 20px;border:1px solid #d4cbb9;border-radius:14px;background:#fffdf8;font-size:0.9rem;line-height:1.5;">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:12px;">
+    <strong style="font-size:1.05rem;color:#1c1917;">Precios en vivo (15 dic 2026 · 07:08 h) · Ordenado por menos vueltas</strong>
+    <span style="font-size:0.8rem;color:#0f6e64;font-weight:600;">Mendoza SOLO por Aeroparque (AEP) · Zona Plaza Independencia / 5ta Sección</span>
   </div>
-  <ul style="margin:0;padding-left:18px;color:#44403c;">
-    <li><strong>MEX ↔ MVD redondo (12–28 feb):</strong> Aeroméxico+LATAM <strong>MX$13,872 p/p</strong> (MX$69,360 los 5 base) · Copa <strong>MX$14,072 p/p</strong> (MX$70,360 los 5 base) — <em>estables</em>.</li>
-    <li><strong>Aerolíneas Arg. directo CUN → EZE (12 feb):</strong> <span style="color:#991b1b;font-weight:600;">subió</span> de USD 846 a <strong>USD 1,058 Base / USD 1,131 Plus p/p</strong> (+MX$21,200 total los 5 vs 10 dic).</li>
-    <li><strong>Aerolíneas Arg. MVD → AEP (14 feb, 55 min):</strong> <strong>USD 110 Base / USD 148 Plus p/p</strong> (MX$14,800 total los 5 con maleta). <strong>AEP → MDZ (14 feb):</strong> USD 131 Base p/p (+USD 12 vs 10 dic).</li>
-    <li><strong>Mérida ↔ CDMX (11–27 feb):</strong> bajó a <strong>MX$2,100 p/p</strong> base (MX$4,200 los 2).</li>
-    <li><strong>Bandeja Airbnb (15 dic):</strong> <em>La Tahona (MVD)</em> confirmó entrada sin escalones altos; <em>PH Belgrano (46558312, BA)</em> <strong>descartado</strong> (16 + 15 = 31 escalones).</li>
-  </ul>
+
+  <div style="overflow-x:auto;margin-bottom:14px;">
+    <table style="width:100%;border-collapse:collapse;font-size:0.84rem;min-width:680px;">
+      <thead>
+        <tr style="background:#f3efe6;text-align:left;border-bottom:1px solid #d4cbb9;">
+          <th style="padding:8px 10px;">Ruta (de menos a más vueltas)</th>
+          <th style="padding:8px 10px;">Fechas viables (15–17n)</th>
+          <th style="padding:8px 10px;">Tiempos y avión</th>
+          <th style="padding:8px 10px;text-align:right;">Por persona (c/20 kg)</th>
+          <th style="padding:8px 10px;text-align:right;">Total 5 adultos</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #e7e1d5;background:#edf7f5;">
+          <td style="padding:8px 10px;"><strong>1. Open-Jaw AM+LATAM (sale de AEP)</strong><br><span style="color:#57534e;font-size:0.78rem;">MEX→MVD · MVD→AEP (55m) · AEP↔MDZ · AEP→MEX</span></td>
+          <td style="padding:8px 10px;">12–28 feb (16n)<br>10–26 feb (16n)<br>11–27 feb (16n)</td>
+          <td style="padding:8px 10px;">1 escala corta (LIM 2h40 / GRU 2h50) · <strong>Regresa desde AEP</strong> (15 min), sin volver a MVD</td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$21,190</strong> intl<br><span style="color:#57534e;">+MX$8,840 AR internos</span></td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$105,952</strong> intl<br><span style="color:#57534e;">+MX$44,200 internos</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #e7e1d5;">
+          <td style="padding:8px 10px;"><strong>2. Directo Aeroméxico MEX↔EZE (0 escalas)</strong><br><span style="color:#57534e;font-size:0.78rem;">MEX↔EZE 787-9 + AEP↔MDZ + MVD↔AEP (55m)</span></td>
+          <td style="padding:8px 10px;">12–28 ene (16n)<br>19 ene–4 feb (16n)<br>12–28 feb (16n)</td>
+          <td style="padding:8px 10px;"><strong>Sin escalas</strong> (9h 10m) · Boeing 787-9 (2 pasillos, 31–32", pantallas)</td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$28,169</strong> intl<br><span style="color:#57534e;">+MX$11,800 internos</span></td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$140,843</strong> intl<br><span style="color:#57534e;">+MX$59,000 internos</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #e7e1d5;">
+          <td style="padding:8px 10px;"><strong>3. Open-Jaw Copa (sin regresar a MVD)</strong><br><span style="color:#57534e;font-size:0.78rem;">MEX→MVD / EZE→MEX + MVD→AEP + AEP↔MDZ</span></td>
+          <td style="padding:8px 10px;">15–30 ene (15n)<br>19 ene–5 feb (17n)<br>11–27 / 12–28 feb</td>
+          <td style="padding:8px 10px;">1 escala PTY · 737 MAX 9 (sumar Economy Extra 34"+pantalla: +MX$3,000 p/p)</td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$17,835</strong> (Basic+mal.)<br><span style="color:#57534e;">MX$20,835 c/Extra</span></td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$89,176</strong><br><span style="color:#57534e;">MX$104,176 c/Extra</span></td>
+        </tr>
+        <tr style="border-bottom:1px solid #e7e1d5;">
+          <td style="padding:8px 10px;"><strong>4. Redondo MEX↔MVD (más barato, 1 vuelta extra)</strong><br><span style="color:#57534e;font-size:0.78rem;">AM+LATAM o Copa redondo + ida/vuelta MVD↔AEP</span></td>
+          <td style="padding:8px 10px;">15–30 ene (15n)<br>6–21 feb (15n)<br>12–28 feb (16n)</td>
+          <td style="padding:8px 10px;">Hoy 15 dic: AM+LATAM MX$13,872 base · Copa MX$14,072 base (implica volver a MVD)</td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$15,672–15,872</strong><br><span style="color:#57534e;">ya con maleta 23 kg</span></td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$78,360–79,360</strong><br><span style="color:#57534e;">ahorra ~MX$26k intl</span></td>
+        </tr>
+        <tr>
+          <td style="padding:8px 10px;"><strong>5. Directo Aerolíneas Arg. CUN↔EZE</strong><br><span style="color:#57534e;font-size:0.78rem;">A330-200 (2-4-2 parejas) · Lun/Jue/Sáb</span></td>
+          <td style="padding:8px 10px;">6–22 feb (16n)<br>12–27 feb (15n)</td>
+          <td style="padding:8px 10px;"><span style="color:#991b1b;font-weight:600;">Subió hoy 15 dic:</span> ida 12 feb pasó de USD 919 a <strong>USD 1,131 Plus</strong> (+MX$21,200 los 5)</td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$35,080</strong> (12–27 feb)<br><span style="color:#57534e;">Plus 23 kg</span></td>
+          <td style="padding:8px 10px;text-align:right;"><strong>MX$175,400</strong><br><span style="color:#57534e;">+MX$15.6k posic. CUN</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;font-size:0.84rem;color:#44403c;">
+    <div style="background:#f3efe6;padding:10px 12px;border-radius:10px;">
+      <strong>Vuelos internos SOLO Aeroparque (AEP, 0 Ezeiza):</strong><br>
+      · <code>AEP → MDZ</code> (2h directo): 17:20/17:35/18:20 <strong>USD 152 Plus p/p</strong> (MX$15,200 los 5) · 06:45 USD 131 Plus (MX$13,100).<br>
+      · <code>MVD → AEP</code> (55 min): <strong>USD 148 Plus p/p</strong> (MX$14,800 los 5).<br>
+      · <code>MID ↔ MEX</code> (11–27 feb): bajó a <strong>MX$2,100 p/p</strong> base.
+    </div>
+    <div style="background:#f3efe6;padding:10px 12px;border-radius:10px;">
+      <strong>Mendoza · Solo Centro / Plaza Independencia / 5ta Sección:</strong><br>
+      · <a href="https://www.airbnb.mx/rooms/1411220976720387440" target="_blank" rel="noopener"><strong>Casa 5ta Sección Parrilla y Patio</strong></a> (★4.93 · 1 planta 0 escaleras · aprobada por Sandra · <strong>MX$10,541</strong> / 4n feb).<br>
+      · <a href="https://www.airbnb.mx/rooms/1403195791653221693" target="_blank" rel="noopener"><strong>Casa Mid Century + Parrilla</strong></a> (★4.84 · 3 King · <strong>MX$8,540</strong> / 4n).<br>
+      · Nuevas en 5ta/Centro por verificar camas/PB: <a href="https://www.airbnb.mx/rooms/1832670152306108675" target="_blank" rel="noopener">Casa 5ta c/pileta (MX$10,565 ene)</a> · <a href="https://www.airbnb.mx/rooms/1358239732259303161" target="_blank" rel="noopener">Centro Seguridad 24h (★4.87)</a>.
+    </div>
+    <div style="background:#f3efe6;padding:10px 12px;border-radius:10px;">
+      <strong>Bandeja Airbnb (15 dic):</strong><br>
+      · <strong>La Tahona (MVD):</strong> confirmó entrada sin escalones altos.<br>
+      · <strong>PH Belgrano (46558312, BA):</strong> <span style="color:#991b1b;font-weight:600;">descartado</span> (16 + 15 = 31 escalones).
+    </div>
+  </div>
 </section>
 <!-- LIVE_UPDATE_END -->
 <p class="screen-reader" role="status" id="selection-status"></p>
