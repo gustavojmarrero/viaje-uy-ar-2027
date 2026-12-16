@@ -322,39 +322,6 @@
         }
       },
       {
-        "id": "1148418",
-        "cityId": "ba",
-        "cityName": "Buenos Aires",
-        "name": "Casa Jacaranda · Palermo Soho",
-        "zone": "Palermo Soho",
-        "photo": "/images/1148418.jpg",
-        "rating": "4.82 (346 reseñas)",
-        "beds": "2 Queen y 1 Matrimonial",
-        "bathrooms": "3 baños completos",
-        "accessibilityStatus": "caution",
-        "accessibilityLabel": "Estudio en planta baja con ducha",
-        "accessibilityDetail": "Incluye un estudio con baño privado en planta baja (solicitar cama Queen) y dos espacios en 1er piso. Falta confirmar acceso desde la calle.",
-        "highlights": [
-          "Patio con parrilla en Palermo Soho",
-          "Tres baños completos y Superanfitrión",
-          "Cancelación gratuita hasta 5 días antes"
-        ],
-        "priceByNights": {
-          "base8": 32948,
-          "base9": 37743,
-          "default": 37743
-        },
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1148418",
-        "subRatings": {
-          "limpieza": 4.8,
-          "veracidad": 4.8,
-          "llegada": 4.9,
-          "comunicacion": 4.9,
-          "ubicacion": 4.9,
-          "calidadPrecio": 4.7
-        }
-      },
-      {
         "id": "41435289",
         "cityId": "ba",
         "cityName": "Buenos Aires",
@@ -365,15 +332,15 @@
         "beds": "3 camas Queen (una armable)",
         "bathrooms": "2 baños (uno con jacuzzi)",
         "accessibilityStatus": "pending",
-        "accessibilityLabel": "Por confirmar piso (máx. 3º)",
-        "accessibilityDetail": "Excelente ubicación en Recoleta y tres camas Queen. Falta confirmar el número de piso para asegurar acceso sin elevador.",
+        "accessibilityLabel": "Consulta enviada el 16 dic",
+        "accessibilityDetail": "Consulta de piso y camas enviada a Patricio el 16 dic (esperando respuesta).",
         "highlights": [
           "Tres camas Queen en zona tranquila de Recoleta",
           "Superanfitrión con 305 reseñas (4.93)",
           "Baño principal con jacuzzi"
         ],
         "priceByNights": {
-          "base8": 27509,
+          "base8": 27483,
           "base9": 30948,
           "default": 30948
         },
@@ -385,7 +352,8 @@
           "comunicacion": 5,
           "ubicacion": 4.8,
           "calidadPrecio": 4.9
-        }
+        },
+        "availabilityNote": "Precio verificado en vivo: MX$27,483 / 8 noches en enero (5 adultos)."
       },
       {
         "id": "1298037466816122396",
@@ -397,9 +365,9 @@
         "rating": "4.76 (58 reseñas)",
         "beds": "3 dormitorios (para 6 huéspedes)",
         "bathrooms": "2 baños",
-        "accessibilityStatus": "pending",
-        "accessibilityLabel": "Por confirmar piso y escalones",
-        "accessibilityDetail": "Confirmado disponible tanto en enero (MX$21,469) como en febrero (MX$21,825). Falta confirmar piso y distribución exacta de camas.",
+        "accessibilityStatus": "caution",
+        "accessibilityLabel": "Sin respuesta desde el 10 dic",
+        "accessibilityDetail": "Consultado el 10 dic sin respuesta; sub-calificaciones más bajas (Comunicación 4.5, Limpieza 4.6).",
         "highlights": [
           "Disponible en las ventanas de enero y febrero",
           "Precio contenido para 8–9 noches",
