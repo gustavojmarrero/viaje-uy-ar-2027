@@ -97,7 +97,15 @@
           "default": 10541
         },
         "availabilityNote": "Disponible en 28 ene–1 feb (MX$8,639) y febrero (MX$10,541). Sin disponibilidad del 14 al 18 de enero.",
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1411220976720387440"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1411220976720387440",
+        "subRatings": {
+          "limpieza": 4.9,
+          "veracidad": 4.9,
+          "llegada": 5,
+          "comunicacion": 5,
+          "ubicacion": 5,
+          "calidadPrecio": 5
+        }
       },
       {
         "id": "1403195791653221693",
@@ -123,7 +131,15 @@
           "default": 8719
         },
         "availabilityNote": "MX$9,828 en enero; MX$8,719 (10–25 feb) y MX$8,362 (12–28 feb).",
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1403195791653221693"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1403195791653221693",
+        "subRatings": {
+          "limpieza": 4.6,
+          "veracidad": 4.8,
+          "llegada": 4.9,
+          "comunicacion": 5,
+          "ubicacion": 4.9,
+          "calidadPrecio": 4.9
+        }
       },
       {
         "id": "1832670152306108675",
@@ -173,7 +189,15 @@
           "feb": 17268,
           "default": 16802
         },
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1358239732259303161"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1358239732259303161",
+        "subRatings": {
+          "limpieza": 4.9,
+          "veracidad": 4.9,
+          "llegada": 5,
+          "comunicacion": 5,
+          "ubicacion": 5,
+          "calidadPrecio": 4.9
+        }
       }
     ],
     "mvd": [
@@ -251,7 +275,15 @@
           "feb": 13500,
           "default": 13500
         },
-        "airbnbUrl": "https://www.airbnb.mx/rooms/20126084"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/20126084",
+        "subRatings": {
+          "limpieza": 4.8,
+          "veracidad": 4.8,
+          "llegada": 4.8,
+          "comunicacion": 4.9,
+          "ubicacion": 4.8,
+          "calidadPrecio": 4.8
+        }
       }
     ],
     "ba": [
@@ -279,7 +311,15 @@
           "default": 26281
         },
         "availabilityNote": "Verificado disponible en febrero (10–25 feb y 12–28 feb). En enero revisar disponibilidad exacta antes de reservar.",
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1317025621143211838"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1317025621143211838",
+        "subRatings": {
+          "limpieza": 4.9,
+          "veracidad": 4.9,
+          "llegada": 5,
+          "comunicacion": 5,
+          "ubicacion": 5,
+          "calidadPrecio": 4.9
+        }
       },
       {
         "id": "1148418",
@@ -304,7 +344,15 @@
           "base9": 37743,
           "default": 37743
         },
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1148418"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1148418",
+        "subRatings": {
+          "limpieza": 4.8,
+          "veracidad": 4.8,
+          "llegada": 4.9,
+          "comunicacion": 4.9,
+          "ubicacion": 4.9,
+          "calidadPrecio": 4.7
+        }
       },
       {
         "id": "41435289",
@@ -329,7 +377,15 @@
           "base9": 30948,
           "default": 30948
         },
-        "airbnbUrl": "https://www.airbnb.mx/rooms/41435289"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/41435289",
+        "subRatings": {
+          "limpieza": 4.9,
+          "veracidad": 4.9,
+          "llegada": 5,
+          "comunicacion": 5,
+          "ubicacion": 4.8,
+          "calidadPrecio": 4.9
+        }
       },
       {
         "id": "1298037466816122396",
@@ -354,7 +410,15 @@
           "base9": 21825,
           "default": 21469
         },
-        "airbnbUrl": "https://www.airbnb.mx/rooms/1298037466816122396"
+        "airbnbUrl": "https://www.airbnb.mx/rooms/1298037466816122396",
+        "subRatings": {
+          "limpieza": 4.6,
+          "veracidad": 4.8,
+          "llegada": 4.6,
+          "comunicacion": 4.5,
+          "ubicacion": 5,
+          "calidadPrecio": 4.8
+        }
       }
     ]
   },
@@ -542,7 +606,9 @@
       "carnaval": false,
       "carnavalNote": "Cierra dos días antes del Carnaval (6–9 feb)",
       "highlight": "Mejor relación precio y cero vueltas",
-      "otherViableDates": ["20 ene – 4 feb (15 noches)"],
+      "otherViableDates": [
+        "20 ene – 4 feb (15 noches)"
+      ],
       "intlTotal": 81980,
       "intlExtraOption": {
         "label": "Sumar Copa Economy Extra (34\" + pantalla) en el regreso",
@@ -609,13 +675,55 @@
         "note": "MX$8,417 p/p con maleta (LATAM a CUN) o MX$8,796 p/p (Copa a MEX)."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "19 ene", "city": "Buenos Aires", "title": "Vuelo directo diurno desde CDMX", "detail": "Aeroméxico 787-9 (09:30–21:50). Traslado en van privada de EZE al departamento en Buenos Aires." },
-        { "day": "Días 2–9", "date": "20–27 ene", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Recoleta, Palermo, Teatro Colón, San Telmo y paseos a ritmo tranquilo para el grupo." },
-        { "day": "Día 10", "date": "28 ene", "city": "Mendoza", "title": "Vuelo directo AEP → MDZ (2 h)", "detail": "Salida desde Aeroparque (a 15 min). Check-in en Casa 5ta Sección (1 planta, aprobada por Sandra, MX$8,639)." },
-        { "day": "Días 11–13", "date": "29–31 ene", "city": "Mendoza", "title": "Bodegas, cordillera y parrilla en casa", "detail": "Tres días completos en Mendoza con base en el centro y la 5ta Sección." },
-        { "day": "Día 14", "date": "1 feb", "city": "Montevideo", "title": "MDZ → AEP y cruce directo a Montevideo", "detail": "Regreso a Aeroparque y salto de 55 min a MVD (o Buquebus), sin regresar después a Argentina." },
-        { "day": "Días 15–16", "date": "2–3 feb", "city": "Montevideo", "title": "Rambla, Ciudad Vieja y Mercado del Puerto", "detail": "Dos días completos en Uruguay justo antes de la temporada de Carnaval." },
-        { "day": "Día 17", "date": "4 feb", "city": "Regreso", "title": "Vuelo directo de cierre desde Montevideo", "detail": "Salida desde MVD hacia México (1 escala). Cierra el viaje sin vueltas extra." }
+        {
+          "day": "Día 1",
+          "date": "19 ene",
+          "city": "Buenos Aires",
+          "title": "Vuelo directo diurno desde CDMX",
+          "detail": "Aeroméxico 787-9 (09:30–21:50). Traslado en van privada de EZE al departamento en Buenos Aires."
+        },
+        {
+          "day": "Días 2–9",
+          "date": "20–27 ene",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Recoleta, Palermo, Teatro Colón, San Telmo y paseos a ritmo tranquilo para el grupo."
+        },
+        {
+          "day": "Día 10",
+          "date": "28 ene",
+          "city": "Mendoza",
+          "title": "Vuelo directo AEP → MDZ (2 h)",
+          "detail": "Salida desde Aeroparque (a 15 min). Check-in en Casa 5ta Sección (1 planta, aprobada por Sandra, MX$8,639)."
+        },
+        {
+          "day": "Días 11–13",
+          "date": "29–31 ene",
+          "city": "Mendoza",
+          "title": "Bodegas, cordillera y parrilla en casa",
+          "detail": "Tres días completos en Mendoza con base en el centro y la 5ta Sección."
+        },
+        {
+          "day": "Día 14",
+          "date": "1 feb",
+          "city": "Montevideo",
+          "title": "MDZ → AEP y cruce directo a Montevideo",
+          "detail": "Regreso a Aeroparque y salto de 55 min a MVD (o Buquebus), sin regresar después a Argentina."
+        },
+        {
+          "day": "Días 15–16",
+          "date": "2–3 feb",
+          "city": "Montevideo",
+          "title": "Rambla, Ciudad Vieja y Mercado del Puerto",
+          "detail": "Dos días completos en Uruguay justo antes de la temporada de Carnaval."
+        },
+        {
+          "day": "Día 17",
+          "date": "4 feb",
+          "city": "Regreso",
+          "title": "Vuelo directo de cierre desde Montevideo",
+          "detail": "Salida desde MVD hacia México (1 escala). Cierra el viaje sin vueltas extra."
+        }
       ],
       "pros": [
         "Ida diurna sin escalas en Boeing 787-9 desde CDMX",
@@ -710,13 +818,55 @@
         "note": "MX$8,796 p/p con maleta. Recomendable sumar Economy Extra en el tramo largo MVD→PTY."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "12 ene", "city": "Buenos Aires", "title": "Salida directa CDMX → EZE", "detail": "Aeroméxico 787-9 sin escalas. Llegada por la noche a Buenos Aires." },
-        { "day": "Días 2–9", "date": "13–20 ene", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Barrios históricos, gastronomía, museos y día libre para descansar." },
-        { "day": "Día 10", "date": "21 ene", "city": "Mendoza", "title": "Vuelo directo AEP → MDZ", "detail": "Salida por Aeroparque (2 h). Llegada al centro / 5ta Sección de Mendoza." },
-        { "day": "Días 11–13", "date": "22–24 ene", "city": "Mendoza", "title": "Bodegas y alta montaña", "detail": "Tres días completos en Mendoza." },
-        { "day": "Día 14", "date": "25 ene", "city": "Montevideo", "title": "MDZ → AEP y cruce a Montevideo", "detail": "Conexión vía Aeroparque hacia Montevideo (55 min en avión o ferry)." },
-        { "day": "Días 15–16", "date": "26–27 ene", "city": "Montevideo", "title": "Montevideo y rambla", "detail": "Dos días completos antes de volver directo desde Carrasco." },
-        { "day": "Día 17", "date": "28 ene", "city": "Regreso", "title": "Vuelo MVD → PTY → MEX", "detail": "Regreso a CDMX llegando a las 22:05 del mismo día." }
+        {
+          "day": "Día 1",
+          "date": "12 ene",
+          "city": "Buenos Aires",
+          "title": "Salida directa CDMX → EZE",
+          "detail": "Aeroméxico 787-9 sin escalas. Llegada por la noche a Buenos Aires."
+        },
+        {
+          "day": "Días 2–9",
+          "date": "13–20 ene",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Barrios históricos, gastronomía, museos y día libre para descansar."
+        },
+        {
+          "day": "Día 10",
+          "date": "21 ene",
+          "city": "Mendoza",
+          "title": "Vuelo directo AEP → MDZ",
+          "detail": "Salida por Aeroparque (2 h). Llegada al centro / 5ta Sección de Mendoza."
+        },
+        {
+          "day": "Días 11–13",
+          "date": "22–24 ene",
+          "city": "Mendoza",
+          "title": "Bodegas y alta montaña",
+          "detail": "Tres días completos en Mendoza."
+        },
+        {
+          "day": "Día 14",
+          "date": "25 ene",
+          "city": "Montevideo",
+          "title": "MDZ → AEP y cruce a Montevideo",
+          "detail": "Conexión vía Aeroparque hacia Montevideo (55 min en avión o ferry)."
+        },
+        {
+          "day": "Días 15–16",
+          "date": "26–27 ene",
+          "city": "Montevideo",
+          "title": "Montevideo y rambla",
+          "detail": "Dos días completos antes de volver directo desde Carrasco."
+        },
+        {
+          "day": "Día 17",
+          "date": "28 ene",
+          "city": "Regreso",
+          "title": "Vuelo MVD → PTY → MEX",
+          "detail": "Regreso a CDMX llegando a las 22:05 del mismo día."
+        }
       ],
       "pros": [
         "Arranca al inicio de la ventana de enero con clima cálido de verano",
@@ -745,7 +895,10 @@
       "carnaval": false,
       "carnavalNote": "Post-Carnaval, tarifas y ciudad más tranquilas",
       "highlight": "Un solo boleto, sale desde Aeroparque",
-      "otherViableDates": ["10–26 feb (16n · MX$105,952)", "11–27 feb (16n · MX$112,635 buen horario)"],
+      "otherViableDates": [
+        "10–26 feb (16n · MX$105,952)",
+        "11–27 feb (16n · MX$112,635 buen horario)"
+      ],
       "intlTotal": 105952,
       "mvdCrossingLegs": 1,
       "defaultMdzTransport": "ar_tarde",
@@ -805,13 +958,55 @@
         "note": "Sale desde Aeroparque (15 min desde el centro de Buenos Aires), evitando el viaje de 1 h a Ezeiza."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "12 feb", "city": "Montevideo", "title": "Salida CDMX → Lima → Montevideo", "detail": "Escala cómoda de 2 h 40 min en Lima. Llegada a Montevideo sin regresar después." },
-        { "day": "Días 2–3", "date": "13–14 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Rambla, Ciudad Vieja y sobremesa uruguaya." },
-        { "day": "Día 4", "date": "15 feb", "city": "Mendoza", "title": "MVD → AEP (55 min) y AEP → MDZ (2 h)", "detail": "Todo por Aeroparque (AEP). Check-in en Mendoza centro / 5ta Sección." },
-        { "day": "Días 5–7", "date": "16–18 feb", "city": "Mendoza", "title": "Tres días completos en Mendoza", "detail": "Bodegas, Parque San Martín y asado en casa." },
-        { "day": "Día 8", "date": "19 feb", "city": "Buenos Aires", "title": "Vuelo directo MDZ → AEP", "detail": "Aterriza en Aeroparque a 15 min de San Nicolás 1er piso (MX$26,281 por 9 noches)." },
-        { "day": "Días 9–16", "date": "20–27 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "San Nicolás 1er piso confirmado (15 escalones) como base céntrica." },
-        { "day": "Día 17", "date": "28 feb", "city": "Regreso", "title": "Regreso directo desde Aeroparque (AEP)", "detail": "Salida 06:25 desde AEP vía São Paulo (2 h 50 min), llegando a CDMX a las 18:35." }
+        {
+          "day": "Día 1",
+          "date": "12 feb",
+          "city": "Montevideo",
+          "title": "Salida CDMX → Lima → Montevideo",
+          "detail": "Escala cómoda de 2 h 40 min en Lima. Llegada a Montevideo sin regresar después."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "13–14 feb",
+          "city": "Montevideo",
+          "title": "Dos días completos en Montevideo",
+          "detail": "Rambla, Ciudad Vieja y sobremesa uruguaya."
+        },
+        {
+          "day": "Día 4",
+          "date": "15 feb",
+          "city": "Mendoza",
+          "title": "MVD → AEP (55 min) y AEP → MDZ (2 h)",
+          "detail": "Todo por Aeroparque (AEP). Check-in en Mendoza centro / 5ta Sección."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "16–18 feb",
+          "city": "Mendoza",
+          "title": "Tres días completos en Mendoza",
+          "detail": "Bodegas, Parque San Martín y asado en casa."
+        },
+        {
+          "day": "Día 8",
+          "date": "19 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo directo MDZ → AEP",
+          "detail": "Aterriza en Aeroparque a 15 min de San Nicolás 1er piso (MX$26,281 por 9 noches)."
+        },
+        {
+          "day": "Días 9–16",
+          "date": "20–27 feb",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "San Nicolás 1er piso confirmado (15 escalones) como base céntrica."
+        },
+        {
+          "day": "Día 17",
+          "date": "28 feb",
+          "city": "Regreso",
+          "title": "Regreso directo desde Aeroparque (AEP)",
+          "detail": "Salida 06:25 desde AEP vía São Paulo (2 h 50 min), llegando a CDMX a las 18:35."
+        }
       ],
       "pros": [
         "Todo el viaje internacional en un solo boleto protegido",
@@ -897,13 +1092,55 @@
         "schedule": "AEP 06:25 → MEX 18:35"
       },
       "itinerary": [
-        { "day": "Día 1", "date": "10 feb", "city": "Montevideo", "title": "Salida CDMX → Lima → Montevideo", "detail": "Vuelo post-Carnaval hacia Montevideo en un solo boleto." },
-        { "day": "Días 2–3", "date": "11–12 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Paseos por la costa y centro histórico." },
-        { "day": "Día 4", "date": "13 feb", "city": "Mendoza", "title": "Cruce a Buenos Aires y vuelo AEP → MDZ", "detail": "Conexión únicamente por Aeroparque." },
-        { "day": "Días 5–7", "date": "14–16 feb", "city": "Mendoza", "title": "Mendoza desde la 5ta Sección", "detail": "Casa 5ta Sección disponible (1 planta sin escaleras)." },
-        { "day": "Día 8", "date": "17 feb", "city": "Buenos Aires", "title": "Vuelo directo MDZ → AEP", "detail": "Llegada a San Nicolás 1er piso." },
-        { "day": "Días 9–16", "date": "18–25 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Cierre relajado antes de volver a México." },
-        { "day": "Día 17", "date": "26 feb", "city": "Regreso", "title": "Regreso AEP → GRU → MEX", "detail": "Llegada el viernes 26 de febrero con fin de semana libre en casa." }
+        {
+          "day": "Día 1",
+          "date": "10 feb",
+          "city": "Montevideo",
+          "title": "Salida CDMX → Lima → Montevideo",
+          "detail": "Vuelo post-Carnaval hacia Montevideo en un solo boleto."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "11–12 feb",
+          "city": "Montevideo",
+          "title": "Dos días completos en Montevideo",
+          "detail": "Paseos por la costa y centro histórico."
+        },
+        {
+          "day": "Día 4",
+          "date": "13 feb",
+          "city": "Mendoza",
+          "title": "Cruce a Buenos Aires y vuelo AEP → MDZ",
+          "detail": "Conexión únicamente por Aeroparque."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "14–16 feb",
+          "city": "Mendoza",
+          "title": "Mendoza desde la 5ta Sección",
+          "detail": "Casa 5ta Sección disponible (1 planta sin escaleras)."
+        },
+        {
+          "day": "Día 8",
+          "date": "17 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo directo MDZ → AEP",
+          "detail": "Llegada a San Nicolás 1er piso."
+        },
+        {
+          "day": "Días 9–16",
+          "date": "18–25 feb",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Cierre relajado antes de volver a México."
+        },
+        {
+          "day": "Día 17",
+          "date": "26 feb",
+          "city": "Regreso",
+          "title": "Regreso AEP → GRU → MEX",
+          "detail": "Llegada el viernes 26 de febrero con fin de semana libre en casa."
+        }
       ],
       "pros": [
         "Regresa el viernes 26 de febrero con todo el fin de semana para descansar en casa",
@@ -930,7 +1167,11 @@
       "aircraftBadge": "Copa 737 MAX 9",
       "carnaval": false,
       "carnavalNote": "Post-Carnaval",
-      "otherViableDates": ["12–28 feb (16n · mismo precio)", "15–30 ene (15n)", "19 ene–5 feb (17n)"],
+      "otherViableDates": [
+        "12–28 feb (16n · mismo precio)",
+        "15–30 ene (15n)",
+        "19 ene–5 feb (17n)"
+      ],
       "intlTotal": 89176,
       "intlExtraOption": {
         "label": "Sumar Copa Economy Extra (34\" + pantalla + enchufe) ida y vuelta",
@@ -995,13 +1236,55 @@
         "note": "Sin dormir en el avión ni llegar de madrugada."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "11 feb", "city": "Montevideo", "title": "MEX → Panamá → Montevideo (llega 21:34)", "detail": "Escala breve en Tocumen; llegada nocturna razonable para dormir en cama." },
-        { "day": "Días 2–3", "date": "12–13 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Recorrido a ritmo suave por la rambla y barrios clásicos." },
-        { "day": "Día 4", "date": "14 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo directo AEP → MDZ", "detail": "Check-in en Casa 5ta Sección (14–18 feb, MX$10,541 confirmada)." },
-        { "day": "Días 5–7", "date": "15–17 feb", "city": "Mendoza", "title": "Tres días completos en Mendoza", "detail": "Bodegas, centro y parrilla en la 5ta Sección." },
-        { "day": "Día 8", "date": "18 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "Llegada a Aeroparque y traslado corto a San Nicolás 1er piso." },
-        { "day": "Días 9–16", "date": "19–26 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Base en 1er piso verificado para Nubia." },
-        { "day": "Día 17", "date": "27 feb", "city": "Regreso", "title": "Regreso diurno EZE → PTY → MEX", "detail": "Sale 09:10 y aterriza en CDMX a las 19:20 sin noche en avión." }
+        {
+          "day": "Día 1",
+          "date": "11 feb",
+          "city": "Montevideo",
+          "title": "MEX → Panamá → Montevideo (llega 21:34)",
+          "detail": "Escala breve en Tocumen; llegada nocturna razonable para dormir en cama."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "12–13 feb",
+          "city": "Montevideo",
+          "title": "Dos días completos en Montevideo",
+          "detail": "Recorrido a ritmo suave por la rambla y barrios clásicos."
+        },
+        {
+          "day": "Día 4",
+          "date": "14 feb",
+          "city": "Mendoza",
+          "title": "MVD → AEP y vuelo directo AEP → MDZ",
+          "detail": "Check-in en Casa 5ta Sección (14–18 feb, MX$10,541 confirmada)."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "15–17 feb",
+          "city": "Mendoza",
+          "title": "Tres días completos en Mendoza",
+          "detail": "Bodegas, centro y parrilla en la 5ta Sección."
+        },
+        {
+          "day": "Día 8",
+          "date": "18 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo MDZ → AEP",
+          "detail": "Llegada a Aeroparque y traslado corto a San Nicolás 1er piso."
+        },
+        {
+          "day": "Días 9–16",
+          "date": "19–26 feb",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Base en 1er piso verificado para Nubia."
+        },
+        {
+          "day": "Día 17",
+          "date": "27 feb",
+          "city": "Regreso",
+          "title": "Regreso diurno EZE → PTY → MEX",
+          "detail": "Sale 09:10 y aterriza en CDMX a las 19:20 sin noche en avión."
+        }
       ],
       "pros": [
         "Horarios diurnos tanto de ida (llega 21:34) como de regreso (09:10–19:20)",
@@ -1030,7 +1313,9 @@
       "carnaval": false,
       "carnavalNote": "Post-Carnaval",
       "highlight": "Vuelta directa en A330 (2-4-2)",
-      "otherViableDates": ["10–27 feb (17 noches)"],
+      "otherViableDates": [
+        "10–27 feb (17 noches)"
+      ],
       "intlTotal": 110525,
       "intlExtraOption": {
         "label": "Sumar Copa Economy Extra (34\" + pantalla) en la ida",
@@ -1096,13 +1381,55 @@
         "note": "USD 570 Base / USD 624 Plus = MX$12,480 p/p. Asientos en pareja junto a ventana."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "10 feb", "city": "Montevideo", "title": "Salida Cancún → Panamá → Montevideo", "detail": "Llega a Montevideo a las 21:34, directo a descansar." },
-        { "day": "Días 2–3", "date": "11–12 feb", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Rambla, Mercado del Puerto y descanso." },
-        { "day": "Día 4", "date": "13 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo AEP → MDZ", "detail": "Siempre por Aeroparque (AEP), sin tocar Ezeiza." },
-        { "day": "Días 5–7", "date": "14–16 feb", "city": "Mendoza", "title": "Mendoza centro y 5ta Sección", "detail": "Casa Mid Century (MX$8,719) o Casa 5ta Sección (1 planta)." },
-        { "day": "Día 8", "date": "17 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "8 noches en San Nicolás 1er piso confirmado (MX$23,500)." },
-        { "day": "Días 9–15", "date": "18–24 feb", "city": "Buenos Aires", "title": "Siete días completos en Buenos Aires", "detail": "Recorridos por Recoleta, Palermo, San Telmo y cena de despedida." },
-        { "day": "Día 16", "date": "25 feb", "city": "Regreso", "title": "Vuelo directo nocturno EZE → CUN", "detail": "Airbus A330-200 en filas de 2 asientos (23:25 → 06:30+1)." }
+        {
+          "day": "Día 1",
+          "date": "10 feb",
+          "city": "Montevideo",
+          "title": "Salida Cancún → Panamá → Montevideo",
+          "detail": "Llega a Montevideo a las 21:34, directo a descansar."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "11–12 feb",
+          "city": "Montevideo",
+          "title": "Dos días completos en Montevideo",
+          "detail": "Rambla, Mercado del Puerto y descanso."
+        },
+        {
+          "day": "Día 4",
+          "date": "13 feb",
+          "city": "Mendoza",
+          "title": "MVD → AEP y vuelo AEP → MDZ",
+          "detail": "Siempre por Aeroparque (AEP), sin tocar Ezeiza."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "14–16 feb",
+          "city": "Mendoza",
+          "title": "Mendoza centro y 5ta Sección",
+          "detail": "Casa Mid Century (MX$8,719) o Casa 5ta Sección (1 planta)."
+        },
+        {
+          "day": "Día 8",
+          "date": "17 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo MDZ → AEP",
+          "detail": "8 noches en San Nicolás 1er piso confirmado (MX$23,500)."
+        },
+        {
+          "day": "Días 9–15",
+          "date": "18–24 feb",
+          "city": "Buenos Aires",
+          "title": "Siete días completos en Buenos Aires",
+          "detail": "Recorridos por Recoleta, Palermo, San Telmo y cena de despedida."
+        },
+        {
+          "day": "Día 16",
+          "date": "25 feb",
+          "city": "Regreso",
+          "title": "Vuelo directo nocturno EZE → CUN",
+          "detail": "Airbus A330-200 en filas de 2 asientos (23:25 → 06:30+1)."
+        }
       ],
       "pros": [
         "Regreso sin escalas en A330-200 con filas de 2 asientos para parejas",
@@ -1195,13 +1522,55 @@
         "note": "Confirmar día de operación directo (Lun/Jue/Sáb en AR)."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "11 feb", "city": "Montevideo", "title": "Salida CUN → PTY → MVD", "detail": "Llegada nocturna a Montevideo." },
-        { "day": "Días 2–3", "date": "12–13 feb", "city": "Montevideo", "title": "Montevideo sin prisa", "detail": "Dos días completos en Uruguay." },
-        { "day": "Día 4", "date": "14 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo AEP → MDZ", "detail": "Check-in en Casa 5ta Sección (14–18 feb, 1 planta, MX$10,541)." },
-        { "day": "Días 5–7", "date": "15–17 feb", "city": "Mendoza", "title": "Bodegas y parrilla en la 5ta", "detail": "Tres días completos en Mendoza." },
-        { "day": "Día 8", "date": "18 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "8 noches en San Nicolás 1er piso." },
-        { "day": "Días 9–15", "date": "19–25 feb", "city": "Buenos Aires", "title": "Siete días completos en Buenos Aires", "detail": "Cultura, paseos y compras." },
-        { "day": "Día 16", "date": "26 feb", "city": "Regreso", "title": "Regreso directo EZE → CUN", "detail": "A330-200 con filas 2-4-2 (verificar operación del 26 vs 25/27 feb)." }
+        {
+          "day": "Día 1",
+          "date": "11 feb",
+          "city": "Montevideo",
+          "title": "Salida CUN → PTY → MVD",
+          "detail": "Llegada nocturna a Montevideo."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "12–13 feb",
+          "city": "Montevideo",
+          "title": "Montevideo sin prisa",
+          "detail": "Dos días completos en Uruguay."
+        },
+        {
+          "day": "Día 4",
+          "date": "14 feb",
+          "city": "Mendoza",
+          "title": "MVD → AEP y vuelo AEP → MDZ",
+          "detail": "Check-in en Casa 5ta Sección (14–18 feb, 1 planta, MX$10,541)."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "15–17 feb",
+          "city": "Mendoza",
+          "title": "Bodegas y parrilla en la 5ta",
+          "detail": "Tres días completos en Mendoza."
+        },
+        {
+          "day": "Día 8",
+          "date": "18 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo MDZ → AEP",
+          "detail": "8 noches en San Nicolás 1er piso."
+        },
+        {
+          "day": "Días 9–15",
+          "date": "19–25 feb",
+          "city": "Buenos Aires",
+          "title": "Siete días completos en Buenos Aires",
+          "detail": "Cultura, paseos y compras."
+        },
+        {
+          "day": "Día 16",
+          "date": "26 feb",
+          "city": "Regreso",
+          "title": "Regreso directo EZE → CUN",
+          "detail": "A330-200 con filas 2-4-2 (verificar operación del 26 vs 25/27 feb)."
+        }
       ],
       "pros": [
         "Encaja exacto con Casa 5ta Sección (14–18 feb) aprobada por Sandra",
@@ -1290,13 +1659,55 @@
         "schedule": "23:25 → 06:30+1"
       },
       "itinerary": [
-        { "day": "Día 1", "date": "6 feb", "city": "Montevideo", "title": "Salida CUN → PTY → MVD (sábado de Carnaval)", "detail": "Inicio de 16 noches con ambiente festivo de Carnaval en Montevideo." },
-        { "day": "Días 2–3", "date": "7–8 feb", "city": "Montevideo", "title": "Carnaval en Uruguay", "detail": "Dos días completos en Montevideo; reservar hospedaje con anticipación." },
-        { "day": "Día 4", "date": "9 feb", "city": "Mendoza", "title": "MVD → AEP y vuelo AEP → MDZ", "detail": "Cruce por Aeroparque hacia Mendoza." },
-        { "day": "Días 5–7", "date": "10–12 feb", "city": "Mendoza", "title": "Mendoza centro y 5ta Sección", "detail": "Tres días completos en la región vinícola." },
-        { "day": "Día 8", "date": "13 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "Nueve noches completas en Buenos Aires." },
-        { "day": "Días 9–16", "date": "14–21 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Ciudad ya fuera de feriado largo." },
-        { "day": "Día 17", "date": "22 feb", "city": "Regreso", "title": "Regreso directo EZE → CUN (lunes)", "detail": "Airbus A330-200 (2-4-2) sin escalas." }
+        {
+          "day": "Día 1",
+          "date": "6 feb",
+          "city": "Montevideo",
+          "title": "Salida CUN → PTY → MVD (sábado de Carnaval)",
+          "detail": "Inicio de 16 noches con ambiente festivo de Carnaval en Montevideo."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "7–8 feb",
+          "city": "Montevideo",
+          "title": "Carnaval en Uruguay",
+          "detail": "Dos días completos en Montevideo; reservar hospedaje con anticipación."
+        },
+        {
+          "day": "Día 4",
+          "date": "9 feb",
+          "city": "Mendoza",
+          "title": "MVD → AEP y vuelo AEP → MDZ",
+          "detail": "Cruce por Aeroparque hacia Mendoza."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "10–12 feb",
+          "city": "Mendoza",
+          "title": "Mendoza centro y 5ta Sección",
+          "detail": "Tres días completos en la región vinícola."
+        },
+        {
+          "day": "Día 8",
+          "date": "13 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo MDZ → AEP",
+          "detail": "Nueve noches completas en Buenos Aires."
+        },
+        {
+          "day": "Días 9–16",
+          "date": "14–21 feb",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Ciudad ya fuera de feriado largo."
+        },
+        {
+          "day": "Día 17",
+          "date": "22 feb",
+          "city": "Regreso",
+          "title": "Regreso directo EZE → CUN (lunes)",
+          "detail": "Airbus A330-200 (2-4-2) sin escalas."
+        }
       ],
       "pros": [
         "16 noches completas con regreso directo lunes en A330-200",
@@ -1383,13 +1794,55 @@
         "note": "MX$8,753 p/p con maleta incluida."
       },
       "itinerary": [
-        { "day": "Día 1", "date": "12 ene", "city": "Buenos Aires", "title": "Vuelo directo diurno CUN → EZE", "detail": "A330-200 en filas de 2 asientos (08:50–19:30), sin dormir en el avión." },
-        { "day": "Días 2–9", "date": "13–20 ene", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Inicio tranquilo en verano porteño." },
-        { "day": "Día 10", "date": "21 ene", "city": "Mendoza", "title": "Vuelo directo AEP → MDZ", "detail": "Salida desde Aeroparque al centro / 5ta Sección." },
-        { "day": "Días 11–13", "date": "22–24 ene", "city": "Mendoza", "title": "Tres días completos en Mendoza", "detail": "Bodegas y cordillera." },
-        { "day": "Día 14", "date": "25 ene", "city": "Montevideo", "title": "MDZ → AEP y salto a Montevideo", "detail": "Cierra el circuito en Uruguay." },
-        { "day": "Días 15–16", "date": "26–27 ene", "city": "Montevideo", "title": "Dos días completos en Montevideo", "detail": "Rambla y despedida." },
-        { "day": "Día 17", "date": "28 ene", "city": "Regreso", "title": "Vuelo MVD → PTY → CUN", "detail": "Llega a Cancún a las 20:45 del mismo día." }
+        {
+          "day": "Día 1",
+          "date": "12 ene",
+          "city": "Buenos Aires",
+          "title": "Vuelo directo diurno CUN → EZE",
+          "detail": "A330-200 en filas de 2 asientos (08:50–19:30), sin dormir en el avión."
+        },
+        {
+          "day": "Días 2–9",
+          "date": "13–20 ene",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Inicio tranquilo en verano porteño."
+        },
+        {
+          "day": "Día 10",
+          "date": "21 ene",
+          "city": "Mendoza",
+          "title": "Vuelo directo AEP → MDZ",
+          "detail": "Salida desde Aeroparque al centro / 5ta Sección."
+        },
+        {
+          "day": "Días 11–13",
+          "date": "22–24 ene",
+          "city": "Mendoza",
+          "title": "Tres días completos en Mendoza",
+          "detail": "Bodegas y cordillera."
+        },
+        {
+          "day": "Día 14",
+          "date": "25 ene",
+          "city": "Montevideo",
+          "title": "MDZ → AEP y salto a Montevideo",
+          "detail": "Cierra el circuito en Uruguay."
+        },
+        {
+          "day": "Días 15–16",
+          "date": "26–27 ene",
+          "city": "Montevideo",
+          "title": "Dos días completos en Montevideo",
+          "detail": "Rambla y despedida."
+        },
+        {
+          "day": "Día 17",
+          "date": "28 ene",
+          "city": "Regreso",
+          "title": "Vuelo MVD → PTY → CUN",
+          "detail": "Llega a Cancún a las 20:45 del mismo día."
+        }
       ],
       "pros": [
         "Ida y vuelta diurnas: nadie duerme en el avión",
@@ -1418,7 +1871,10 @@
       "carnaval": false,
       "carnavalNote": "Post-Carnaval",
       "highlight": "Máxima comodidad en vuelo",
-      "otherViableDates": ["12–28 ene (16n)", "19 ene–4 feb (16n)"],
+      "otherViableDates": [
+        "12–28 ene (16n)",
+        "19 ene–4 feb (16n)"
+      ],
       "intlTotal": 140843,
       "mvdCrossingLegs": 2,
       "defaultMdzTransport": "ar_tarde",
@@ -1476,11 +1932,41 @@
         "schedule": "23:55 → 06:35+1"
       },
       "itinerary": [
-        { "day": "Día 1", "date": "12 feb", "city": "Buenos Aires", "title": "Vuelo directo diurno MEX → EZE", "detail": "Boeing 787-9 sin escalas. Noche de llegada en Buenos Aires." },
-        { "day": "Días 2–4", "date": "13–15 feb", "city": "Montevideo", "title": "Cruce AEP → MVD (55 min) y estancia", "detail": "Tres noches en Montevideo (implica ida y vuelta en el cruce del Río de la Plata)." },
-        { "day": "Días 5–8", "date": "16–19 feb", "city": "Mendoza", "title": "MVD → AEP → MDZ", "detail": "Cuatro noches en Mendoza centro / 5ta Sección." },
-        { "day": "Días 9–16", "date": "20–27 feb", "city": "Buenos Aires", "title": "Estancia principal en Buenos Aires", "detail": "San Nicolás 1er piso verificado para Nubia." },
-        { "day": "Día 17", "date": "28 feb", "city": "Regreso", "title": "Vuelo directo nocturno EZE → MEX", "detail": "Sale 23:55 en 787-9 sin escalas." }
+        {
+          "day": "Día 1",
+          "date": "12 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo directo diurno MEX → EZE",
+          "detail": "Boeing 787-9 sin escalas. Noche de llegada en Buenos Aires."
+        },
+        {
+          "day": "Días 2–4",
+          "date": "13–15 feb",
+          "city": "Montevideo",
+          "title": "Cruce AEP → MVD (55 min) y estancia",
+          "detail": "Tres noches en Montevideo (implica ida y vuelta en el cruce del Río de la Plata)."
+        },
+        {
+          "day": "Días 5–8",
+          "date": "16–19 feb",
+          "city": "Mendoza",
+          "title": "MVD → AEP → MDZ",
+          "detail": "Cuatro noches en Mendoza centro / 5ta Sección."
+        },
+        {
+          "day": "Días 9–16",
+          "date": "20–27 feb",
+          "city": "Buenos Aires",
+          "title": "Estancia principal en Buenos Aires",
+          "detail": "San Nicolás 1er piso verificado para Nubia."
+        },
+        {
+          "day": "Día 17",
+          "date": "28 feb",
+          "city": "Regreso",
+          "title": "Vuelo directo nocturno EZE → MEX",
+          "detail": "Sale 23:55 en 787-9 sin escalas."
+        }
       ],
       "pros": [
         "El vuelo más cómodo de todos: Boeing 787-9 directo ida y vuelta sin escalas",
@@ -1566,11 +2052,41 @@
         "schedule": "23:55 → 06:35+1"
       },
       "itinerary": [
-        { "day": "Día 1", "date": "19 ene", "city": "Buenos Aires", "title": "Vuelo directo MEX → EZE", "detail": "Aeroméxico 787-9 diurno sin escalas." },
-        { "day": "Días 2–9", "date": "20–27 ene", "city": "Buenos Aires", "title": "Buenos Aires en verano", "detail": "Ocho días completos en la ciudad." },
-        { "day": "Días 10–13", "date": "28 ene – 1 feb", "city": "Mendoza", "title": "Vuelo AEP ↔ MDZ · Casa 5ta Sección", "detail": "Disponible Casa 5ta Sección (1 planta, MX$8,639)." },
-        { "day": "Días 14–16", "date": "1–4 feb", "city": "Montevideo", "title": "Cruce AEP ↔ MVD (ida y vuelta)", "detail": "Tres noches en Montevideo y regreso a Buenos Aires para tomar el 787-9 nocturno." },
-        { "day": "Día 17", "date": "4 feb", "city": "Regreso", "title": "Vuelo directo EZE → MEX", "detail": "Sale 23:55 directo a CDMX sin escalas." }
+        {
+          "day": "Día 1",
+          "date": "19 ene",
+          "city": "Buenos Aires",
+          "title": "Vuelo directo MEX → EZE",
+          "detail": "Aeroméxico 787-9 diurno sin escalas."
+        },
+        {
+          "day": "Días 2–9",
+          "date": "20–27 ene",
+          "city": "Buenos Aires",
+          "title": "Buenos Aires en verano",
+          "detail": "Ocho días completos en la ciudad."
+        },
+        {
+          "day": "Días 10–13",
+          "date": "28 ene – 1 feb",
+          "city": "Mendoza",
+          "title": "Vuelo AEP ↔ MDZ · Casa 5ta Sección",
+          "detail": "Disponible Casa 5ta Sección (1 planta, MX$8,639)."
+        },
+        {
+          "day": "Días 14–16",
+          "date": "1–4 feb",
+          "city": "Montevideo",
+          "title": "Cruce AEP ↔ MVD (ida y vuelta)",
+          "detail": "Tres noches en Montevideo y regreso a Buenos Aires para tomar el 787-9 nocturno."
+        },
+        {
+          "day": "Día 17",
+          "date": "4 feb",
+          "city": "Regreso",
+          "title": "Vuelo directo EZE → MEX",
+          "detail": "Sale 23:55 directo a CDMX sin escalas."
+        }
       ],
       "pros": [
         "Cero escalas internacionales en ambos sentidos en 787-9",
@@ -1661,13 +2177,55 @@
         "schedule": "10:20 → 22:05"
       },
       "itinerary": [
-        { "day": "Día 1", "date": "15 ene", "city": "Montevideo", "title": "MEX → MVD (1 escala)", "detail": "Llegada por la noche a Montevideo." },
-        { "day": "Días 2–3", "date": "16–17 ene", "city": "Montevideo", "title": "Montevideo", "detail": "Dos días completos en Uruguay." },
-        { "day": "Día 4", "date": "18 ene", "city": "Mendoza", "title": "Cruce MVD → BA y vuelo AEP → MDZ", "detail": "Vuelo interno únicamente por Aeroparque." },
-        { "day": "Días 5–7", "date": "19–21 ene", "city": "Mendoza", "title": "Mendoza centro / 5ta Sección", "detail": "Tres días completos en Mendoza." },
-        { "day": "Día 8", "date": "22 ene", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "Ocho noches en Buenos Aires." },
-        { "day": "Días 9–15", "date": "23–29 ene", "city": "Buenos Aires", "title": "Siete días completos en Buenos Aires", "detail": "Actividades y recorridos." },
-        { "day": "Día 16", "date": "30 ene", "city": "Regreso", "title": "Vuelta extra BA → MVD y vuelo a CDMX", "detail": "Requiere cruzar de regreso a Montevideo antes del vuelo internacional." }
+        {
+          "day": "Día 1",
+          "date": "15 ene",
+          "city": "Montevideo",
+          "title": "MEX → MVD (1 escala)",
+          "detail": "Llegada por la noche a Montevideo."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "16–17 ene",
+          "city": "Montevideo",
+          "title": "Montevideo",
+          "detail": "Dos días completos en Uruguay."
+        },
+        {
+          "day": "Día 4",
+          "date": "18 ene",
+          "city": "Mendoza",
+          "title": "Cruce MVD → BA y vuelo AEP → MDZ",
+          "detail": "Vuelo interno únicamente por Aeroparque."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "19–21 ene",
+          "city": "Mendoza",
+          "title": "Mendoza centro / 5ta Sección",
+          "detail": "Tres días completos en Mendoza."
+        },
+        {
+          "day": "Día 8",
+          "date": "22 ene",
+          "city": "Buenos Aires",
+          "title": "Vuelo MDZ → AEP",
+          "detail": "Ocho noches en Buenos Aires."
+        },
+        {
+          "day": "Días 9–15",
+          "date": "23–29 ene",
+          "city": "Buenos Aires",
+          "title": "Siete días completos en Buenos Aires",
+          "detail": "Actividades y recorridos."
+        },
+        {
+          "day": "Día 16",
+          "date": "30 ene",
+          "city": "Regreso",
+          "title": "Vuelta extra BA → MVD y vuelo a CDMX",
+          "detail": "Requiere cruzar de regreso a Montevideo antes del vuelo internacional."
+        }
       ],
       "pros": [
         "Tarifa internacional más baja (MX$78,360 Copa / MX$79,360 AM+LATAM los 5 con maletas)",
@@ -1694,7 +2252,9 @@
       "aircraftBadge": "Copa / AM+LATAM redondo",
       "carnaval": false,
       "carnavalNote": "Post-Carnaval",
-      "otherViableDates": ["6–21 feb (15n · incluye Carnaval)"],
+      "otherViableDates": [
+        "6–21 feb (15n · incluye Carnaval)"
+      ],
       "intlTotal": 79360,
       "intlAltNote": "AM+LATAM redondo c/maleta: MX$79,360 los 5 (MX$15,872 p/p). Copa redondo c/maleta: MX$78,360 los 5 (MX$15,672 p/p).",
       "intlExtraOption": {
@@ -1758,13 +2318,55 @@
         "schedule": "10:20 → 22:05"
       },
       "itinerary": [
-        { "day": "Día 1", "date": "12 feb", "city": "Montevideo", "title": "MEX → MVD (1 escala)", "detail": "Inicio post-Carnaval en Montevideo." },
-        { "day": "Días 2–3", "date": "13–14 feb", "city": "Montevideo", "title": "Montevideo", "detail": "Dos días completos en Uruguay." },
-        { "day": "Día 4", "date": "15 feb", "city": "Mendoza", "title": "Cruce MVD → BA y vuelo AEP → MDZ", "detail": "Solo Aeroparque (AEP). Casa 5ta Sección disponible." },
-        { "day": "Días 5–7", "date": "16–18 feb", "city": "Mendoza", "title": "Mendoza centro y 5ta Sección", "detail": "Tres días completos en Mendoza." },
-        { "day": "Día 8", "date": "19 feb", "city": "Buenos Aires", "title": "Vuelo MDZ → AEP", "detail": "San Nicolás 1er piso verificado disponible (MX$26,281)." },
-        { "day": "Días 9–16", "date": "20–27 feb", "city": "Buenos Aires", "title": "Ocho días completos en Buenos Aires", "detail": "Base en San Nicolás 1er piso." },
-        { "day": "Día 17", "date": "28 feb", "city": "Regreso", "title": "Vuelta extra a Montevideo y vuelo a CDMX", "detail": "Requiere regresar de Buenos Aires a Montevideo (avión o Buquebus) antes del vuelo de salida." }
+        {
+          "day": "Día 1",
+          "date": "12 feb",
+          "city": "Montevideo",
+          "title": "MEX → MVD (1 escala)",
+          "detail": "Inicio post-Carnaval en Montevideo."
+        },
+        {
+          "day": "Días 2–3",
+          "date": "13–14 feb",
+          "city": "Montevideo",
+          "title": "Montevideo",
+          "detail": "Dos días completos en Uruguay."
+        },
+        {
+          "day": "Día 4",
+          "date": "15 feb",
+          "city": "Mendoza",
+          "title": "Cruce MVD → BA y vuelo AEP → MDZ",
+          "detail": "Solo Aeroparque (AEP). Casa 5ta Sección disponible."
+        },
+        {
+          "day": "Días 5–7",
+          "date": "16–18 feb",
+          "city": "Mendoza",
+          "title": "Mendoza centro y 5ta Sección",
+          "detail": "Tres días completos en Mendoza."
+        },
+        {
+          "day": "Día 8",
+          "date": "19 feb",
+          "city": "Buenos Aires",
+          "title": "Vuelo MDZ → AEP",
+          "detail": "San Nicolás 1er piso verificado disponible (MX$26,281)."
+        },
+        {
+          "day": "Días 9–16",
+          "date": "20–27 feb",
+          "city": "Buenos Aires",
+          "title": "Ocho días completos en Buenos Aires",
+          "detail": "Base en San Nicolás 1er piso."
+        },
+        {
+          "day": "Día 17",
+          "date": "28 feb",
+          "city": "Regreso",
+          "title": "Vuelta extra a Montevideo y vuelo a CDMX",
+          "detail": "Requiere regresar de Buenos Aires a Montevideo (avión o Buquebus) antes del vuelo de salida."
+        }
       ],
       "pros": [
         "Boleto internacional económico en fechas post-Carnaval con alojamientos verificados disponibles",

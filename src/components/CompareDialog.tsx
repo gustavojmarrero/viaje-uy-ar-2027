@@ -52,7 +52,7 @@ export function CompareDialog({
             Comparación lado a lado ({trips.length} opciones)
           </h1>
           <p className="dialog-subtitle">
-            Mismos criterios de equipaje (23 kg por persona) y extras seleccionados.
+            Gastos totales completos para 5 adultos y por persona (vuelos, internos, hospedaje elegido o predeterminado, traslados, seguro y Hertz si está activo).
           </p>
         </div>
         <button
@@ -112,14 +112,21 @@ export function CompareDialog({
                     </button>
                   </div>
 
-                  <div className="tabular">
-                    <span className="metric-label">Por persona</span>
-                    <span className="metric-big">{formatMXN(cost.perPerson)}</span>
-                    <span className="metric-sub">
-                      Total 5 adultos: <strong>{formatMXN(cost.total5)}</strong>
+                  <div className="compare-total-head tabular">
+                    <div>
+                      <span className="metric-label">Gasto total · 5 adultos</span>
+                      <span className="metric-big">{formatMXN(cost.total5)}</span>
+                    </div>
+                    <div>
+                      <span className="metric-label">Por persona</span>
+                      <span className="compare-pp-value">
+                        {formatMXN(cost.perPerson)} p/p
+                      </span>
+                    </div>
+                    <span className="metric-sub compare-diff-line">
                       {diff > 0
-                        ? ` (+${formatMXN(diff)} vs la menor)`
-                        : ' (menor total de tus favoritas)'}
+                        ? `+${formatMXN(diff)} vs la menor de tus favoritas`
+                        : 'Menor gasto total de tus favoritas'}
                     </span>
                   </div>
 
@@ -146,17 +153,44 @@ export function CompareDialog({
                     <div className="compare-row">
                       <dt>Internos AEP y cruce MVD</dt>
                       <dd className="tabular">
-                        {formatMXN(cost.mdzInternal + cost.mvdCrossing)} ({cost.mdzOptionName} + {cost.mvdOptionName})
+                        {formatMXN(cost.mdzInternal + cost.mvdCrossing)} ({formatMXN(Math.round((cost.mdzInternal + cost.mvdCrossing) / 5))} p/p) — {cost.mdzOptionName} + {cost.mvdOptionName}
                       </dd>
                     </div>
 
                     <div className="compare-row">
-                      <dt>Alojamientos elegidos ({trip.nights} noches)</dt>
+                      <dt>Hospedaje ({trip.nights} noches, 3 ciudades)</dt>
                       <dd className="tabular">
-                        {formatMXN(cost.staysTotal)} —{' '}
+                        {formatMXN(cost.staysTotal)} ({formatMXN(Math.round(cost.staysTotal / 5))} p/p) —{' '}
                         {trip.stops
                           .map((s) => `${s.cityName}: ${cost.staysByCity[s.cityId].stay.name}`)
                           .join('; ')}
+                      </dd>
+                    </div>
+
+                    <div className="compare-row">
+                      <dt>Posicionamiento en México</dt>
+                      <dd className="tabular">
+                        {cost.mxPositioning > 0
+                          ? `${formatMXN(cost.mxPositioning)} (${formatMXN(Math.round(cost.mxPositioning / 5))} p/p prom.) — ${trip.mxPositioningLabel}`
+                          : 'Excluido en los filtros'}
+                      </dd>
+                    </div>
+
+                    <div className="compare-row">
+                      <dt>Van privada y traslados locales</dt>
+                      <dd className="tabular">
+                        {cost.vanBase > 0
+                          ? `${formatMXN(cost.van)} (${formatMXN(Math.round(cost.van / 5))} p/p)${cost.vanDiscount > 0 ? ` · incluye −${formatMXN(cost.vanDiscount)} por Hertz` : ''}`
+                          : 'Excluida en los filtros'}
+                      </dd>
+                    </div>
+
+                    <div className="compare-row">
+                      <dt>Seguro médico internacional (5)</dt>
+                      <dd className="tabular">
+                        {cost.insurance > 0
+                          ? `${formatMXN(cost.insurance)} (${formatMXN(Math.round(cost.insurance / 5))} p/p)`
+                          : 'Excluido en los filtros'}
                       </dd>
                     </div>
 
@@ -168,9 +202,6 @@ export function CompareDialog({
                           {cost.hertzItems
                             .map((i) => `${i.cityName} ${i.days}d (${i.shortLabel})`)
                             .join(', ')}
-                          {cost.vanDiscount > 0
-                            ? ` · −${formatMXN(cost.vanDiscount)} van`
-                            : ''}
                         </dd>
                       </div>
                     )}
@@ -181,10 +212,19 @@ export function CompareDialog({
                     </div>
                   </dl>
 
+                  <div className="compare-total-foot tabular">
+                    <span className="compare-total-foot-label">
+                      Gasto total completo
+                    </span>
+                    <span className="compare-total-foot-values">
+                      <strong>{formatMXN(cost.total5)}</strong> ({formatMXN(cost.perPerson)} p/p)
+                    </span>
+                  </div>
+
                   <button
                     type="button"
                     className="btn-secondary"
-                    style={{ marginTop: 'auto', width: '100%' }}
+                    style={{ width: '100%' }}
                     onClick={() => {
                       onClose();
                       onOpenDetail(trip.id);

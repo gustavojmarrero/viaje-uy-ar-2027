@@ -113,7 +113,7 @@ export function TripCard({
       <div>
         <div className="card-price-block">
           <div>
-            <span className="price-pp-label">Por persona (estimado total)</span>
+            <span className="price-pp-label">Gasto total por persona</span>
             <span className="price-pp-value tabular">
               {formatMXN(cost.perPerson)}
             </span>
@@ -126,13 +126,47 @@ export function TripCard({
           </div>
         </div>
 
-        <p className="price-intl-note tabular">
-          Vuelo internacional: {formatMXN(Math.round(cost.intl / 5))} p/p ({formatMXN(cost.intl)} los 5, c/maleta 23 kg)
-        </p>
+        <dl
+          className="card-cost-grid tabular"
+          aria-label="Desglose de gastos totales"
+        >
+          <div className="card-cost-cell">
+            <dt>Vuelos intl.</dt>
+            <dd>{formatMXN(cost.intl)}</dd>
+          </div>
+          <div className="card-cost-cell">
+            <dt>Internos + MVD</dt>
+            <dd>{formatMXN(cost.mdzInternal + cost.mvdCrossing)}</dd>
+          </div>
+          <div className="card-cost-cell">
+            <dt>Hospedaje ({trip.nights}n)</dt>
+            <dd>{formatMXN(cost.staysTotal)}</dd>
+          </div>
+          <div className="card-cost-cell">
+            <dt>Posic. MX</dt>
+            <dd>
+              {cost.mxPositioning > 0
+                ? formatMXN(cost.mxPositioning)
+                : 'Excluido'}
+            </dd>
+          </div>
+          <div className="card-cost-cell">
+            <dt>Van / traslados</dt>
+            <dd>
+              {cost.vanBase > 0 ? formatMXN(cost.van) : 'Excluida'}
+            </dd>
+          </div>
+          <div className="card-cost-cell">
+            <dt>Seguro (5)</dt>
+            <dd>
+              {cost.insurance > 0 ? formatMXN(cost.insurance) : 'Excluido'}
+            </dd>
+          </div>
+        </dl>
 
         {cost.hertzItems.length > 0 && (
           <p className="price-hertz-note tabular">
-            Hertz incluido ({cost.hertzItems.map((i) => `${i.airportCode} ${i.days}d`).join(' + ')}):{' '}
+            Hertz ({cost.hertzItems.map((i) => `${i.airportCode} ${i.days}d`).join(' + ')}):{' '}
             {formatMXN(cost.hertzTotal)} ({formatMXN(Math.round(cost.hertzTotal / 5))} p/p)
             {cost.vanDiscount > 0 ? ` · −${formatMXN(cost.vanDiscount)} van` : ''}
           </p>

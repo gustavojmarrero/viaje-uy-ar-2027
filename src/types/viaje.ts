@@ -131,6 +131,15 @@ export interface TransportOption {
   total5: number;
 }
 
+export interface AirbnbSubRatings {
+  limpieza: number;
+  veracidad: number;
+  llegada: number;
+  comunicacion: number;
+  ubicacion: number;
+  calidadPrecio: number;
+}
+
 export interface Accommodation {
   id: string;
   cityId: CityId;
@@ -139,6 +148,7 @@ export interface Accommodation {
   zone: string;
   photo: string;
   rating: string;
+  subRatings?: AirbnbSubRatings;
   beds: string;
   bathrooms: string;
   accessibilityStatus: AccessibilityStatus;
