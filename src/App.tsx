@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   Briefcase,
   Calendar,
+  Car,
   MapPin,
   Plane,
   Scale,
@@ -10,6 +11,9 @@ import {
 import rawData from './data/viaje.json';
 import {
   computeTripCost,
+  DEFAULT_HERTZ_SELECTION,
+  formatMXN,
+  getActiveHertzSummary,
   getStayPrice,
   type ExtraToggles,
   type TripOverrides,
@@ -23,6 +27,7 @@ import type {
 } from './types/viaje';
 import { TripCard } from './components/TripCard';
 import { StayCard } from './components/StayCard';
+import { HertzRentalsSection } from './components/HertzRentalsSection';
 import { TripDetailDialog } from './components/TripDetailDialog';
 import { CompareDialog } from './components/CompareDialog';
 
@@ -39,6 +44,7 @@ export function App() {
     includeMxPositioning: true,
     includeVan: true,
     includeInsurance: true,
+    hertz: DEFAULT_HERTZ_SELECTION,
   });
   const [overridesMap, setOverridesMap] = useState<Record<string, TripOverrides>>({});
   const [favorites, setFavorites] = useState<string[]>(() => {
@@ -152,6 +158,11 @@ export function App() {
       },
     }));
   };
+
+  const hertzSummary = useMemo(
+    () => getActiveHertzSummary(toggles.hertz, data, 9),
+    [toggles.hertz],
+  );
 
   const resetFilters = () => {
     setMonth('all');
@@ -345,6 +356,18 @@ export function App() {
                 />
                 <span>Seguro médico (5)</span>
               </label>
+
+              <a
+                href="#renta-hertz"
+                className={`hertz-jump-chip tabular${hertzSummary.count > 0 ? ' hertz-jump-chip--active' : ''}`}
+              >
+                <Car size={15} strokeWidth={1.85} aria-hidden="true" />
+                <span>
+                  {hertzSummary.count === 0
+                    ? 'Renta Hertz (ver costos)'
+                    : `Hertz: ${hertzSummary.shortLabels.join(' + ')} (+${formatMXN(hertzSummary.total5)})`}
+                </span>
+              </a>
             </div>
 
             <div className="results-count tabular" aria-live="polite">
@@ -396,6 +419,18 @@ export function App() {
               ))}
             </div>
           )}
+
+          <HertzRentalsSection
+            data={data}
+            hertz={toggles.hertz}
+            includeVan={toggles.includeVan}
+            onChangeHertz={(nextHertz) =>
+              setToggles((prev) => ({
+                ...prev,
+                hertz: nextHertz,
+              }))
+            }
+          />
 
           <section
             className="showcase-section"

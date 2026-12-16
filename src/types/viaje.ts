@@ -3,6 +3,53 @@ export type OriginFilter = 'all' | 'MEX' | 'CUN';
 export type SortKey = 'vueltas' | 'costo' | 'comodidad';
 export type CityId = 'mvd' | 'mza' | 'ba';
 export type AccessibilityStatus = 'verified' | 'caution' | 'pending';
+export type HertzMzaTier = 'spin7' | 'sw4';
+
+export interface HertzSelection {
+  mvd: boolean;
+  mza: boolean;
+  mzaTier: HertzMzaTier;
+  ba: boolean;
+}
+
+export interface HertzVehicleOption {
+  id: string;
+  label: string;
+  shortLabel: string;
+  category: string;
+  usdPerDay: number;
+  usdRangeLabel: string;
+  mxnPerDay: number;
+  extrasLabel: string;
+  extrasFlatMxn?: number;
+  extrasPerDayMxn?: number;
+  luggageNote: string;
+}
+
+export interface HertzDestination {
+  cityId: CityId;
+  cityName: string;
+  branchName: string;
+  airportCode: string;
+  defaultDays: number;
+  daysRule: 'fixed' | 'byBaNights';
+  vanDiscountMxn: number;
+  vanDiscountNote: string;
+  practicalNote: string;
+  recommendation: 'recommended' | 'optional' | 'caution';
+  recommendationLabel: string;
+  bookingUrl: string;
+  bookingDomain: string;
+  options: HertzVehicleOption[];
+}
+
+export interface HertzRentalsData {
+  fxNote: string;
+  transparencyNote: string;
+  requirementsTitle: string;
+  requirements: string[];
+  destinations: HertzDestination[];
+}
 
 export interface RouteStop {
   cityId: CityId;
@@ -142,5 +189,6 @@ export interface ViajeData {
   };
   accommodations: Record<CityId, Accommodation[]>;
   aircraftComparison: AircraftComparison[];
+  hertzRentals: HertzRentalsData;
   trips: TripOption[];
 }

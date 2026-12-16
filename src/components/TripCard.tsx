@@ -130,6 +130,14 @@ export function TripCard({
           Vuelo internacional: {formatMXN(Math.round(cost.intl / 5))} p/p ({formatMXN(cost.intl)} los 5, c/maleta 23 kg)
         </p>
 
+        {cost.hertzItems.length > 0 && (
+          <p className="price-hertz-note tabular">
+            Hertz incluido ({cost.hertzItems.map((i) => `${i.airportCode} ${i.days}d`).join(' + ')}):{' '}
+            {formatMXN(cost.hertzTotal)} ({formatMXN(Math.round(cost.hertzTotal / 5))} p/p)
+            {cost.vanDiscount > 0 ? ` · −${formatMXN(cost.vanDiscount)} van` : ''}
+          </p>
+        )}
+
         <button
           type="button"
           className="card-cta"

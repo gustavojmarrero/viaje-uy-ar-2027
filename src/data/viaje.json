@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "15 de diciembre de 2026",
+    "updatedAt": "16 de diciembre de 2026",
     "travelers": 5,
     "travelersSummary": "5 adultos: Gustavo y Sandy (Mérida), Raymundo (Orizaba), Nubia y Héctor (CDMX)",
     "accessibilityRule": "Nubia no puede usar elevador: solo 1 planta o máximo 1er–3er piso por escalera cómoda.",
@@ -412,6 +412,117 @@
       "tier": "tight"
     }
   ],
+  "hertzRentals": {
+    "fxNote": "Estimados de temporada alta verano 2027 con CDW básico, kilometraje ilimitado e impuestos (ref. 1 USD = MX$20.00).",
+    "transparencyNote": "hertz.com.uy y hertz.com.ar tienen protección Cloudflare para consultas automatizadas, por eso los montos son estimados de verano 2027. Abre el enlace directo de cada país para cotizar la tarifa exacta al reservar.",
+    "requirementsTitle": "Requisitos clave para mexicanos en Hertz",
+    "requirements": [
+      "Licencia mexicana vigente (en español; no requiere permiso internacional).",
+      "Pasaporte vigente del conductor titular.",
+      "Tarjeta de crédito física internacional a nombre del titular para el bloqueo de franquicia (no aceptan débito ni prepago)."
+    ],
+    "destinations": [
+      {
+        "cityId": "mvd",
+        "cityName": "Montevideo",
+        "branchName": "Hertz Aeropuerto Carrasco",
+        "airportCode": "MVD",
+        "defaultDays": 3,
+        "daysRule": "fixed",
+        "vanDiscountMxn": 2400,
+        "vanDiscountNote": "Cubre traslados en aeropuerto Carrasco (MVD)",
+        "practicalNote": "Útil si salen a Punta del Este, Colonia o bodegas de Canelones; solo dentro de Montevideo conviene más Uber o van.",
+        "recommendation": "optional",
+        "recommendationLabel": "Útil para salir de ciudad",
+        "bookingUrl": "https://www.hertz.com.uy/",
+        "bookingDomain": "hertz.com.uy",
+        "options": [
+          {
+            "id": "spin7",
+            "label": "Minivan / SUV 7 pasajeros automática (Chevrolet Spin 7p o similar)",
+            "shortLabel": "Spin 7p / SUV",
+            "category": "Minivan / SUV 7 pasajeros AT",
+            "usdPerDay": 180,
+            "usdRangeLabel": "rango verano USD 160–220/día",
+            "mxnPerDay": 3600,
+            "extrasLabel": "Gasolina y peajes est.",
+            "extrasFlatMxn": 2200,
+            "luggageNote": "Para 5 adultos, 5 maletas de 20 kg y 5 carry-on; un sedán no cabe."
+          }
+        ]
+      },
+      {
+        "cityId": "mza",
+        "cityName": "Mendoza",
+        "branchName": "Hertz Aeropuerto El Plumerillo",
+        "airportCode": "MDZ",
+        "defaultDays": 4,
+        "daysRule": "fixed",
+        "vanDiscountMxn": 2200,
+        "vanDiscountNote": "Cubre traslados en aeropuerto El Plumerillo (MDZ)",
+        "practicalNote": "Buena opción para alta montaña y Potrerillos; el día de bodegas conviene chofer o tour por tolerancia cero de alcohol en Argentina.",
+        "recommendation": "recommended",
+        "recommendationLabel": "Práctica para montaña",
+        "bookingUrl": "https://www.hertz.com.ar/",
+        "bookingDomain": "hertz.com.ar",
+        "options": [
+          {
+            "id": "spin7",
+            "label": "7 pasajeros (Chevrolet Spin AT o similar)",
+            "shortLabel": "Spin 7p AT",
+            "category": "Minivan 7 pasajeros AT",
+            "usdPerDay": 125,
+            "usdRangeLabel": "rango USD 90–150/día",
+            "mxnPerDay": 2500,
+            "extrasLabel": "Gasolina y cochera est.",
+            "extrasFlatMxn": 2500,
+            "luggageNote": "Para 5 adultos con 5 maletas de 20 kg y 5 carry-on."
+          },
+          {
+            "id": "sw4",
+            "label": "SUV grande 4x4 (Toyota SW4 o similar)",
+            "shortLabel": "SUV 4x4 SW4",
+            "category": "SUV grande 4x4 AT",
+            "usdPerDay": 240,
+            "usdRangeLabel": "rango USD 200–300/día",
+            "mxnPerDay": 4800,
+            "extrasLabel": "Gasolina y cochera est.",
+            "extrasFlatMxn": 2500,
+            "luggageNote": "Más holgada para 5 maletas de 20 kg y caminos de alta montaña."
+          }
+        ]
+      },
+      {
+        "cityId": "ba",
+        "cityName": "Buenos Aires",
+        "branchName": "Hertz Aeroparque",
+        "airportCode": "AEP",
+        "defaultDays": 9,
+        "daysRule": "byBaNights",
+        "vanDiscountMxn": 3600,
+        "vanDiscountNote": "Cubre traslados locales en Aeroparque (AEP)",
+        "practicalNote": "En Palermo, Recoleta o San Nicolás suele ser más cómodo y barato moverse en 2 Ubers o Cabify que pagar renta y cochera para camioneta grande.",
+        "recommendation": "caution",
+        "recommendationLabel": "Suele convenir Uber/Cabify",
+        "bookingUrl": "https://www.hertz.com.ar/",
+        "bookingDomain": "hertz.com.ar",
+        "options": [
+          {
+            "id": "spin7",
+            "label": "Minivan / SUV 7 pasajeros automática (Chevrolet Spin AT o similar)",
+            "shortLabel": "Spin 7p AT",
+            "category": "Minivan / SUV 7 pasajeros AT",
+            "usdPerDay": 125,
+            "usdRangeLabel": "temporada alta verano",
+            "mxnPerDay": 2500,
+            "extrasLabel": "cochera y gasolina (~MX$550/día)",
+            "extrasPerDayMxn": 550,
+            "luggageNote": "Ajusta los días automáticamente según 8 o 9 noches en Buenos Aires."
+          }
+        ]
+      }
+    ]
+  },
   "trips": [
     {
       "id": "term-mvd-mex-19ene",

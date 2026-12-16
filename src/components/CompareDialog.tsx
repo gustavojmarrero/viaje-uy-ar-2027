@@ -160,6 +160,21 @@ export function CompareDialog({
                       </dd>
                     </div>
 
+                    {cost.hertzItems.length > 0 && (
+                      <div className="compare-row">
+                        <dt>Renta de auto (Hertz)</dt>
+                        <dd className="tabular">
+                          {formatMXN(cost.hertzTotal)} ({formatMXN(Math.round(cost.hertzTotal / 5))} p/p) —{' '}
+                          {cost.hertzItems
+                            .map((i) => `${i.cityName} ${i.days}d (${i.shortLabel})`)
+                            .join(', ')}
+                          {cost.vanDiscount > 0
+                            ? ` · −${formatMXN(cost.vanDiscount)} van`
+                            : ''}
+                        </dd>
+                      </div>
+                    )}
+
                     <div className="compare-row">
                       <dt>Carnaval (6–9 feb)</dt>
                       <dd>{trip.carnavalNote}</dd>

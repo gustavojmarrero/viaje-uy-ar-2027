@@ -1,14 +1,21 @@
-import { useState } from 'react';
-import { Heart, X } from 'lucide-react';
+import { useId, useState } from 'react';
+import { ExternalLink, Heart, X } from 'lucide-react';
 import {
+  computeHertzDestinationCost,
   computeTripCost,
   formatMXN,
   getStayPrice,
+  getTripCityNights,
   type ExtraToggles,
   type TripOverrides,
 } from '../lib/pricing';
 import { useModalDialog } from '../lib/useDialog';
-import type { CityId, TripOption, ViajeData } from '../types/viaje';
+import type {
+  CityId,
+  HertzMzaTier,
+  TripOption,
+  ViajeData,
+} from '../types/viaje';
 import { StayCard } from './StayCard';
 
 interface TripDetailDialogProps {
@@ -42,6 +49,7 @@ export function TripDetailDialog({
 }: TripDetailDialogProps) {
   const [tab, setTab] = useState<DetailTab>('costos');
   const [stayCity, setStayCity] = useState<CityId>('mza');
+  const idPrefix = useId();
   const dialogRef = useModalDialog(trip !== null, onClose);
 
   const cost = trip ? computeTripCost(trip, data, toggles, overrides) : null;
@@ -257,7 +265,9 @@ export function TripDetailDialog({
                             Van privada local (aeropuertos y puerto)
                           </span>
                           <span className="breakdown-desc">
-                            Traslados grupales para 5 adultos con 5 maletas grandes
+                            {cost.vanDiscount > 0
+                              ? `Base ${formatMXN(cost.vanBase)} menos ${formatMXN(cost.vanDiscount)} por traslados de aeropuerto cubiertos con Hertz`
+                              : 'Traslados grupales para 5 adultos con 5 maletas grandes'}
                           </span>
                         </div>
                         <div className="breakdown-amounts">
@@ -270,6 +280,30 @@ export function TripDetailDialog({
                         </div>
                       </li>
                     )}
+
+                    {cost.hertzItems.map((item) => (
+                      <li
+                        key={`hertz-${item.cityId}`}
+                        className="breakdown-item"
+                      >
+                        <div>
+                          <span className="breakdown-title">
+                            Hertz {item.cityName} ({item.airportCode}) · {item.days} días
+                          </span>
+                          <span className="breakdown-desc">
+                            {item.optionLabel} — renta {formatMXN(item.rentalMxn)} + gasolina/peajes o cochera {formatMXN(item.extrasMxn)}
+                          </span>
+                        </div>
+                        <div className="breakdown-amounts">
+                          <span className="breakdown-total">
+                            {formatMXN(item.total5)}
+                          </span>
+                          <span className="breakdown-pp">
+                            {formatMXN(item.perPerson)} p/p
+                          </span>
+                        </div>
+                      </li>
+                    ))}
 
                     {toggles.includeInsurance && (
                       <li className="breakdown-item">
@@ -496,6 +530,149 @@ export function TripDetailDialog({
                       </span>
                     </label>
                   </div>
+                </section>
+
+                <section className="detail-block">
+                  <h2 className="detail-heading">
+                    Renta de auto en Hertz por ciudad (opcional)
+                  </h2>
+                  <p className="detail-block-note">
+                    {data.hertzRentals.fxNote}{' '}
+                    {toggles.includeVan
+                      ? 'Al activar una ciudad se descuenta automáticamente el traslado en van de su aeropuerto.'
+                      : 'Activa las ciudades que quieras sumar a este presupuesto.'}
+                  </p>
+                  <div className="option-list">
+                    {data.hertzRentals.destinations.map((dest) => {
+                      const days =
+                        dest.daysRule === 'byBaNights'
+                          ? getTripCityNights(trip, 'ba')
+                          : dest.defaultDays;
+                      const calc = computeHertzDestinationCost(
+                        dest,
+                        days,
+                        toggles.hertz.mzaTier,
+                        data.meta.travelers,
+                      );
+                      const checked = toggles.hertz[dest.cityId];
+                      const checkId = `${idPrefix}-dlg-hertz-${dest.cityId}`;
+
+                      return (
+                        <div
+                          key={dest.cityId}
+                          className={`hertz-dialog-card${checked ? ' hertz-dialog-card--active' : ''}`}
+                        >
+                          <label htmlFor={checkId} className="hertz-dialog-row">
+                            <span className="option-left">
+                              <input
+                                id={checkId}
+                                type="checkbox"
+                                checked={checked}
+                                onChange={(e) =>
+                                  onChangeToggles({
+                                    ...toggles,
+                                    hertz: {
+                                      ...toggles.hertz,
+                                      [dest.cityId]: e.target.checked,
+                                    },
+                                  })
+                                }
+                              />
+                              <span>
+                                <span className="option-name">
+                                  Hertz {dest.cityName} · {dest.airportCode} ({days} días)
+                                </span>
+                                <span className="option-meta">
+                                  {calc.option.label} — USD {calc.option.usdPerDay}/día ({calc.option.usdRangeLabel}).{' '}
+                                  {toggles.includeVan
+                                    ? `Descuenta −${formatMXN(dest.vanDiscountMxn)} de van en ${dest.airportCode}.`
+                                    : dest.practicalNote}
+                                </span>
+                              </span>
+                            </span>
+                            <span className="option-price tabular">
+                              <span>{formatMXN(calc.total5)}</span>
+                              <span className="breakdown-pp">
+                                {formatMXN(calc.perPerson)} p/p
+                              </span>
+                            </span>
+                          </label>
+
+                          {dest.options.length > 1 && (
+                            <fieldset className="hertz-dialog-tiers">
+                              <legend className="sr-only">
+                                Elegir vehículo en {dest.cityName}
+                              </legend>
+                              {dest.options.map((opt) => {
+                                const optCalc = computeHertzDestinationCost(
+                                  dest,
+                                  days,
+                                  opt.id as HertzMzaTier,
+                                  data.meta.travelers,
+                                );
+                                const rId = `${idPrefix}-dlg-mza-${opt.id}`;
+                                const isSel = toggles.hertz.mzaTier === opt.id;
+                                return (
+                                  <label
+                                    key={opt.id}
+                                    htmlFor={rId}
+                                    className={`hertz-mini-radio${isSel ? ' hertz-mini-radio--active' : ''}`}
+                                  >
+                                    <input
+                                      id={rId}
+                                      type="radio"
+                                      name={`${idPrefix}-dlg-mza-tier`}
+                                      checked={isSel}
+                                      onChange={() =>
+                                        onChangeToggles({
+                                          ...toggles,
+                                          hertz: {
+                                            ...toggles.hertz,
+                                            mzaTier: opt.id as HertzMzaTier,
+                                          },
+                                        })
+                                      }
+                                    />
+                                    <span className="tabular">
+                                      {opt.shortLabel} ({formatMXN(optCalc.total5)} · {formatMXN(optCalc.perPerson)} p/p)
+                                    </span>
+                                  </label>
+                                );
+                              })}
+                            </fieldset>
+                          )}
+
+                          <div className="hertz-dialog-foot">
+                            <span className="hertz-dialog-tip">
+                              {dest.practicalNote}
+                            </span>
+                            <a
+                              href={dest.bookingUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="hertz-inline-link"
+                            >
+                              <span>
+                                {dest.bookingDomain}
+                                <span className="sr-only">
+                                  {' '}
+                                  (cotizar {dest.cityName})
+                                </span>
+                              </span>
+                              <ExternalLink
+                                size={13}
+                                strokeWidth={1.9}
+                                aria-hidden="true"
+                              />
+                            </a>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                  <p className="detail-block-note" style={{ marginTop: '10px', marginBottom: 0 }}>
+                    <strong>Requisitos:</strong> licencia mexicana vigente, pasaporte y tarjeta de crédito física internacional del titular (no débito ni prepago).
+                  </p>
                 </section>
 
                 <section className="detail-block">
