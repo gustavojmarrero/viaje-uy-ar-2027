@@ -134,7 +134,7 @@ $('pform').onsubmit=e=>{e.preventDefault();const v=$('clave').value.trim();if(!v
 const snap=async e=>{const file=e.target.files[0];e.target.value='';if(!file)return;run?.abort();const me=++shotNo,ac=run=new AbortController();show('Leyendo el precio…');
  try{const img=await shrink(file);if(me!==shotNo)return;
   const x=await fetch('/api/precio/foto',{method:'POST',headers:{'content-type':'image/jpeg','x-clave':encodeURIComponent(pinGet())},body:img,signal:ac.signal}),v=await x.json().catch(()=>({}));if(me!==shotNo)return;
-  if(!x.ok){if(x.status===401)pinSet('');show(SAY[v.error]??'No pude leer la foto. Intenta otra vez.');return}
+  if(!x.ok){if(x.status===401)pinSet('');show(v.error==='sin_configurar'&&Array.isArray(v.falta)?`En Vercel: ${v.falta.join('. ')}. Corrígelo y vuelve a desplegar.`:SAY[v.error]??'No pude leer la foto. Intenta otra vez.');return}
   const all=(Array.isArray(v?.prices)?v.prices:[]).filter(p=>Number.isFinite(p?.amount)&&p.amount>0&&p.amount<=MAX).slice(0,12).map(p=>({name:String(p.name??'').slice(0,60),amount:p.amount,usd:p.currency==='USD'}));
   const ok=all.filter(p=>!p.usd),usd=all.length-ok.length,note=usd?` ${usd===1?'Un precio está':usd+' precios están'} en dólares y no se convirtió.`:'';
   if(!ok.length){show(usd?'El precio está en dólares, no en pesos argentinos.':'No encontré un precio claro. Acércate más o tecléalo.');return}
