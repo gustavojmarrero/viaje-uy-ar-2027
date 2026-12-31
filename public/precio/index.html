@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es-MX"><head><meta charset="utf-8">
 <title>Precio a pesos MXN</title>
-<meta name="description" content="Convierte precios en pesos argentinos a pesos mexicanos.">
+<meta name="description" content="Convierte precios en pesos argentinos y uruguayos a pesos mexicanos.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b3b66">
@@ -36,8 +36,23 @@ main{flex:1;display:flex;flex-direction:column;width:100%;max-width:560px;margin
 .to{padding:14px 20px 8px}
 #rate{min-height:44px;padding:0;color:var(--soft);text-align:left;text-decoration:underline;text-underline-offset:4px}
 </style>
+<style>
+#pais{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 16px 10px;padding:4px;background:var(--deep);border-radius:14px}
+#pais button{min-height:44px;border-radius:11px;font-weight:600;color:var(--soft)}
+#pais button[aria-pressed=true]{background:var(--key);color:#fff}
+#two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#two div{border-radius:14px;padding:10px 12px;background:var(--deep)}
+#two .best{background:#fff;color:var(--deep)}
+#two span{display:block;font-size:15px}#two b{display:block;font-size:clamp(20px,6.4vw,28px);font-weight:800;line-height:1.2;white-space:nowrap}
+#two small{display:block;font-size:13px;min-height:1.4em;font-weight:600}
+#iva{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px}
+#iva input{width:22px;height:22px;margin:0;accent-color:var(--sky);flex:none}
+</style>
+<div id="pais" role="group" aria-label="País"><button data-p="ar">Argentina</button><button data-p="uy">Uruguay</button></div>
 <section class="from"><div class="row"><h1 id="fromName">Precio en pesos argentinos</h1><button class="t" id="clear">Borrar</button></div><div class="num" id="from">$0</div></section>
-<section class="to"><div class="row"><span id="toName">Te cuesta en pesos mexicanos</span><button class="t" id="swap" aria-label="Invertir monedas">⇄ Invertir</button></div><div class="num" id="to" aria-live="polite">$0.00</div><button id="rate">Cotización</button></section>
+<section class="to"><div class="row"><span id="toName">Te cuesta en pesos mexicanos</span><button class="t" id="swap" aria-label="Invertir monedas">⇄ Invertir</button></div><div class="num" id="to" aria-live="polite">$0.00</div>
+<div id="two" aria-live="polite" hidden><div id="tc"><span>Con tarjeta</span><b id="tcv"></b><small></small></div><div id="te"><span>En efectivo</span><b id="tev"></b><small></small></div></div>
+<label id="iva" hidden><input type="checkbox" id="ivac">Restaurante o renta de auto: te devuelven el IVA</label><button id="rate">Cotización</button></section>
 
 <style>
 .cam{display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:0 16px 8px}
@@ -78,6 +93,11 @@ dialog .err{color:#a3122a;min-height:1.4em;margin:0 0 6px}
 <dialog id="dlg" aria-labelledby="dt"><form id="form"><h2 id="dt">Ajustar a tu cotización</h2><p>El tipo de cambio se actualiza solo con Bitso. Si Convertir, de MXN a ARS, te da otro número, cópialo aquí y la app se ajusta.</p>
 <label for="qm">Das en MXN<input id="qm" inputmode="decimal" autocomplete="off"></label><label for="qa">Recibes en ARS<input id="qa" inputmode="decimal" autocomplete="off"></label>
 <p class="err" id="err" role="alert"></p><div class="row"><button type="button" id="no">Cancelar</button><button class="ok">Guardar</button></div></form></dialog>
+<dialog id="udlg" aria-labelledby="ut"><form id="uform"><h2 id="ut">Ajustar para Uruguay</h2><p>El tipo de cambio se actualiza solo. Pon aquí tus propios datos para que salga exacto.</p>
+<label for="fee">Comisión de tu tarjeta en el extranjero (%)<input id="fee" inputmode="decimal" autocomplete="off"></label>
+<label for="usdp">A cuánto compraste tus dólares (MXN)<input id="usdp" inputmode="decimal" autocomplete="off" placeholder="Opcional"></label>
+<p class="err" id="uerr" role="alert"></p><div class="row"><button type="button" id="uno">Cancelar</button><button class="ok">Guardar</button></div>
+<p style="margin:14px 0 0;font-size:14px">Datos: BROU por DolarApi y <a href="https://www.exchangerate-api.com" style="color:inherit">Rates By Exchange Rate API</a></p></form></dialog>
 <dialog id="pin" aria-labelledby="pt"><form id="pform"><h2 id="pt">Clave para leer fotos</h2><p>Se pide una sola vez en este teléfono. Es la clave que pusiste en Vercel.</p>
 <label for="clave">Clave<input id="clave" type="password" autocomplete="current-password"></label>
 <p class="err" id="perr" role="alert"></p><div class="row"><button type="button" id="pno">Cancelar</button><button class="ok">Continuar</button></div></form></dialog>
@@ -86,14 +106,26 @@ dialog .err{color:#a3122a;min-height:1.4em;margin:0 0 6px}
 const $=i=>document.getElementById(i),KEY='precio-ars-mxn',MAX=999999999;
 // Mientras llega la primera cotización: captura de Bitso del 30 dic 2026, 11.58 MXN = 995.85 ARS.
 // k es lo que queda tras lo que cobra Convertir, medido con esa misma captura; el diálogo Ajustar lo cambia.
-let s={amt:0,dir:'ars',r:{mxn:11.58,ars:995.85,at:Date.parse('2026-12-30T15:13:00-06:00')},k:.9822,market:null},fresh=false,run=null,shotNo=0;
+let s={amt:0,dir:'ars',r:{mxn:11.58,ars:995.85,at:Date.parse('2026-12-30T15:13:00-06:00')},k:.9822,market:null,
+ // Uruguay: valores del 30 dic 2026 mientras llega el primero. dolar: a cuánto compró sus dólares; sin ese dato, mercado + 2% de ventanilla
+ pais:'ar',uy:{mid:2.0795,usd:.050253,compra:40.25,at:Date.parse('2026-12-30T07:07:00-06:00')},fee:3,dolar:null,iva:false},fresh=false,run=null,shotNo=0;
 const good=r=>r&&[r.mxn,r.ars,r.at].every(Number.isFinite)&&r.mxn>0&&r.ars/r.mxn>1&&r.ars/r.mxn<5000;
-try{const o=JSON.parse(localStorage.getItem(KEY));if(good(o?.r)&&o.r.at>s.r.at)s.r=o.r;if(o?.k>.9&&o.k<1.02)s.k=o.k;if(o?.dir==='mxn')s.dir='mxn'}catch{}
-const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({r:s.r,k:s.k,dir:s.dir}))}catch{}};
+const goodUy=u=>u&&[u.mid,u.usd,u.compra,u.at].every(Number.isFinite)&&u.mid>.5&&u.mid<10&&u.usd>.01&&u.usd<.2&&u.compra>10&&u.compra<200;
+try{const o=JSON.parse(localStorage.getItem(KEY));if(good(o?.r)&&o.r.at>s.r.at)s.r=o.r;if(o?.k>.9&&o.k<1.02)s.k=o.k;if(goodUy(o?.uy)&&o.uy.at>s.uy.at)s.uy=o.uy;if(o?.pais==='uy')s.pais='uy';if(o?.fee>=0&&o.fee<=15)s.fee=o.fee;if(o?.dolar>5&&o.dolar<60)s.dolar=o.dolar;if(o?.dir==='mxn')s.dir='mxn'}catch{}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({r:s.r,k:s.k,dir:s.dir,pais:s.pais,uy:s.uy,fee:s.fee,dolar:s.dolar}))}catch{}};
 const f=(v,d=0)=>'$'+v.toLocaleString('es-MX',{minimumFractionDigits:d,maximumFractionDigits:d});
 const per=()=>s.r.ars/s.r.mxn,toMxn=a=>a/per(),mx=v=>f(v,v>=100000?0:2);
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<2?'de ahora':m<60?`de hace ${m} min`:m<1440?`de hace ${Math.round(m/60)} h`:m<2880?'de ayer':`de hace ${Math.round(m/1440)} días`};
-const draw=()=>{const a=s.dir==='ars',out=a?mx(toMxn(s.amt)):f(s.amt*per()),inp=f(s.amt);
+// Uruguay: UYU que rinde 1 MXN con tarjeta y en efectivo (dólares comprados en México y cambiados allá)
+const card=()=>s.uy.mid*(1-s.fee/100),cash=()=>s.uy.compra/(s.dolar??1.02/s.uy.usd);
+const IVA_FIN=Date.parse('2027-05-01T00:00:00-03:00');   // decreto uruguayo: IVA cero a turistas hasta el 30 abr 2027
+const drawUy=()=>{const a=s.dir==='ars',iva=a&&s.iva&&Date.now()<IVA_FIN,inp=f(s.amt),c=a?s.amt/card()/(iva?1.22:1):s.amt*card(),e=a?s.amt/cash():s.amt*cash(),show=v=>a?mx(v):f(v),win=!s.amt||Math.abs(c-e)<.005?'':(c<e)===a?'tc':'te',gap=Math.abs(c-e);
+ $('fromName').textContent=a?'Precio en pesos uruguayos':'Tienes en pesos mexicanos';$('toName').textContent=a?'Te cuesta en pesos mexicanos':'Te alcanza en pesos uruguayos';
+ $('from').textContent=inp;$('from').classList.toggle('l',inp.length>10);$('tcv').textContent=show(c);$('tev').textContent=show(e);
+ for(const i of ['tc','te']){$(i).classList.toggle('best',i===win);$(i).lastElementChild.textContent=i===win?(a?'Ahorras ':'Rinde más: ')+show(gap):''}
+ $('iva').hidden=!a||Date.now()>=IVA_FIN;
+ $('rate').textContent=Date.now()-s.uy.at>1728e5?`Precio ${ago(s.uy.at)}, sin conexión reciente. Ajustar`:`1 MXN: ${card().toFixed(2)} con tarjeta, ${cash().toFixed(2)} en efectivo. Ajustar`};
+const draw=()=>{const uy=s.pais==='uy';for(const b of $('pais').children)b.setAttribute('aria-pressed',b.dataset.p===s.pais);$('to').hidden=uy;$('two').hidden=!uy;if(uy)return drawUy();$('iva').hidden=true;const a=s.dir==='ars',out=a?mx(toMxn(s.amt)):f(s.amt*per()),inp=f(s.amt);
  $('fromName').textContent=a?'Precio en pesos argentinos':'Tienes en pesos mexicanos';$('toName').textContent=a?'Te cuesta en pesos mexicanos':'Son en pesos argentinos';
  $('from').textContent=inp;$('to').textContent=out;$('from').classList.toggle('l',inp.length>10);$('to').classList.toggle('l',out.length>10);
  const old=Date.now()-s.r.at>864e5;$('rate').textContent=`1 MXN = ${per().toFixed(2)} ARS, ${ago(s.r.at)}. ${old?'Sin conexión reciente':'Ajustar'}`};
@@ -102,13 +134,18 @@ $('pad').innerHTML=['7','8','9','4','5','6','1','2','3','000','0','del'].map(k=>
 // Al tocar, no al soltar: así no se pierden dígitos al teclear rápido
 $('pad').addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(b&&e.button===0)press(b.dataset.k)});
 $('pad').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&e.detail===0)press(b.dataset.k)});
-addEventListener('keydown',e=>{if($('dlg').open||$('pin').open||e.metaKey||e.ctrlKey)return;if(/^\d$/.test(e.key))press(e.key);else if(e.key==='Backspace')press('del');else if(e.key==='Escape'){s.amt=0;draw()}});
+addEventListener('keydown',e=>{if($('dlg').open||$('udlg').open||$('pin').open||e.metaKey||e.ctrlKey)return;if(/^\d$/.test(e.key))press(e.key);else if(e.key==='Backspace')press('del');else if(e.key==='Escape'){s.amt=0;draw()}});
 $('clear').onclick=()=>{s.amt=0;draw()};
-$('swap').onclick=()=>{s.amt=Math.min(MAX,Math.round(s.dir==='ars'?toMxn(s.amt):s.amt*per()));s.dir=s.dir==='ars'?'mxn':'ars';fresh=true;keep();draw()};
+for(const b of $('pais').children)b.onclick=()=>{if(b.dataset.p===s.pais)return;s.pais=b.dataset.p;s.amt=0;s.dir='ars';s.iva=$('ivac').checked=false;$('hide').onclick();keep();draw();update()};
+$('ivac').onchange=e=>{s.iva=e.target.checked;draw()};
+$('swap').onclick=()=>{const q=s.pais==='uy'?card():per();s.amt=Math.min(MAX,Math.round(s.dir==='ars'?s.amt/q:s.amt*q));s.dir=s.dir==='ars'?'mxn':'ars';fresh=true;keep();draw()};
 
 // Cotización
-$('rate').onclick=()=>{$('qm').value='1000';$('qa').value='';$('err').textContent='';$('dlg').showModal();$('qa').focus()};
-$('no').onclick=()=>$('dlg').close();
+$('rate').onclick=()=>{if(s.pais==='uy'){$('fee').value=s.fee;$('usdp').value=s.dolar??'';$('uerr').textContent='';$('udlg').showModal();return}$('qm').value='1000';$('qa').value='';$('err').textContent='';$('dlg').showModal();$('qa').focus()};
+$('no').onclick=()=>$('dlg').close();$('uno').onclick=()=>$('udlg').close();
+$('uform').onsubmit=e=>{e.preventDefault();const n=i=>+$(i).value.replace(',','.').replace(/[^\d.]/g,''),fee=n('fee'),d=$('usdp').value.trim()?n('usdp'):null;
+ if(!(fee>=0&&fee<=15)){$('uerr').textContent='La comisión va de 0 a 15%.';return}if(d!==null&&!(d>5&&d<60)){$('uerr').textContent='Escribe cuántos pesos mexicanos pagaste por cada dólar, por ejemplo 20.40.';return}
+ s.fee=fee;s.dolar=d;keep();draw();$('udlg').close()};
 const read=v=>+v.replace(/[^\d.]/g,'');   // como lo escribe Bitso en México: 1,234.56
 $('form').onsubmit=async e=>{e.preventDefault();const r={mxn:read($('qm').value),ars:read($('qa').value),at:Date.now()},q=r.ars/r.mxn;
  if(!good(r)||q<20||q>400){$('err').textContent='Revisa los números: cada MXN debería dar entre 20 y 400 ARS.';return}
@@ -116,12 +153,14 @@ $('form').onsubmit=async e=>{e.preventDefault();const r={mxn:read($('qm').value)
  if(m&&Date.now()-m.at<6e5){const k=q/m.market;if(k<=.9||k>=1.02){$('err').textContent='Ese número está muy lejos del precio actual de Bitso. Revísalo.';return}s.k=k}
  s.r=r;keep();draw();$('dlg').close()};
 // Al abrir, al volver a la app y cada 5 minutos
-const update=async()=>{try{const x=await fetch('/api/precio/cotizacion',{signal:AbortSignal.timeout(10000)});if(!x.ok)return;const m=await x.json();
+const update=()=>s.pais==='uy'?updateUy():updateAr();
+const updateUy=async()=>{try{const x=await fetch('/api/precio/uruguay',{signal:AbortSignal.timeout(12000)});if(!x.ok)return;const u=await x.json(),n={mid:u.mid,usd:u.usd,compra:u.compra??s.uy.compra,at:u.at};if(goodUy(n)&&n.at>s.uy.at){s.uy=n;keep();draw()}}catch{}};
+const updateAr=async()=>{try{const x=await fetch('/api/precio/cotizacion',{signal:AbortSignal.timeout(10000)});if(!x.ok)return;const m=await x.json();
  if(!(m.market>20&&m.market<400)||!Number.isFinite(m.at))return;s.market=m;if(m.at>s.r.at){s.r={mxn:1,ars:m.market*s.k,at:m.at};keep();draw()}}catch{}};
 
 // Foto
 const show=(t,items=[])=>{$('shot').hidden=false;$('pad').hidden=true;$('msg').textContent=t;$('list').replaceChildren(...items.map(p=>{const b=document.createElement('button'),l=document.createElement('span'),m=document.createElement('small'),v=document.createElement('b');
- l.textContent=p.name||'Precio';m.textContent=f(p.amount,p.amount%1?2:0)+' ARS';l.append(m);v.textContent=mx(toMxn(p.amount));b.append(l,v);b.onclick=()=>pick(p);return b}))};
+ l.textContent=p.name||'Precio';m.textContent=f(p.amount,p.amount%1?2:0)+(s.pais==='uy'?' UYU':' ARS');l.append(m);v.textContent=mx(s.pais==='uy'?p.amount/card():toMxn(p.amount));b.append(l,v);b.onclick=()=>pick(p);return b}))};
 const pick=p=>{s.dir='ars';s.amt=Math.min(MAX,Math.round(p.amount));fresh=true;draw()};
 $('hide').onclick=()=>{run?.abort();shotNo++;$('shot').hidden=true;$('pad').hidden=false};
 const shrink=file=>new Promise((ok,no)=>{const u=URL.createObjectURL(file),i=new Image();i.onload=()=>{const k=Math.min(1,1400/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(i.naturalWidth*k);c.height=Math.round(i.naturalHeight*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(new Error('foto')),'image/jpeg',.85)};i.onerror=()=>{URL.revokeObjectURL(u);no(new Error('foto'))};i.src=u});
@@ -133,12 +172,12 @@ $('pno').onclick=()=>$('pin').close();
 $('pform').onsubmit=e=>{e.preventDefault();const v=$('clave').value.trim();if(!v){$('perr').textContent='Escribe la clave.';return}pinSet(v);$('pin').close();$(next).click()};
 const snap=async e=>{const file=e.target.files[0];e.target.value='';if(!file)return;run?.abort();const me=++shotNo,ac=run=new AbortController();show('Leyendo el precio…');
  try{const img=await shrink(file);if(me!==shotNo)return;
-  const x=await fetch('/api/precio/foto',{method:'POST',headers:{'content-type':'image/jpeg','x-clave':encodeURIComponent(pinGet())},body:img,signal:ac.signal}),v=await x.json().catch(()=>({}));if(me!==shotNo)return;
+  const x=await fetch('/api/precio/foto',{method:'POST',headers:{'content-type':'image/jpeg','x-pais':s.pais,'x-clave':encodeURIComponent(pinGet())},body:img,signal:ac.signal}),v=await x.json().catch(()=>({}));if(me!==shotNo)return;
   if(!x.ok){if(x.status===401)pinSet('');show(v.error==='sin_configurar'&&Array.isArray(v.falta)?`En Vercel: ${v.falta.join('. ')}. Corrígelo y vuelve a desplegar.`:SAY[v.error]??'No pude leer la foto. Intenta otra vez.');return}
   const all=(Array.isArray(v?.prices)?v.prices:[]).filter(p=>Number.isFinite(p?.amount)&&p.amount>0&&p.amount<=MAX).slice(0,12).map(p=>({name:String(p.name??'').slice(0,60),amount:p.amount,usd:p.currency==='USD'}));
   const ok=all.filter(p=>!p.usd),usd=all.length-ok.length,note=usd?` ${usd===1?'Un precio está':usd+' precios están'} en dólares y no se convirtió.`:'';
-  if(!ok.length){show(usd?'El precio está en dólares, no en pesos argentinos.':'No encontré un precio claro. Acércate más o tecléalo.');return}
-  pick(ok[0]);show((ok.length>1?`Encontré ${ok.length} precios. Toca uno para usarlo; a la derecha, en MXN.`:'Compara el número leído con la etiqueta.')+note,ok);
+  if(!ok.length){show(usd?'El precio está en dólares, no en pesos.':'No encontré un precio claro. Acércate más o tecléalo.');return}
+  pick(ok[0]);show((ok.length>1?`Encontré ${ok.length} precios. Toca uno para usarlo; a la derecha, en MXN${s.pais==='uy'?' con tarjeta':''}.`:'Compara el número leído con la etiqueta.')+note,ok);
  }catch(x){if(me!==shotNo)return;show(x?.message==='foto'?SAY.foto:navigator.onLine?'No pude leer la foto. Intenta otra vez.':'Sin internet no se pueden leer fotos. Teclea el precio.')}};
 $('photo').onchange=snap;$('gallery').onchange=snap;
 

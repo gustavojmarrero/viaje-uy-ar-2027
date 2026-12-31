@@ -2,7 +2,7 @@
   "id": "/precio/",
   "name": "Precio a pesos MXN",
   "short_name": "Precio MXN",
-  "description": "Convierte precios en pesos argentinos a pesos mexicanos, tecleados o con foto.",
+  "description": "Convierte precios en pesos argentinos y uruguayos a pesos mexicanos, tecleados o con foto.",
   "lang": "es-MX",
   "start_url": "/precio/",
   "scope": "/precio/",
