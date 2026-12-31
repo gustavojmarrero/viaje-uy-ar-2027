@@ -94,7 +94,7 @@ dialog .err{color:#a3122a;min-height:1.4em;margin:0 0 6px}
 <label for="qm">Das en MXN<input id="qm" inputmode="decimal" autocomplete="off"></label><label for="qa">Recibes en ARS<input id="qa" inputmode="decimal" autocomplete="off"></label>
 <p class="err" id="err" role="alert"></p><div class="row"><button type="button" id="no">Cancelar</button><button class="ok">Guardar</button></div></form></dialog>
 <dialog id="udlg" aria-labelledby="ut"><form id="uform"><h2 id="ut">Ajustar para Uruguay</h2><p>El tipo de cambio se actualiza solo. Pon aquí tus propios datos para que salga exacto.</p>
-<label for="fee">Comisión de tu tarjeta en el extranjero (%)<input id="fee" inputmode="decimal" autocomplete="off"></label>
+<label for="fee">Costo de pagar con tarjeta (%). Con tarjetas mexicanas, 1 suele bastar<input id="fee" inputmode="decimal" autocomplete="off"></label>
 <label for="usdp">A cuánto compraste tus dólares (MXN)<input id="usdp" inputmode="decimal" autocomplete="off" placeholder="Opcional"></label>
 <p class="err" id="uerr" role="alert"></p><div class="row"><button type="button" id="uno">Cancelar</button><button class="ok">Guardar</button></div>
 <p style="margin:14px 0 0;font-size:14px">Datos: BROU por DolarApi y <a href="https://www.exchangerate-api.com" style="color:inherit">Rates By Exchange Rate API</a></p></form></dialog>
@@ -108,11 +108,12 @@ const $=i=>document.getElementById(i),KEY='precio-ars-mxn',MAX=999999999;
 // k es lo que queda tras lo que cobra Convertir, medido con esa misma captura; el diálogo Ajustar lo cambia.
 let s={amt:0,dir:'ars',r:{mxn:11.58,ars:995.85,at:Date.parse('2026-12-30T15:13:00-06:00')},k:.9822,market:null,
  // Uruguay: valores del 30 dic 2026 mientras llega el primero. dolar: a cuánto compró sus dólares; sin ese dato, mercado + 2% de ventanilla
- pais:'ar',uy:{mid:2.0795,usd:.050253,compra:40.25,at:Date.parse('2026-12-30T07:07:00-06:00')},fee:3,dolar:null,iva:false},fresh=false,run=null,shotNo=0;
+ pais:'ar',uy:{mid:2.0795,usd:.050253,compra:40.25,at:Date.parse('2026-12-30T07:07:00-06:00')},// fee: Banxico topa el cargo en FIX x 1.005 (Circular 34/2010, 2.10 Bis); 1% deja margen para la conversión UYU a USD de Visa o Mastercard
+ fee:1,dolar:null,iva:false},fresh=false,run=null,shotNo=0;
 const good=r=>r&&[r.mxn,r.ars,r.at].every(Number.isFinite)&&r.mxn>0&&r.ars/r.mxn>1&&r.ars/r.mxn<5000;
 const goodUy=u=>u&&[u.mid,u.usd,u.compra,u.at].every(Number.isFinite)&&u.mid>.5&&u.mid<10&&u.usd>.01&&u.usd<.2&&u.compra>10&&u.compra<200;
-try{const o=JSON.parse(localStorage.getItem(KEY));if(good(o?.r)&&o.r.at>s.r.at)s.r=o.r;if(o?.k>.9&&o.k<1.02)s.k=o.k;if(goodUy(o?.uy)&&o.uy.at>s.uy.at)s.uy=o.uy;if(o?.pais==='uy')s.pais='uy';if(o?.fee>=0&&o.fee<=15)s.fee=o.fee;if(o?.dolar>5&&o.dolar<60)s.dolar=o.dolar;if(o?.dir==='mxn')s.dir='mxn'}catch{}
-const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({r:s.r,k:s.k,dir:s.dir,pais:s.pais,uy:s.uy,fee:s.fee,dolar:s.dolar}))}catch{}};
+try{const o=JSON.parse(localStorage.getItem(KEY));if(good(o?.r)&&o.r.at>s.r.at)s.r=o.r;if(o?.k>.9&&o.k<1.02)s.k=o.k;if(goodUy(o?.uy)&&o.uy.at>s.uy.at)s.uy=o.uy;if(o?.pais==='uy')s.pais='uy';if(o?.fee>=0&&o.fee<=15&&(o.v>=2||o.fee!==3))s.fee=o.fee;if(o?.dolar>5&&o.dolar<60)s.dolar=o.dolar;if(o?.dir==='mxn')s.dir='mxn'}catch{}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({r:s.r,k:s.k,dir:s.dir,pais:s.pais,uy:s.uy,fee:s.fee,dolar:s.dolar,v:2}))}catch{}};
 const f=(v,d=0)=>'$'+v.toLocaleString('es-MX',{minimumFractionDigits:d,maximumFractionDigits:d});
 const per=()=>s.r.ars/s.r.mxn,toMxn=a=>a/per(),mx=v=>f(v,v>=100000?0:2);
 const ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<2?'de ahora':m<60?`de hace ${m} min`:m<1440?`de hace ${Math.round(m/60)} h`:m<2880?'de ayer':`de hace ${Math.round(m/1440)} días`};
