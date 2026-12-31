@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8">
+<title>Precio a pesos MXN</title>
+<meta name="description" content="Convierte precios en pesos argentinos a pesos mexicanos.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b3b66">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Precio MXN">
+<link rel="manifest" href="/precio/manifest.webmanifest">
+<link rel="icon" href="/precio/icono-192.png">
+<link rel="apple-touch-icon" href="/precio/icono-180.png">
+<style>
+@font-face{font-family:Archivo;src:url(/precio/archivo.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--sky:#9bd7ff;--deep:#08294a;--blue:#0b3b66;--key:#1e5688;--soft:#cfe3f3}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--blue);-webkit-text-size-adjust:100%;text-size-adjust:100%}html,body{height:100%;overscroll-behavior:none}@media(display-mode:standalone){html,body{height:100vh}}
+body{margin:0;background:var(--blue);color:#fff;color-scheme:dark;font:16px/1.4 Archivo,system-ui,sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+button,label.b{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+:focus-visible,input:focus-visible+label{outline:3px solid #fff;outline-offset:2px}
+main{flex:1;display:flex;flex-direction:column;width:100%;max-width:560px;margin:auto;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) max(16px,env(safe-area-inset-bottom,0px)) env(safe-area-inset-left,0px)}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main>
+
+<style>
+.from{background:var(--sky);color:var(--deep);padding:16px 20px 14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.from h1{font-size:16px;font-weight:600;margin:0}
+.num{font-weight:800;line-height:1.1;font-size:clamp(34px,11vw,52px);white-space:nowrap;font-variant-numeric:tabular-nums}
+.num.l{font-size:clamp(26px,8vw,40px)}
+.row .t{min-height:44px;padding:0 12px;font-weight:600;border-radius:10px;margin-right:-12px}
+.to{padding:14px 20px 8px}
+#rate{min-height:44px;padding:0;color:var(--soft);text-align:left;text-decoration:underline;text-underline-offset:4px}
+</style>
+<section class="from"><div class="row"><h1 id="fromName">Precio en pesos argentinos</h1><button class="t" id="clear">Borrar</button></div><div class="num" id="from">$0</div></section>
+<section class="to"><div class="row"><span id="toName">Te cuesta en pesos mexicanos</span><button class="t" id="swap" aria-label="Invertir monedas">⇄ Invertir</button></div><div class="num" id="to" aria-live="polite">$0.00</div><button id="rate">Cotización</button></section>
+
+<style>
+.cam{display:grid;grid-template-columns:2fr 1fr;gap:8px;padding:0 16px 8px}
+.cam label.b{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;font-weight:600;border:1px solid #ffffff59}
+.cam label.main{background:#fff;color:var(--deep);border-color:#fff}
+#pad{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:minmax(48px,1fr);gap:8px;padding:0 16px;max-height:480px}
+#pad button{background:var(--key);border-radius:14px;font-size:24px;font-weight:600}
+#pad button:active{background:var(--sky);color:var(--deep)}
+</style>
+<div class="cam">
+<div><input class="sr" type="file" id="photo" accept="image/*" capture="environment"><label class="b main" for="photo"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg>Foto del precio</label></div>
+<div><input class="sr" type="file" id="gallery" accept="image/*"><label class="b" for="gallery">Galería</label></div>
+</div>
+<div id="pad" aria-label="Teclado"></div>
+
+<style>
+#shot{flex:1 1 0;min-height:220px;margin:0 16px;background:var(--deep);border-radius:14px;display:flex;flex-direction:column;overflow:hidden}
+#shot>.row{padding:10px 14px;flex:none}
+#shot p{margin:0;flex:1}#shot .t{margin:0;padding:0 14px;flex:none;background:var(--key)}
+#list{flex:1;overflow-y:auto;padding:0 14px}
+#list button{display:flex;justify-content:space-between;gap:12px;width:100%;min-height:60px;align-items:center;padding:10px 0;text-align:left;border-top:1px solid #ffffff2e}
+#list span{flex:1;line-height:1.25;overflow-wrap:anywhere}
+#list b{flex:none;white-space:nowrap;font-size:18px}
+#list small{display:block;color:var(--soft);font-size:14px;margin-top:3px}
+</style>
+<section id="shot" hidden><div class="row"><p id="msg" role="status"></p><button class="t" id="hide">Teclear</button></div><div id="list"></div></section>
+
+<style>
+dialog{border:0;border-radius:18px;background:#fff;color:var(--deep);color-scheme:light;padding:20px;width:min(420px,calc(100vw - 32px))}
+dialog::backdrop{background:#04172bb3}
+dialog h2{margin:0 0 6px;font-size:22px;line-height:1.15}dialog p{margin:0 0 14px}
+dialog label{display:block;font-weight:600;margin-bottom:12px}
+dialog input{display:block;width:100%;font:600 20px Archivo,system-ui,sans-serif;padding:10px 12px;margin-top:4px;border:2px solid #6b8aa5;border-radius:10px;background:#fff;color:var(--deep)}
+dialog .row button{flex:1;min-height:48px;border-radius:12px;font-weight:600;border:2px solid var(--deep)}
+dialog .row .ok{background:var(--deep);color:#fff}
+dialog .err{color:#a3122a;min-height:1.4em;margin:0 0 6px}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><form id="form"><h2 id="dt">Ajustar a tu cotización</h2><p>El tipo de cambio se actualiza solo con Bitso. Si Convertir, de MXN a ARS, te da otro número, cópialo aquí y la app se ajusta.</p>
+<label for="qm">Das en MXN<input id="qm" inputmode="decimal" autocomplete="off"></label><label for="qa">Recibes en ARS<input id="qa" inputmode="decimal" autocomplete="off"></label>
+<p class="err" id="err" role="alert"></p><div class="row"><button type="button" id="no">Cancelar</button><button class="ok">Guardar</button></div></form></dialog>
+<dialog id="pin" aria-labelledby="pt"><form id="pform"><h2 id="pt">Clave para leer fotos</h2><p>Se pide una sola vez en este teléfono. Es la clave que pusiste en Vercel.</p>
+<label for="clave">Clave<input id="clave" type="password" autocomplete="current-password"></label>
+<p class="err" id="perr" role="alert"></p><div class="row"><button type="button" id="pno">Cancelar</button><button class="ok">Continuar</button></div></form></dialog>
+</main>
+<script>{
+const $=i=>document.getElementById(i),KEY='precio-ars-mxn',MAX=999999999;
+// Mientras llega la primera cotización: captura de Bitso del 30 dic 2026, 11.58 MXN = 995.85 ARS.
+// k es lo que queda tras lo que cobra Convertir, medido con esa misma captura; el diálogo Ajustar lo cambia.
+let s={amt:0,dir:'ars',r:{mxn:11.58,ars:995.85,at:Date.parse('2026-12-30T15:13:00-06:00')},k:.9822,market:null},fresh=false,run=null,shotNo=0;
+const good=r=>r&&[r.mxn,r.ars,r.at].every(Number.isFinite)&&r.mxn>0&&r.ars/r.mxn>1&&r.ars/r.mxn<5000;
+try{const o=JSON.parse(localStorage.getItem(KEY));if(good(o?.r)&&o.r.at>s.r.at)s.r=o.r;if(o?.k>.9&&o.k<1.02)s.k=o.k;if(o?.dir==='mxn')s.dir='mxn'}catch{}
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify({r:s.r,k:s.k,dir:s.dir}))}catch{}};
+const f=(v,d=0)=>'$'+v.toLocaleString('es-MX',{minimumFractionDigits:d,maximumFractionDigits:d});
+const per=()=>s.r.ars/s.r.mxn,toMxn=a=>a/per(),mx=v=>f(v,v>=100000?0:2);
+const ago=t=>{const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<2?'de ahora':m<60?`de hace ${m} min`:m<1440?`de hace ${Math.round(m/60)} h`:m<2880?'de ayer':`de hace ${Math.round(m/1440)} días`};
+const draw=()=>{const a=s.dir==='ars',out=a?mx(toMxn(s.amt)):f(s.amt*per()),inp=f(s.amt);
+ $('fromName').textContent=a?'Precio en pesos argentinos':'Tienes en pesos mexicanos';$('toName').textContent=a?'Te cuesta en pesos mexicanos':'Son en pesos argentinos';
+ $('from').textContent=inp;$('to').textContent=out;$('from').classList.toggle('l',inp.length>10);$('to').classList.toggle('l',out.length>10);
+ const old=Date.now()-s.r.at>864e5;$('rate').textContent=`1 MXN = ${per().toFixed(2)} ARS, ${ago(s.r.at)}. ${old?'Sin conexión reciente':'Ajustar'}`};
+const press=k=>{let t=fresh?'':String(s.amt||'');fresh=false;t=k==='del'?String(s.amt||'').slice(0,-1):t+k;const n=+t||0;if(n<=MAX)s.amt=n;draw()};
+$('pad').innerHTML=['7','8','9','4','5','6','1','2','3','000','0','del'].map(k=>`<button data-k="${k}"${k==='del'?' aria-label="Borrar un dígito"':''}>${k==='del'?'⌫':k}</button>`).join('');
+// Al tocar, no al soltar: así no se pierden dígitos al teclear rápido
+$('pad').addEventListener('pointerdown',e=>{const b=e.target.closest('button');if(b&&e.button===0)press(b.dataset.k)});
+$('pad').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&e.detail===0)press(b.dataset.k)});
+addEventListener('keydown',e=>{if($('dlg').open||$('pin').open||e.metaKey||e.ctrlKey)return;if(/^\d$/.test(e.key))press(e.key);else if(e.key==='Backspace')press('del');else if(e.key==='Escape'){s.amt=0;draw()}});
+$('clear').onclick=()=>{s.amt=0;draw()};
+$('swap').onclick=()=>{s.amt=Math.min(MAX,Math.round(s.dir==='ars'?toMxn(s.amt):s.amt*per()));s.dir=s.dir==='ars'?'mxn':'ars';fresh=true;keep();draw()};
+
+// Cotización
+$('rate').onclick=()=>{$('qm').value='1000';$('qa').value='';$('err').textContent='';$('dlg').showModal();$('qa').focus()};
+$('no').onclick=()=>$('dlg').close();
+const read=v=>+v.replace(/[^\d.]/g,'');   // como lo escribe Bitso en México: 1,234.56
+$('form').onsubmit=async e=>{e.preventDefault();const r={mxn:read($('qm').value),ars:read($('qa').value),at:Date.now()},q=r.ars/r.mxn;
+ if(!good(r)||q<20||q>400){$('err').textContent='Revisa los números: cada MXN debería dar entre 20 y 400 ARS.';return}
+ await update();const m=s.market;
+ if(m&&Date.now()-m.at<6e5){const k=q/m.market;if(k<=.9||k>=1.02){$('err').textContent='Ese número está muy lejos del precio actual de Bitso. Revísalo.';return}s.k=k}
+ s.r=r;keep();draw();$('dlg').close()};
+// Al abrir, al volver a la app y cada 5 minutos
+const update=async()=>{try{const x=await fetch('/api/precio/cotizacion',{signal:AbortSignal.timeout(10000)});if(!x.ok)return;const m=await x.json();
+ if(!(m.market>20&&m.market<400)||!Number.isFinite(m.at))return;s.market=m;if(m.at>s.r.at){s.r={mxn:1,ars:m.market*s.k,at:m.at};keep();draw()}}catch{}};
+
+// Foto
+const show=(t,items=[])=>{$('shot').hidden=false;$('pad').hidden=true;$('msg').textContent=t;$('list').replaceChildren(...items.map(p=>{const b=document.createElement('button'),l=document.createElement('span'),m=document.createElement('small'),v=document.createElement('b');
+ l.textContent=p.name||'Precio';m.textContent=f(p.amount,p.amount%1?2:0)+' ARS';l.append(m);v.textContent=mx(toMxn(p.amount));b.append(l,v);b.onclick=()=>pick(p);return b}))};
+const pick=p=>{s.dir='ars';s.amt=Math.min(MAX,Math.round(p.amount));fresh=true;draw()};
+$('hide').onclick=()=>{run?.abort();shotNo++;$('shot').hidden=true;$('pad').hidden=false};
+const shrink=file=>new Promise((ok,no)=>{const u=URL.createObjectURL(file),i=new Image();i.onload=()=>{const k=Math.min(1,1400/Math.max(i.naturalWidth,i.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(i.naturalWidth*k);c.height=Math.round(i.naturalHeight*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(new Error('foto')),'image/jpeg',.85)};i.onerror=()=>{URL.revokeObjectURL(u);no(new Error('foto'))};i.src=u});
+const PIN='precio-clave',SAY={clave:'La clave no es correcta. Toca otra vez para escribirla.',limite:'Demasiadas fotos por ahora. Teclea el precio.',sin_configurar:'La lectura de fotos aún no está configurada en Vercel. Teclea el precio.',foto:'No pude abrir esa foto. Prueba con otra.'};
+let mem='';const pinGet=()=>{try{return localStorage.getItem(PIN)||mem}catch{return mem}},pinSet=v=>{mem=v;try{v?localStorage.setItem(PIN,v):localStorage.removeItem(PIN)}catch{}};
+// La clave se pide antes de abrir la cámara, para no perder la foto
+let next=null;for(const i of ['photo','gallery'])$(i).addEventListener('click',e=>{if(pinGet())return;e.preventDefault();next=i;$('clave').value='';$('perr').textContent='';$('pin').showModal()});
+$('pno').onclick=()=>$('pin').close();
+$('pform').onsubmit=e=>{e.preventDefault();const v=$('clave').value.trim();if(!v){$('perr').textContent='Escribe la clave.';return}pinSet(v);$('pin').close();$(next).click()};
+const snap=async e=>{const file=e.target.files[0];e.target.value='';if(!file)return;run?.abort();const me=++shotNo,ac=run=new AbortController();show('Leyendo el precio…');
+ try{const img=await shrink(file);if(me!==shotNo)return;
+  const x=await fetch('/api/precio/foto',{method:'POST',headers:{'content-type':'image/jpeg','x-clave':encodeURIComponent(pinGet())},body:img,signal:ac.signal}),v=await x.json().catch(()=>({}));if(me!==shotNo)return;
+  if(!x.ok){if(x.status===401)pinSet('');show(SAY[v.error]??'No pude leer la foto. Intenta otra vez.');return}
+  const all=(Array.isArray(v?.prices)?v.prices:[]).filter(p=>Number.isFinite(p?.amount)&&p.amount>0&&p.amount<=MAX).slice(0,12).map(p=>({name:String(p.name??'').slice(0,60),amount:p.amount,usd:p.currency==='USD'}));
+  const ok=all.filter(p=>!p.usd),usd=all.length-ok.length,note=usd?` ${usd===1?'Un precio está':usd+' precios están'} en dólares y no se convirtió.`:'';
+  if(!ok.length){show(usd?'El precio está en dólares, no en pesos argentinos.':'No encontré un precio claro. Acércate más o tecléalo.');return}
+  pick(ok[0]);show((ok.length>1?`Encontré ${ok.length} precios. Toca uno para usarlo; a la derecha, en MXN.`:'Compara el número leído con la etiqueta.')+note,ok);
+ }catch(x){if(me!==shotNo)return;show(x?.message==='foto'?SAY.foto:navigator.onLine?'No pude leer la foto. Intenta otra vez.':'Sin internet no se pueden leer fotos. Teclea el precio.')}};
+$('photo').onchange=snap;$('gallery').onchange=snap;
+
+draw();update();
+setInterval(draw,6e4);setInterval(()=>document.hidden||update(),3e5);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){draw();update()}});addEventListener('online',update);
+navigator.serviceWorker?.register('/precio/sw.js',{scope:'/precio/'}).catch(()=>{});
+}</script></body></html>

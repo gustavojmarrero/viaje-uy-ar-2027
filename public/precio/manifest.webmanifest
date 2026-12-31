@@ -1,0 +1,18 @@
+{
+  "id": "/precio/",
+  "name": "Precio a pesos MXN",
+  "short_name": "Precio MXN",
+  "description": "Convierte precios en pesos argentinos a pesos mexicanos, tecleados o con foto.",
+  "lang": "es-MX",
+  "start_url": "/precio/",
+  "scope": "/precio/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b3b66",
+  "theme_color": "#0b3b66",
+  "icons": [
+    { "src": "/precio/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/precio/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/precio/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
